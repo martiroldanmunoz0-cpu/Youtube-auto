@@ -57,8 +57,8 @@ const brillos = (ctx, t, x, y, r = 140, col = '#ffe9a0') => { for (let i = 0; i 
 const huesos = (ctx, x, y, s = 1, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); rr(ctx, -110, -14, 220, 28, 12); volumen(ctx, '#efe6cc', -110, -14, 220, 28, 3); for (const k of [-1, 1]) for (const j of [-1, 1]) { ctx.beginPath(); ctx.arc(k * 112, j * 16, 22, 0, 7); volumen(ctx, '#efe6cc', k * 112 - 22, j * 16 - 22, 44, 44, 3); } ctx.restore(); };
 const cartel = (ctx, x, y, txt, col, rot = 0) => { ctx.save(); ctx.translate(x, y); rr(ctx, -10, -260, 20, 260, 6); volumen(ctx, '#8a5a32', -10, -260, 20, 260, 3); ctx.rotate(rot); rr(ctx, -150, -300, 300, 90, 14); volumen(ctx, col, -150, -300, 300, 90, 4); plano(ctx, txt, 0, -254, 58, '#2a2230'); ctx.restore(); };
 
-export const ancho = {};
-const A = ancho;
+const VIEJO = {};
+const A = VIEJO;
 
 // ===================== CAP 1 · THE SPEAR =====================
 Object.assign(A, {
@@ -400,3 +400,408 @@ export function portada(ctx) { const a = { t: 1.4, d: 4, params: {} }; const c =
   chispas(ctx, 1.4, 960, 1000, 18);
   PT(ctx, '24 HOURS WITH', 60, 190, 150, '#ffffff', -0.02); PT(ctx, 'NEANDERTHALS', 50, 420, 215, '#ffd93d', -0.02);
   vineta(ctx, 0.4); }
+
+// ---------- planos nuevos (rehecho: el doble de escenas, más interacción con el entorno) ----------
+// N[i] = plano nuevo que acompaña al plano viejo i (el texto del beat i se parte en dos).
+export const N = {};
+const pop = (ctx, k, x, y, fn) => { if (k <= 0) return; ctx.save(); ctx.translate(x, y); const s = back(k); ctx.scale(s, s); fn(); ctx.restore(); };
+function piedra(ctx, x, y, w, h, col = '#8a8a90') { ctx.beginPath(); ctx.moveTo(x - w / 2, y); ctx.quadraticCurveTo(x - w / 2 - 10, y - h, x - w / 4, y - h - 10); ctx.quadraticCurveTo(x + w / 4, y - h - 30, x + w / 2, y - h * 0.6); ctx.quadraticCurveTo(x + w / 2 + 20, y - h * 0.2, x + w / 2, y); ctx.closePath(); volumen(ctx, col, x - w / 2, y - h, w, h, 4); }
+const tronco = (ctx, x, y, w, h = 70, rot = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); rr(ctx, -w / 2, -h / 2, w, h, h / 2); volumen(ctx, '#8a5a32', -w / 2, -h / 2, w, h, 4); ctx.beginPath(); ctx.ellipse(w / 2 - 6, 0, h * 0.28, h / 2 - 2, 0, 0, 7); volumen(ctx, '#d8b07a', w / 2 - 30, -h / 2, 50, h, 2); ctx.restore(); };
+const huella = (ctx, x, y, k = 1, i = 0) => { ctx.save(); ctx.globalAlpha = 0.55 * k; ctx.fillStyle = '#9aaac4'; ctx.beginPath(); ctx.ellipse(x, y + (i % 2) * 14, 26, 10, 0, 0, 7); ctx.fill(); ctx.restore(); };
+const gotas = (ctx, t, x, y, n = 3, col = '#9ad0ff') => { for (let i = 0; i < n; i++) { const k = (t * 1.4 + i / n) % 1; ctx.save(); ctx.globalAlpha = 1 - k; ctx.beginPath(); ctx.ellipse(x + (i - 1) * 30, y + k * 80, 8, 12, 0, 0, 7); ctx.fillStyle = col; ctx.fill(); ctx.restore(); } };
+const palo = (rot = 0, len = 260) => (c) => { c.save(); c.rotate(rot); rr(c, -7, -len * 0.7, 14, len, 7); volumen(c, '#7a5030', -7, -len * 0.7, 14, len, 2); c.restore(); };
+const piedraM = (rot = 0, s = 1) => (c) => { c.save(); c.rotate(rot); c.scale(s, s); c.beginPath(); c.ellipse(0, -20, 46, 36, 0.3, 0, 7); volumen(c, '#8a8a90', -46, -56, 92, 72, 3); c.restore(); };
+const tira = (rot = 0) => (c) => { c.save(); c.rotate(rot); rr(c, -14, -110, 28, 120, 10); volumen(c, '#a8452e', -14, -110, 28, 120, 3); c.strokeStyle = '#f0c8a0'; c.lineWidth = 4; c.beginPath(); c.moveTo(-6, -100); c.lineTo(-6, 0); c.stroke(); c.restore(); };
+const nube2 = (ctx, x, y, w, h, col = '#ffffff') => { ctx.beginPath(); ctx.ellipse(x, y, w, h, 0, 0, 7); volumen(ctx, col, x - w, y - h, w * 2, h * 2, 5); };
+const telefono = (txt, sub) => (c) => { rr(c, -60, -120, 120, 220, 18); volumen(c, '#2a2a30', -60, -120, 120, 220, 3); rr(c, -50, -105, 100, 180, 10); c.fillStyle = '#e8f0ff'; c.fill(); plano(c, txt, 0, -40, 22, '#e8503a'); if (sub) plano(c, sub, 0, 0, 18, '#2a2230'); };
+const check = (c, s = 1) => { c.save(); c.scale(s, s); c.strokeStyle = '#3aa04a'; c.lineWidth = 18; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(-40, 0); c.lineTo(-10, 32); c.lineTo(46, -36); c.stroke(); c.restore(); };
+const HUM = { skin: '#c99068', hair: 'corto', hairCol: '#2a1a12', ropa: '#8a6a4a', pants: '#5a4a32', shoes: '#4a3020', pieles: true, correa: '#5a3a22' };
+
+// CAP 1
+N[2] = (ctx, a) => escena(ctx, a, { z0: 1.06, z1: 1.12, fx: 960, fy: 900, nieve: 0.8, rachas: 0.8 }, () => { const t = a.t; const x = lerp(420, 1500, U(a));
+  for (let i = 0; i < 16; i++) { const hx = 300 + i * 70; if (hx < x - 40) huella(ctx, hx, 1000, 1, i); }
+  P(ctx, t, YOU, x, 1000, 0.95, { mood: 'esfuerzo', anda: t * 6, lado: 1, mira: [0.5, 0.2], manoI: [-90, -210], manoD: [100, -210] });
+  salpica(ctx, x + 60, 1000, (t * 1.9) % 1 * 0.9 + 0.05, '#ffffff', 7, 120); vaho(ctx, t, x + 60, 560, 1, 0.8);
+  bocadillo(ctx, t, 0.3, 560, 360, 'CRUNCH', 60); bocadillo(ctx, t, 0.8, 1420, 300, 'CRUNCH', 52); });
+N[3] = (ctx, a) => escena(ctx, a, { chozas: [[1250, 0.6], [1650, 0.5]], humos: [1250, 1650], nieve: 0.4, z0: 1.0, z1: 1.08, fx: 900 }, () => { const t = a.t; const k = ease(F(a, 0, 0.35));
+  for (let i = 0; i < 4; i++) { const x = 1050 + i * 190; P(ctx, t, [NEA, MUJ, NEA2, NEA3][i], x, 990, 0.82, { mood: i % 2 ? 'neutral' : 'enfado', lado: -1, mira: [-0.7, 0], manoI: [-60, -230], manoD: [60, -230], sostieneD: i === 0 ? lanza(-1.5, 420) : null }); signo(ctx, t, 0.5 + i * 0.12, x, 520, '!', '#ffd93d'); }
+  pino(ctx, 280, 1010, 1.6, true); P(ctx, t, YOU, lerp(260, 600, k), 1000, 0.95, { mood: 'miedo', anda: k < 1 ? t * 7 : null, mira: [0.7, 0], manoI: [-120, -260], manoD: [120, -280] });
+  etiqueta(ctx, t, 1.0, 'NO SMILES', 960, 160, 80); });
+N[4] = (ctx, a) => escena(ctx, a, { z0: 1.06, z1: 1.14, fx: 960, fy: 640 }, () => { const t = a.t; const k = ease(F(a, 0.15, 0.55));
+  tronco(ctx, 1500, 960, 520, 90);
+  P(ctx, t, NEA, 900, 1010, 1.15, { mood: 'esfuerzo', ancho: 1.3, mira: [0.3, -0.2], manoI: [-200, lerp(-220, -400, k)], manoD: [200, lerp(-220, -400, k)], sostieneD: (c) => { if (k > 0.1) tronco(c, -200, -40, 420, 80, 0); } });
+  if (k < 0.1) tronco(ctx, 900, 980, 420, 80);
+  etiqueta(ctx, t, 0.6, 'BARREL CHEST', 520, 300, 66); etiqueta(ctx, t, 1.0, 'ARMS = LOGS', 1420, 260, 66, '#ffffff'); });
+N[5] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const bang = Math.abs(Math.sin(t * 6)); 
+  piedra(ctx, 1080, 960, 380, 200, '#9a948a');
+  P(ctx, t, { ...NEA, ropa: '#8a7a6a' }, 820, 1040, 1.0, { mood: 'enfado', boca: 'grito', mira: [0.6, 0.3], manoD: [200, -300 + bang * 140], manoI: [-60, -200], sostieneD: (c) => { c.save(); c.rotate(-0.9 + bang * 0.9); rr(c, -22, -160, 44, 200, 22); volumen(c, '#8a5a32', -22, -160, 44, 200, 3); c.restore(); } });
+  impacto(ctx, t, 1080, 760, ((t * 6 / Math.PI + 0.5) % 1) * 1.5, 140, '#ffd93d'); bocadillo(ctx, t, 0.3, 560, 340, 'UGH! UGH!', 60);
+  plano(ctx, 'THE CAVEMAN CLICHÉ', 960, 150, 70, '#6a4a2a'); sello(ctx, t, 1.4, 'RIGHT?', 1480, 420, 110); }, '#f3e6c8', '#e2cfa6');
+N[6] = (ctx, a) => escena(ctx, a, { z0: 1.0, z1: 1.06 }, () => { const t = a.t; const ico = [['SPEAR', (c) => lanza(-0.6, 200)(c)], ['TALK', (c) => texto(c, '?!', 0, 0, 80, '#2a2230')], ['HUNT', (c) => bisonte(c, t, 0, 40, 0.16, {})], ['FIRE', (c) => fuego(c, t, 0, 40, 0.3)], ['TOOTH', (c) => diente(c, t, 0, 10, 0.4, 0)], ['DNA', (c) => adn(c, t, 0, -30, 140, 60, { n: 6 })]];
+  ctx.strokeStyle = 'rgba(255,255,255,0.8)'; ctx.lineWidth = 10; ctx.setLineDash([20, 18]); ctx.beginPath(); ctx.arc(960, 900, 720, Math.PI * 1.05, Math.PI * 1.95); ctx.stroke(); ctx.setLineDash([]);
+  ico.forEach(([n, f], i) => { const an = Math.PI * (1.08 + i * 0.168); const x = 960 + Math.cos(an) * 720, y = 900 + Math.sin(an) * 720; pop(ctx, F(a, 0.08 + i * 0.12, 0.2 + i * 0.12), x, y, () => { ctx.beginPath(); ctx.arc(0, 0, 90, 0, 7); volumen(ctx, '#fbf6ea', -90, -90, 180, 180, 4); f(ctx); plano(ctx, n, 0, 125, 40, '#ffffff'); }); });
+  P(ctx, t, YOU, 960, 1020, 0.95, { mood: 'feliz', mira: [Math.sin(t) * 0.7, -0.5], manoD: [200, -380], manoI: [-80, -220] });
+  etiqueta(ctx, t, 0.2, 'ONE STAGE AT A TIME', 960, 150, 70); });
+N[7] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const k = ease(F(a, 0.15, 0.85));
+  rr(ctx, 300, 880, 1320, 50, 10); volumen(ctx, '#8a5a32', 300, 880, 1320, 50, 4);
+  craneo(ctx, 760, 760, 1.0, 'neandertal'); P(ctx, t, SCI, 460, 1120, 0.9, { mood: 'feliz', mira: [0.7, -0.2], manoD: [240, -420], sostieneD: (c) => { c.save(); c.rotate(1.9); rr(c, -40, -90, 80, 110, 10); volumen(c, '#d8a860', -40, -90, 80, 110, 3); c.restore(); } });
+  for (let i = 0; i < 10; i++) { const kk = (t * 1.6 + i / 10) % 1; ctx.beginPath(); ctx.arc(700 + kk * 20, 520 + kk * 160, 7, 0, 7); ctx.fillStyle = '#f0d890'; ctx.fill(); }
+  rr(ctx, 1260, 420, 160, 460, 16); ctx.fillStyle = 'rgba(220,240,255,0.6)'; ctx.fill(); ctx.strokeStyle = '#6a7a8a'; ctx.lineWidth = 6; ctx.stroke(); rr(ctx, 1266, 870 - 440 * k, 148, 440 * k, 10); ctx.fillStyle = '#f0d890'; ctx.fill();
+  for (let i = 1; i < 6; i++) { ctx.fillStyle = '#6a7a8a'; ctx.fillRect(1260, 880 - i * 80, 40, 5); }
+  plano(ctx, Math.round(1500 * k).toLocaleString('en-US') + ' cc', 1560, 380, 90, '#e8503a'); plano(ctx, 'FILL THE SKULL, MEASURE THE SEEDS', 960, 150, 56, '#6a4a2a'); }, '#eef3f6', '#d4dde4');
+N[8] = (ctx, a) => escena(ctx, a, { z0: 1.12, z1: 1.2, fx: 960, fy: 560, chozas: [[1650, 0.5]] }, () => { const t = a.t; const kn = Math.abs(Math.sin(t * 7)); const on = U(a) > 0.5;
+  P(ctx, t, NEA, 960, 1120, 1.4, { mood: on ? 'feliz' : 'neutral', mira: [0, -0.6], manoD: [110 + kn * 20, -560], manoI: [-60, -230] });
+  if (!on) { bocadillo(ctx, t, 0.15, 1300, 240, 'KNOCK KNOCK', 52); } else bombilla(ctx, t, 960, 160, 0.9, ease(F(a, 0.5, 0.65)));
+  etiqueta(ctx, t, 1.4, 'NOT EMPTY', 480, 260, 80); });
+N[9] = (ctx, a) => escena(ctx, a, { z0: 1.02, z1: 1.08, nieve: 0.3 }, () => { const t = a.t; const an = U(a) * Math.PI * 1.4 - 0.3; const nx = 960 + Math.cos(an) * 480, front = Math.sin(an) > 0;
+  const dib = () => P(ctx, t, NEA, nx, 1000 + Math.sin(an) * 40, 0.95 + Math.sin(an) * 0.08, { mood: 'neutral', anda: t * 4, lado: Math.cos(an) > 0 ? -1 : 1, mira: [Math.cos(an) > 0 ? -0.7 : 0.7, 0], manoD: [160, -360], manoI: [-80, -200] });
+  ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,0.7)'; ctx.lineWidth = 8; ctx.setLineDash([18, 16]); ctx.beginPath(); ctx.ellipse(960, 1000, 480, 50, 0, 0, 7); ctx.stroke(); ctx.restore();
+  if (!front) dib(); P(ctx, t, YOU, 960, 1000, 1.0, { mood: 'miedo', mira: [Math.cos(an) * 0.7, 0], manoI: [-60, -180], manoD: [60, -180], incl: Math.sin(t * 20) * 0.01 }); if (front) dib();
+  etiqueta(ctx, t, 0.6, 'SIZING YOU UP', 960, 150, 80); });
+N[10] = (ctx, a) => escena(ctx, a, { chozas: [[1600, 0.6]], humos: [1600] }, () => { const t = a.t; const k = ease(F(a, 0.1, 0.5)); const poke = Math.max(0, Math.sin(t * 6)) * 40;
+  P(ctx, t, YOU, 600, 1000, 1.0, { mood: 'sorpresa', mira: [0.5, 0.5], manoI: [-110, -260], manoD: [110, -270] });
+  P(ctx, t, NINO, lerp(1300, 900, k), 1010, 0.6, { mood: 'feliz', mira: [-0.6, 0.4], lado: -1, manoI: [-180 - poke, -120], sostieneI: palo(-1.9, 240) });
+  P(ctx, t, NINA, lerp(1450, 1060, k), 1010, 0.55, { mood: 'feliz', mira: [-0.6, 0.2], lado: -1, manoI: [-80, -300], manoD: [80, -300] });
+  signo(ctx, t, 0.7, 1060, 600, '?', '#ffd93d'); etiqueta(ctx, t, 0.9, 'JUST CURIOUS', 960, 160, 80); });
+N[11] = (ctx, a) => escena(ctx, a, { z0: 1.12, z1: 1.18, fx: 700, fy: 560 }, () => { const t = a.t; const k = ease(F(a, 0.2, 0.6));
+  P(ctx, t, YOU, 700, 1060, 1.3, { mood: k > 0.5 ? 'feliz' : 'miedo', cierra: k > 0.5, mira: [0.3, 0], manoI: [-140, -230], manoD: [120, -380 + 160 * k], incl: -0.05 * k });
+  if (k > 0.4) { for (let i = 0; i < 4; i++) { const kk = (t * 0.7 + i / 4) % 1; ctx.save(); ctx.globalAlpha = (1 - kk) * 0.8; nube2(ctx, 900 + kk * 360, 560 - kk * 60, 60 + kk * 80, 36 + kk * 40, '#ffffff'); ctx.restore(); } }
+  gotas(ctx, t, 640, 420, 3); ctx.save(); ctx.translate(1500, 980); lanza(Math.PI + lerp(0.05, 0.55, k), 520)(ctx); ctx.restore();
+  etiqueta(ctx, t, 0.9, 'PHEW', 1260, 260, 110); });
+N[12] = (ctx, a) => escena(ctx, a, {}, () => { const t = a.t; const k = F(a, 0.1, 0.9);
+  for (let i = 0; i < 6; i++) { const kk = clamp(k * 6 - i); if (kk <= 0) continue; ctx.save(); ctx.globalAlpha = kk; ctx.translate(620 + Math.cos(i * 2.1) * 260, 380 + Math.sin(i * 1.7) * 120); ctx.rotate(Math.sin(i) * 0.3); nube2(ctx, 0, 0, 120, 60, '#ffffff'); ctx.strokeStyle = '#2a2230'; ctx.lineWidth = 5; ctx.beginPath(); for (let j = 0; j < 20; j++) ctx.lineTo(-80 + j * 8, Math.sin(j * 1.7 + i) * 20); ctx.stroke(); ctx.restore(); }
+  P(ctx, t, YOU, 640, 1000, 1.05, { mood: 'triste', mira: [0, -0.6], manoD: [80, -440 + Math.sin(t * 8) * 20], manoI: [-140, -260] });
+  P(ctx, t, NEA, 1350, 1000, 1.05, { mood: 'neutral', lado: -1, mira: [-0.6, 0], sostieneD: lanza(-1.45, 520) });
+  etiqueta(ctx, t, 0.9, 'COMPLICATED', 1350, 260, 80); });
+// CAP 2
+N[13] = (ctx, a) => escena(ctx, a, { z0: 1.2, z1: 1.3, fx: 1100, fy: 520 }, () => { const t = a.t; const k = ease(F(a, 0.05, 0.4));
+  P(ctx, t, YOU, 600, 1120, 1.25, { mood: 'sorpresa', boca: 'o', mira: [0.6, 0], manoI: [-130, -220], manoD: [130, -220] });
+  P(ctx, t, NEA, 1340, 1240, 1.6, { mood: 'neutral', lado: -1, cabeza: -0.42 * k, mira: [-0.8, 0.3], manoI: [-80, -240] });
+  lupa(ctx, 840, 460, 0.6, 0.4); signo(ctx, t, 0.8, 1300, 150, '?', '#ffd93d'); etiqueta(ctx, t, 1.2, 'HEAD TILT', 1500, 860, 70); });
+N[14] = (ctx, a) => escena(ctx, a, { chozas: [[1650, 0.55]] }, () => { const t = a.t; const k = F(a, 0.3, 0.5); const sh = Math.sin(t * 6) * 0.2;
+  P(ctx, t, YOU, 760, 1000, 1.1, { mood: 'triste', mira: [0, 0.4], manoD: [100, -330], manoI: [-100, -330], sostieneD: (c) => { c.save(); c.rotate(sh); telefono('NO SIGNAL', 'LANGUAGE ?')(c); c.restore(); } });
+  P(ctx, t, NEA, 1350, 1000, 1.0, { mood: 'feliz', habla: true, lado: -1, mira: [-0.6, 0], manoI: [-180, -300] });
+  for (let i = 0; i < 3; i++) nota(ctx, t, 1250, 500, i);
+  pop(ctx, k, 760, 290, () => texto(ctx, '???', 0, 0, 120, '#ffd93d')); });
+N[15] = (ctx, a) => escena(ctx, a, { hora: 'dia', sinBosque: true, z0: 1.0, z1: 1.08 }, () => { const t = a.t; const k = ease(F(a, 0.2, 0.9)); const br = Math.sin(t * 10) * 30;
+  ctx.beginPath(); ctx.ellipse(1000, 1010, 520, 90, 0, 0, 7); ctx.fillStyle = '#b09068'; ctx.fill(); ctx.beginPath(); ctx.ellipse(1000, 1010, 470, 70, 0, 0, 7); ctx.fillStyle = '#8a6a48'; ctx.fill();
+  ctx.save(); ctx.globalAlpha = k; ctx.translate(1000, 1000); ctx.scale(0.5, 0.25); huesos(ctx, -260, 0, 1); huesos(ctx, 180, 40, 0.8, 0.3); craneo(ctx, 520, 0, 0.5, 'neandertal'); ctx.restore();
+  P(ctx, t, SCI, 700, 1000, 0.85, { mood: 'esfuerzo', incl: 0.3, mira: [0.6, 0.6], manoD: [220 + br, -180], sostieneD: (c) => { rr(c, -6, -50, 12, 80, 6); volumen(c, '#c89a5a', -6, -50, 12, 80, 2); rr(c, -14, 26, 28, 30, 8); volumen(c, '#5a4a3a', -14, 26, 28, 30, 2); } });
+  mapa(ctx, t, 1580, 360, 420, 300, [[-60, -10, 140, 110], [100, 60, 90, 70]], null); ctx.beginPath(); ctx.arc(1610, 380, 16, 0, 7); ctx.fillStyle = '#e8503a'; ctx.fill();
+  etiqueta(ctx, t, 0.6, 'ISRAEL', 1580, 560, 60); etiqueta(ctx, t, 1.0, 'A SPECIAL DIG', 640, 180, 80); });
+N[16] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const k = ease(F(a, 0.1, 0.55));
+  craneo(ctx, 620, 560, 1.4, 'neandertal'); ctx.strokeStyle = '#efe6cc'; ctx.lineWidth = 26; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(640, 760); ctx.lineTo(660, 1000); ctx.stroke();
+  const hx = lerp(700, 1300, k), hy = lerp(820, 520, k); hioides(ctx, hx, hy, 0.4 + k * 0.9, '#fff6c8'); brillos(ctx, t, hx, hy, 90 + k * 60);
+  ctx.save(); ctx.strokeStyle = '#8a8a90'; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(hx + 40, hy - 10); ctx.lineTo(hx + 320, hy - 140); ctx.moveTo(hx + 40, hy + 10); ctx.lineTo(hx + 320, hy - 110); ctx.stroke(); ctx.restore();
+  lupa(ctx, 1300, 520, 1.1 * k + 0.01, 0.5); plano(ctx, 'TINY. DELICATE.', 1360, 880, 70, '#6a4a2a'); etiqueta(ctx, t, 0.7, 'HYOID BONE', 960, 140, 84); }, '#f3e6c8', '#e2cfa6');
+N[17] = (ctx, a) => escena(ctx, a, { z0: 1.05, z1: 1.12 }, () => { const t = a.t; const k = ease(F(a, 0.2, 0.5));
+  P(ctx, t, YOU, 700, 1020, 1.15, { mood: 'sorpresa', mira: [0.5, -0.2], manoD: [90, -310], manoI: [200, -300], sostieneI: (c) => hioides(c, 20, -20, 0.28, '#fff6c8') });
+  rayosX(ctx, t, 1350, 560, 0.75, k); hioides(ctx, 1350, 560, 0.5, '#bfe4ff');
+  texto(ctx, '=', 1040, 520, 140, '#ffd93d'); etiqueta(ctx, t, 0.8, 'ALMOST IDENTICAL', 960, 150, 80); });
+N[18] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const k = F(a, 0.3, 0.45);
+  microscopio(ctx, 380, 900, 1.0); P(ctx, t, SCI, 620, 1080, 0.8, { mood: 'feliz', mira: [-0.6, 0.3], manoI: [-200, -300] });
+  adn(ctx, t, 1250, 520, 1000, 200, { n: 20, resalta: k > 0 ? [9, 12] : null }); etiqueta(ctx, t, 0.4, 'FOXP2', 1250, 300, 90);
+  P(ctx, t, YOU, 1050, 1050, 0.5, { mood: 'feliz', mira: [0.3, -0.4] }); P(ctx, t, NEA, 1450, 1050, 0.5, { mood: 'feliz', mira: [-0.3, -0.4] });
+  pop(ctx, F(a, 0.55, 0.7), 1050, 760, () => check(ctx)); pop(ctx, F(a, 0.65, 0.8), 1450, 760, () => check(ctx)); }, '#eef3f6', '#d4dde4');
+N[19] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', chozas: [[1700, 0.5]], fuego: [960, 950, 700] }, () => { const t = a.t;
+  fuego(ctx, t, 960, 980, 0.6);
+  P(ctx, t, NEA, 680, 1000, 0.95, { mood: 'feliz', habla: true, cierra: true, mira: [0, -0.5], manoD: [160, -360], manoI: [-160, -360] });
+  for (let i = 0; i < 4; i++) nota(ctx, t, 640, 520, i);
+  P(ctx, t, NINA, 1250, 1010, 0.55, { mood: 'feliz', manoD: [40 + Math.sin(t * 9) * 30, -260], manoI: [-40 - Math.sin(t * 9) * 30, -260], lado: -1, mira: [-0.6, 0] });
+  P(ctx, t, MUJ, 1450, 1000, 0.85, { mood: 'feliz', lado: -1, mira: [-0.6, 0] });
+  etiqueta(ctx, t, 0.4, 'WORDS? SONGS?', 960, 160, 76); etiqueta(ctx, t, 1.1, 'HARDWARE: YES', 1400, 300, 64, '#ffffff'); });
+N[20] = (ctx, a) => escena(ctx, a, { humos: [1150], fuego: [1150, 950, 600], z0: 1.06, z1: 1.12, fx: 1100 }, () => { const t = a.t; const k = ease(F(a, 0.35, 0.7));
+  for (const x of [980, 1320]) { rr(ctx, x - 8, 620, 16, 380, 6); volumen(ctx, '#7a5030', x - 8, 620, 16, 380, 2); } rr(ctx, 960, 620, 380, 14, 6); volumen(ctx, '#7a5030', 960, 620, 380, 14, 2);
+  for (let i = 0; i < 4; i++) { if (i === 1 && k > 0.2) continue; ctx.save(); ctx.translate(1020 + i * 90, 640); tira(Math.PI)(ctx); ctx.restore(); }
+  fuego(ctx, t, 1150, 990, 0.5);
+  P(ctx, t, NEA, 1500, 1010, 1.0, { mood: 'neutral', lado: -1, mira: [-0.7, -0.1], manoI: [lerp(-300, -120, k), lerp(-380, -560, k)], sostieneI: k > 0.2 ? tira(0.2) : null });
+  P(ctx, t, YOU, 560, 1010, 1.0, { mood: 'feliz', mira: [0.6, 0], manoD: [80, -380], manoI: [200, -320] });
+  etiqueta(ctx, t, 0.3, 'STARE…', 1500, 300, 66, '#ffffff'); });
+N[21] = (ctx, a) => escena(ctx, a, { chozas: [[1700, 0.5]], humos: [1700] }, () => { const t = a.t; const k = ease(F(a, 0.1, 0.4)); const ch = Math.abs(Math.sin(t * 8)) * 0.4;
+  const mx = lerp(1150, 900, k); P(ctx, t, NEA, 1250, 1010, 1.0, { mood: 'feliz', lado: -1, mira: [-0.7, 0], manoI: [-(1250 - mx), -330], sostieneI: k < 0.9 ? tira(0.3) : null });
+  P(ctx, t, YOU, 650, 1010, 1.0, { mood: 'feliz', mira: [0.6, 0], boca: k >= 0.9 ? (ch > 0.2 ? 'o' : 'sonrisa') : 'sonrisa', manoD: [k >= 0.9 ? 90 : 250, k >= 0.9 ? -380 : -330], sostieneD: k >= 0.9 ? tira(-0.4) : null });
+  pop(ctx, F(a, 0.5, 0.65), 960, 300, () => { tarjeta(ctx, 0, 0, 720, 170, '#fbf6ea', -0.02); plano(ctx, 'GESTURES = UNIVERSAL', 0, 0, 60); }); });
+N[22] = (ctx, a) => escena(ctx, a, { z0: 1.0, z1: 1.06, nieve: 0.6, rachas: 0.6, chozas: [[200, 0.5]], humos: [200] }, () => { const t = a.t; const u = U(a);
+  for (let i = 0; i < 3; i++) bisonte(ctx, t + i, 1500 + i * 120, 860 + (i % 2) * 14, 0.18, { pasta: 1 });
+  P(ctx, t, NEA, lerp(800, 1200, u), 1000, 0.85, { mood: 'neutral', anda: t * 6, lado: 1, mira: [0.7, 0], sostieneD: lanza(-1.3, 460) });
+  P(ctx, t, YOU, lerp(480, 860, u), 1010, 0.8, { mood: 'miedo', anda: t * 7, lado: 1, mira: [0.6, 0], sostieneD: fardoF(0.45), manoD: [60, -300], manoI: [-60, -300] });
+  etiqueta(ctx, t, 0.5, 'HUNTING DAY', 960, 160, 80); signo(ctx, t, 1.2, lerp(480, 860, u), 560, '!', '#ff5a4a'); });
+// CAP 3
+N[23] = (ctx, a) => escena(ctx, a, { z0: 1.25, z1: 1.32, fx: 960, fy: 520, nieve: 0.6, rachas: 0.8 }, () => { const t = a.t;
+  [NEA, NEA2, NEA3, NEA].forEach((sp, i) => { const x = 420 + i * 360; P(ctx, t, sp, x, 1240, 1.25, { mood: 'neutral', mira: [0.3 - i * 0.2, 0], sostieneD: lanza(-1.45, 600) }); vaho(ctx, t + i, x + 30, 640, 1, 0.6);
+    for (let j = 0; j < 5; j++) { const k = 0.5 + 0.5 * Math.sin(t * 4 + i * 2 + j); ctx.save(); ctx.globalAlpha = k; ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.arc(x - 70 + j * 35, 700 + (j % 2) * 30, 6, 0, 7); ctx.fill(); ctx.restore(); } });
+  etiqueta(ctx, t, 0.6, 'FROST ON THEIR BEARDS', 960, 140, 76); });
+N[24] = (ctx, a) => escena(ctx, a, { z0: 1.02, z1: 1.08 }, () => { const t = a.t; const th = Math.max(0, Math.sin(t * 4)) * 120; const k = F(a, 0.2, 0.4);
+  piel(ctx, 1450, 990, 280, 300, '#c8a870'); for (let i = 0; i < 3; i++) { rr(ctx, 1290 + i * 140, 680, 14, 320, 6); volumen(ctx, '#7a5030', 1290 + i * 140, 680, 14, 320, 2); }
+  P(ctx, t, NEA, 1060 + th * 0.3, 1010, 1.0, { mood: 'esfuerzo', incl: 0.08, mira: [0.7, 0], manoD: [160 + th, -260], manoI: [40 + th, -270], sostieneD: lanza(-0.05, 520) });
+  impacto(ctx, t, 1380, 760, ((t * 4 / (2 * Math.PI) + 0.75) % 1) * 2, 120, '#ffd93d');
+  ctx.save(); ctx.globalAlpha = 0.9; ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 8; ctx.setLineDash([16, 14]); ctx.beginPath(); ctx.moveTo(220, 500); ctx.quadraticCurveTo(500, 160, 780, 460); ctx.stroke(); ctx.restore(); tachon(ctx, 500, 360, 520, k);
+  etiqueta(ctx, t, 0.1, 'THROW? NO', 500, 560, 56, '#ffffff'); etiqueta(ctx, t, 0.6, 'STAB UP CLOSE', 1250, 200, 76); });
+N[25] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const k = ease(F(a, 0.2, 0.6)); const tilt = 0.12 * k;
+  ctx.save(); ctx.translate(960, 760); rr(ctx, -20, 0, 40, 260, 10); volumen(ctx, '#6b4a2e', -20, 0, 40, 260, 3); ctx.rotate(tilt); rr(ctx, -640, -16, 1280, 32, 12); volumen(ctx, '#8a5a32', -640, -16, 1280, 32, 3);
+  coche(ctx, 420, -20, 0.95); bisonte(ctx, t, -420, -20, 0.55, {}); ctx.restore();
+  plano(ctx, '~900 kg', 540, 480, 70, '#e8503a'); plano(ctx, 'SMALL CAR', 1400, 560, 54, '#6a4a2a'); etiqueta(ctx, t, 0.9, 'HEAVIER THAN A CAR', 960, 150, 80); }, '#f3e6c8', '#e2cfa6');
+N[26] = (ctx, a) => escena(ctx, a, { z0: 1.05, z1: 1.14, fx: 1100, nieve: 0.3 }, () => { const t = a.t; const k = ease(F(a, 0, 0.7)); const x = lerp(400, 980, k);
+  bisonte(ctx, t, 1400, 990, 0.7, { pasta: 1, dir: -1 });
+  P(ctx, t, NEA, x, 1000, 0.95, { mood: 'esfuerzo', anda: k < 1 ? t * 3 : null, incl: 0.25, mira: [0.7, 0], sostieneD: lanza(-0.25, 520), manoD: [180, -240] });
+  ctx.save(); ctx.strokeStyle = '#ffd93d'; ctx.lineWidth = 8; ctx.setLineDash([16, 12]); ctx.beginPath(); ctx.moveTo(x + 160, 700); ctx.lineTo(1200, 700); ctx.stroke(); ctx.restore();
+  etiqueta(ctx, t, 0.4, "ARM'S REACH", (x + 1360) / 2, 380, 60); if (k >= 1) etiqueta(ctx, t, 1.6, 'STRIKE!', 960, 180, 110, '#ff5a4a', '#ffffff'); });
+
+// CAP 3 (sigue)
+const latido = (ctx, t, x, y, s = 1) => { const b = 1 + 0.18 * Math.max(0, Math.sin(t * 14)); corazon(ctx, x, y, s * b); };
+const pulmon = (ctx, t, x, y, s = 1) => { const b = 1 + 0.08 * Math.sin(t * 10); ctx.save(); ctx.translate(x, y); ctx.scale(s * b, s * b); for (const k of [-1, 1]) { ctx.beginPath(); ctx.ellipse(k * 50, 0, 44, 80, k * 0.15, 0, 7); volumen(ctx, '#e8604a', k * 50 - 44, -80, 88, 160, 3); } rr(ctx, -8, -120, 16, 70, 6); volumen(ctx, '#d0d4dc', -8, -120, 16, 70, 2); ctx.restore(); };
+const trineo = (ctx, x, y, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(ctx, -260, -30, 520, 30, 10); volumen(ctx, '#8a5a32', -260, -30, 520, 30, 3); ctx.strokeStyle = '#6b4a2e'; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(-260, 0); ctx.quadraticCurveTo(-320, 0, -300, -50); ctx.stroke(); ctx.restore(); };
+const marcas = (ctx, x, y, n, col = '#6a3a1a') => { ctx.strokeStyle = col; ctx.lineWidth = 10; ctx.lineCap = 'round'; for (let i = 0; i < n; i++) { const g = Math.floor(i / 5), j = i % 5; ctx.beginPath(); if (j < 4) { ctx.moveTo(x + g * 130 + j * 22, y); ctx.lineTo(x + g * 130 + j * 22, y + 90); } else { ctx.moveTo(x + g * 130 - 10, y + 70); ctx.lineTo(x + g * 130 + 80, y + 20); } ctx.stroke(); } };
+const cueroMarco = (ctx, x, y, s = 1) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); for (const k of [-1, 1]) { rr(ctx, k * 200 - 8, -420, 16, 440, 6); volumen(ctx, '#7a5030', k * 200 - 8, -420, 16, 440, 2); } rr(ctx, -210, -420, 420, 14, 6); volumen(ctx, '#7a5030', -210, -420, 420, 14, 2); rr(ctx, -170, -380, 340, 320, 30); volumen(ctx, '#d8b48a', -170, -380, 340, 320, 4); ctx.strokeStyle = '#6b4a2e'; ctx.lineWidth = 3; for (let i = 0; i < 8; i++) { ctx.beginPath(); ctx.moveTo(-170 + i * 48, -380); ctx.lineTo(-190 + i * 54, -420); ctx.stroke(); } ctx.restore(); };
+const hueso = (rot = 0) => (c) => { c.save(); c.rotate(rot); rr(c, -8, -90, 16, 110, 8); volumen(c, '#efe6cc', -8, -90, 16, 110, 2); c.restore(); };
+
+N[27] = (ctx, a) => escena(ctx, a, { z0: 1.1, z1: 1.18, fx: 700, fy: 700, nieve: 0.3 }, () => { const t = a.t; const k = ease(F(a, 0, 1));
+  for (let i = 0; i < 4; i++) bisonte(ctx, t + i, lerp(1800, 1300, k) + i * 150, 900 + (i % 2) * 20, lerp(0.26, 0.38, k), { pasta: 1, dir: -1 });
+  P(ctx, t, YOU, 620, 1080, 1.1, { mood: 'miedo', sentado: 1, incl: 0.1, mira: [0.8, 0], manoI: [60, -220], manoD: [140, -230] });
+  ctx.beginPath(); ctx.ellipse(700, 1080, 340, 90, 0, Math.PI, 0); volumen(ctx, '#f4f8fc', 360, 990, 680, 90, 4);
+  vaho(ctx, t, 760, 560, 1, 1.2); latido(ctx, t, 420, 380, 0.9); etiqueta(ctx, t, 0.5, 'CLOSER…', 1450, 200, 80); });
+N[28] = (ctx, a) => escena(ctx, a, { z0: 1.05, z1: 1.12, nieve: 0.5, rachas: 1.4 }, () => { const t = a.t; const off = (t * 600) % 400;
+  for (let i = 0; i < 8; i++) { ctx.strokeStyle = 'rgba(255,255,255,0.7)'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(2000 - ((i * 260 + t * 900) % 2200), 1000 + (i % 3) * 30); ctx.lineTo(2080 - ((i * 260 + t * 900) % 2200), 1000 + (i % 3) * 30); ctx.stroke(); }
+  for (let i = 0; i < 3; i++) P(ctx, t + i, [NEA, NEA2, NEA3][i], 1100 + i * 240, 1000, 0.8, { mood: 'esfuerzo', anda: t * 11 + i, incl: 0.15, lado: 1, mira: [0.7, 0], sostieneD: lanza(-0.6, 460) });
+  P(ctx, t, YOU, 560, 1010, 0.85, { mood: 'esfuerzo', anda: t * 12, incl: 0.2, lado: 1, mira: [0.7, 0], manoI: [-160, -200], manoD: [160, -240] });
+  gotas(ctx, t, 520, 560, 3); pulmon(ctx, t, 300, 300, 0.9); etiqueta(ctx, t, 0.5, 'LUNGS BURNING', 640, 160, 70, '#ff5a4a', '#ffffff'); });
+N[29] = (ctx, a) => escena(ctx, a, { z0: 1.25, z1: 1.35, fx: 960, fy: 640, temblor: 4 }, () => { const t = a.t; const k = ease(F(a, 0.1, 0.35));
+  bisonte(ctx, t, 1150, 1080, 1.2, { ira: true, dir: -1 });
+  ctx.save(); ctx.translate(lerp(500, 780, k), lerp(560, 720, k)); lanza(0.5, 700)(ctx); ctx.restore();
+  P(ctx, t, NEA, lerp(260, 420, k), 1100, 1.1, { mood: 'esfuerzo', incl: 0.35, mira: [0.8, 0.3], manoD: [260, -260], manoI: [120, -280] });
+  impacto(ctx, t, 1000, 800, F(a, 0.3, 0.7), 200, '#ffd93d'); etiqueta(ctx, t, 0.8, 'DEEP IN THE SHOULDER', 960, 140, 70); });
+N[30] = (ctx, a) => escena(ctx, a, { z0: 1.0, z1: 1.25, fx: 960, fy: 760, temblor: 7, nieve: 0.3 }, () => { const t = a.t; const k = ease(F(a, 0, 1));
+  bisonte(ctx, t, 1250, 1000, lerp(0.5, 1.05, k), { ira: true, embiste: 0.8, corre: t * 9, dir: -1 });
+  for (let i = 0; i < 5; i++) { ctx.strokeStyle = 'rgba(255,255,255,0.8)'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(1500 + i * 40, 700 + i * 60); ctx.lineTo(1700 + i * 40, 700 + i * 60); ctx.stroke(); }
+  P(ctx, t, YOU, 500, 1010, 1.0, { mood: 'miedo', boca: 'grito', mira: [0.8, 0], manoI: [-180, -360], manoD: [200, -380], incl: Math.sin(t * 30) * 0.02 });
+  signo(ctx, t, 0.2, 500, 470, '!!', '#ff5a4a'); etiqueta(ctx, t, 0.4, 'NOWHERE TO GO', 960, 150, 80); });
+N[31] = (ctx, a) => escena(ctx, a, { z0: 1.15, z1: 1.2, fx: 960, fy: 820, nieve: 0.3 }, () => { const t = a.t;
+  tumbado(ctx, t, YOU, 1300, 880, 0.85, { mood: 'triste', cierra: Math.sin(t * 2) > 0, manoI: [-160, -180], manoD: [160, -180] }, -Math.PI / 2);
+  mareo(ctx, t, 560, 680, 120);
+  salpica(ctx, 960, 980, F(a, 0, 0.4), '#ffffff', 10, 260); etiqueta(ctx, t, 0.5, "CAN'T BREATHE", 960, 200, 80, '#ffffff'); });
+N[32] = (ctx, a) => escena(ctx, a, { z0: 1.04, z1: 1.1, nieve: 0.3 }, () => { const t = a.t; const k = F(a, 0.0, 0.35), k2 = ease(F(a, 0.45, 0.75)); const sh = k < 1 ? Math.sin(t * 30) * 0.25 : 0;
+  bisonte(ctx, t, 1350, 1010, 0.7, { dir: -1, ira: k2 < 0.5 }); if (k2 > 0.5) { ctx.save(); ctx.translate(1300, 800); lanza(0.9, 520)(ctx); ctx.restore(); }
+  P(ctx, t, NEA, lerp(800, 1000, k2), 1010, 1.0, { mood: k < 1 ? 'esfuerzo' : 'enfado', cabeza: sh, incl: k2 * 0.2, mira: [0.7, 0], manoD: [lerp(120, 260, k2), -260], manoI: [lerp(-120, 160, k2), -260], sostieneD: k2 < 0.5 ? lanza(-0.6, 500) : null });
+  if (k < 1) for (let i = 0; i < 6; i++) { const kk = (t * 3 + i / 6) % 1; ctx.beginPath(); ctx.arc(800 + Math.cos(i) * 160 * kk, 520 + Math.sin(i) * 80 * kk, 8, 0, 7); ctx.fillStyle = '#ffffff'; ctx.fill(); }
+  P(ctx, t, YOU, 380, 1030, 0.7, { mood: 'sorpresa', mira: [0.7, 0], sentado: 1 }); etiqueta(ctx, t, 0.3, 'BARELY FLINCHES', 960, 150, 76); });
+N[33] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const buck = Math.sin(t * 6);
+  rayosX(ctx, t, 520, 560, 0.75, 1); for (const [x, y] of [[480, 400], [600, 520], [440, 680]]) rodea(ctx, x, y, 60, 50, F(a, 0.2, 0.5));
+  ctx.save(); ctx.translate(1340, 860); ctx.rotate(buck * 0.15); bisonte(ctx, t, 0, 0, 0.6, { ira: true }); P(ctx, t, { ...YOU, ropa: '#c8423a', sombrero: 'ranger' }, 0, -260, 0.6, { mood: 'miedo', manoD: [160, -380 + buck * 40], manoI: [-60, -120] }); ctx.restore();
+  plano(ctx, 'NEANDERTHAL BONES', 520, 980, 50, '#6a4a2a'); plano(ctx, 'RODEO RIDER', 1340, 980, 50, '#6a4a2a'); texto(ctx, '≈', 930, 560, 140, '#e8503a'); }, '#f3e6c8', '#e2cfa6');
+N[34] = (ctx, a) => escena(ctx, a, { z0: 1.0, z1: 1.06, sinBosque: true }, () => { const t = a.t; const n = Math.floor(lerp(3, 23, F(a, 0, 0.9)));
+  cueva(ctx, t, 960, 1060, 1.35, '#8a7a6a'); ctx.save(); ctx.translate(960, 1060); ctx.beginPath(); ctx.ellipse(0, -200, 560, 340, 0, Math.PI, 0); ctx.fillStyle = '#3a2e26'; ctx.fill(); ctx.restore();
+  marcas(ctx, 560, 660, n, '#e8c890');
+  P(ctx, t, NEA, 1300, 1060, 1.0, { mood: 'neutral', lado: -1, mira: [-0.6, -0.3], manoI: [-200, -400 + Math.sin(t * 8) * 30], sostieneI: piedraM(0, 0.5) });
+  etiqueta(ctx, t, 0.4, 'OVER AND OVER', 960, 150, 80); });
+N[35] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', chozas: [[1600, 0.6]], humos: [1600], z0: 1.0, z1: 1.06 }, () => { const t = a.t; const u = U(a); const x = lerp(400, 1050, u);
+  trineo(ctx, x - 200, 1000, 1.0); bisonte(ctx, t, x - 200, 985, 0.4, { pasta: 1 });
+  for (let i = 0; i < 2; i++) P(ctx, t, [NEA, NEA2][i], x + 180 + i * 150, 1010, 0.8, { mood: 'esfuerzo', anda: t * 5 + i, incl: 0.2, lado: 1, mira: [0.6, 0], manoI: [-200, -230] });
+  for (let i = 0; i < 2; i++) P(ctx, t, [NINA, NINO][i], 1400 + i * 120, 1010, 0.5, { mood: 'feliz', salto: Math.abs(Math.sin(t * 6 + i)) * 30, lado: -1, mira: [-0.6, 0], manoI: [-100, -340], manoD: [100, -340] });
+  etiqueta(ctx, t, 0.6, 'DINNER IS COMING', 960, 160, 80); });
+// CAP 4
+N[36] = (ctx, a) => escena(ctx, a, { chozas: [[1700, 0.55]], humos: [1700] }, () => { const t = a.t; const wob = Math.sin(t * 9) * 0.08;
+  P(ctx, t, NEA, 1250, 1010, 1.05, { mood: 'feliz', anda: t * 4, lado: -1, mira: [-0.6, 0], manoI: [-150, -300], manoD: [150, -300], sostieneD: (c) => { c.save(); c.translate(-150, 0); c.beginPath(); c.ellipse(0, 0, 220, 90, 0.1, 0, 7); volumen(c, '#a8452e', -220, -90, 440, 180, 4); c.restore(); } });
+  P(ctx, t, YOU, 620, 1010, 1.0, { mood: 'esfuerzo', incl: wob, mira: [0, 0.3], manoI: [-70, -160], manoD: [70, -160], sostieneD: (c) => { c.save(); c.translate(-70, 30); carne(0)(c); c.restore(); } });
+  gotas(ctx, t, 560, 420, 3); etiqueta(ctx, t, 0.5, 'WEAKEST HERE', 620, 230, 80, '#ff5a4a', '#ffffff'); });
+N[37] = (ctx, a) => escena(ctx, a, { z0: 1.1, z1: 1.16, fx: 960, fy: 700 }, () => { const t = a.t; const k = ease(F(a, 0.2, 0.8)); const ang = lerp(-0.1, 1.2, k);
+  tronco(ctx, 960, 920, 360, 110);
+  P(ctx, t, YOU, 640, 1080, 0.95, { mood: 'esfuerzo', incl: 0.12, mira: [0.7, 0.2], manoD: [330, lerp(-260, -180, k)], manoI: [-80, -200] });
+  P(ctx, t, TEEN, 1280, 1080, 0.95, { mood: 'feliz', incl: -0.08, lado: -1, mira: [-0.7, 0.2], manoI: [-330, lerp(-260, -180, k)], manoD: [80, -200] });
+  ctx.save(); ctx.translate(960, 860); ctx.rotate(-ang); rr(ctx, -16, -100, 32, 100, 14); ctx.fillStyle = '#e0ac82'; ctx.fill(); ctx.restore(); for (const p of [[600, 900], [700, 980], [1240, 900], [1300, 980]]) {}
+  gotas(ctx, t, 600, 500, 3); multitudPeq(ctx, t); etiqueta(ctx, t, 0.4, 'ARM WRESTLING', 960, 150, 80); });
+const multitudPeq = (ctx, t) => { [NEA, MUJ, NINO, NEA2, NINA].forEach((sp, i) => P(ctx, t + i, sp, 320 + i * 320 + (i > 1 ? 160 : 0), 860, 0.42, { mood: 'feliz', salto: Math.abs(Math.sin(t * 5 + i)) * 16, manoD: [80, -380], manoI: [-80, -380] })); };
+N[38] = (ctx, a) => escena(ctx, a, { chozas: [[1750, 0.5]] }, () => { const t = a.t; const k = ease(F(a, 0.15, 0.45)); const u = F(a, 0.45, 1);
+  P(ctx, t, YOU, 600, 1010, 1.0, { mood: k > 0.5 ? 'triste' : 'esfuerzo', mira: [0.6, -0.2], manoI: [-80, -240], manoD: [80, -240], sostieneD: k < 0.5 ? (c) => fardo(c, -80, 60, 0.6) : null });
+  P(ctx, t, TEEN, lerp(900, 1550, u), 1010, 0.9, { mood: 'feliz', anda: u > 0 ? t * 7 : null, lado: 1, mira: [-0.5, 0], manoI: [-60, -480], manoD: [60, -480], sostieneD: k >= 0.5 ? (c) => fardo(c, -60, -330, 0.7) : null });
+  etiqueta(ctx, t, 0.9, 'SHE MAKES IT LOOK EASY', 960, 150, 70); });
+N[39] = (ctx, a) => escena(ctx, a, { humos: [1350], fuego: [1350, 960, 600] }, () => { const t = a.t; const k = ease(F(a, 0.3, 0.6));
+  fuego(ctx, t, 1350, 990, 0.55); P(ctx, t, MUJ, 1550, 1010, 0.9, { mood: 'neutral', sentado: 1, lado: -1, mira: [-0.6, 0.4], manoI: [-200, -200], sostieneI: corteza('#f4f1ea', 0.2) });
+  P(ctx, t, YOU, lerp(500, 900, F(a, 0, 0.5)), 1010, 0.95, { mood: k > 0.5 ? 'sorpresa' : 'neutral', anda: F(a, 0, 0.5) < 1 ? t * 5 : null, lado: 1, mira: [0.7, 0], sostieneD: (c) => lupa(c, 60, -40, 0.4, 0.3), manoD: [180, -300] });
+  pop(ctx, k, 1000, 400, () => bombilla(ctx, t, 0, 0, 0.7, 1)); etiqueta(ctx, t, 0.9, 'SURPRISE #2', 960, 150, 80); });
+N[40] = (ctx, a) => escena(ctx, a, { z0: 1.3, z1: 1.4, fx: 960, fy: 880, fuego: [960, 950, 700] }, () => { const t = a.t; const k = F(a, 0, 1);
+  for (let i = 0; i < 5; i++) { ctx.save(); ctx.translate(960, 990); ctx.rotate(-0.9 + i * 0.45); rr(ctx, -12, -150, 24, 150, 10); volumen(ctx, '#6b4a2e', -12, -150, 24, 150, 2); ctx.restore(); }
+  fuego(ctx, t, 960, 1000, 0.7); ctx.save(); ctx.translate(960, 950); ctx.rotate(0.1); rr(ctx, -110, -30, 220, 60, 28); volumen(ctx, tono('#f4f1ea', -0.3 * k), -110, -30, 220, 60, 4); ctx.restore();
+  for (let i = 0; i < Math.round(k * 4); i++) { ctx.beginPath(); ctx.ellipse(900 + i * 40, 990, 12, 18, 0, 0, 7); ctx.fillStyle = '#1a1412'; ctx.fill(); }
+  relojArena(ctx, t, 1500, 700, 0.8, k); etiqueta(ctx, t, 0.4, 'SLOW HEAT', 960, 520, 80); });
+N[41] = (ctx, a) => escena(ctx, a, { z0: 1.2, z1: 1.28, fx: 960, fy: 640, fuego: [700, 950, 600] }, () => { const t = a.t; const k = F(a, 0.2, 0.9); const wr = Math.sin(t * 8);
+  P(ctx, t, MUJ, 760, 1160, 1.2, { mood: 'esfuerzo', mira: [0.6, 0.6], manoD: [260 + wr * 30, -300 + wr * 30], manoI: [200, -260] });
+  ctx.save(); ctx.translate(1150, 780); lanza(-0.2, 500)(ctx); ctx.restore();
+  ctx.save(); ctx.translate(1080 + 0, 750); ctx.strokeStyle = '#3a2a1a'; ctx.lineWidth = 7; for (let i = 0; i < Math.round(k * 7); i++) { ctx.beginPath(); ctx.moveTo(-20 + i * 14, -30); ctx.lineTo(-10 + i * 14, 30); ctx.stroke(); } ctx.restore();
+  gotas(ctx, t, 1180, 760, 2, '#1a1412'); etiqueta(ctx, t, 0.4, 'GLUE + BIND', 960, 160, 80); });
+N[42] = (ctx, a) => escena(ctx, a, { fuego: [1100, 950, 700] }, () => { const t = a.t; const k = F(a, 0.3, 0.45); const burn = k > 0;
+  fuego(ctx, t, 1100, 990, burn ? 1.1 : 0.5);
+  P(ctx, t, YOU, 760, 1010, 1.0, { mood: burn ? 'miedo' : 'esfuerzo', hollin: burn, mira: [0.6, 0.3], manoD: [260, -260], manoI: [180, -240], incl: burn ? -0.15 : 0.05, sostieneD: corteza('#3a2a20', 0.3) });
+  if (burn) { humo(ctx, t, 1050, 600, 1.4, '#4a4448'); impacto(ctx, t, 1100, 800, F(a, 0.3, 0.6), 220, '#ff9a40'); }
+  P(ctx, t, MUJ, 1500, 1010, 0.9, { mood: 'feliz', lado: -1, mira: [-0.7, 0], manoI: [-80, -260] });
+  etiqueta(ctx, t, 0.6, 'HARDER THAN IT LOOKS', 960, 150, 76); });
+N[43] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const it = [['POTTERY', (c) => { c.beginPath(); c.moveTo(-60, -60); c.quadraticCurveTo(-90, 60, 0, 70); c.quadraticCurveTo(90, 60, 60, -60); c.closePath(); volumen(c, '#c87a4a', -90, -60, 180, 130, 3); }, 0], ['MANUAL', (c) => { tarjeta(c, 0, 0, 130, 160, '#ffffff', 0, null); for (let i = 0; i < 5; i++) { c.fillStyle = '#9aa'; c.fillRect(-45, -50 + i * 24, 90, 8); } }, 0], ['FIRE', (c) => fuego(c, t, 0, 60, 0.4), 1], ['PATIENCE', (c) => relojArena(c, t, 0, 0, 0.45, (t * 0.3) % 1), 1]];
+  it.forEach(([n, f, ok], i) => { const x = 360 + i * 400; pop(ctx, F(a, 0.05 + i * 0.15, 0.2 + i * 0.15), x, 520, () => { ctx.beginPath(); ctx.arc(0, 0, 140, 0, 7); volumen(ctx, '#fbf6ea', -140, -140, 280, 280, 4); f(ctx); plano(ctx, n, 0, 210, 50, '#2a2230'); }); if (!ok) tachon(ctx, x, 520, 260, F(a, 0.2 + i * 0.15, 0.35 + i * 0.15)); else pop(ctx, F(a, 0.4 + i * 0.12, 0.55 + i * 0.12), x + 110, 400, () => check(ctx, 1.2)); });
+  plano(ctx, 'THE RECIPE', 960, 150, 80, '#6a4a2a'); }, '#f3e6c8', '#e2cfa6');
+N[44] = (ctx, a) => escena(ctx, a, { chozas: [[1700, 0.5]], z0: 1.05, z1: 1.1 }, () => { const t = a.t;
+  P(ctx, t, YOU, 700, 1010, 1.0, { mood: 'feliz', mira: [0.6, -0.2], manoD: [180, -360] }); P(ctx, t, MUJ, 1220, 1010, 1.0, { mood: 'feliz', lado: -1, mira: [-0.6, -0.2], manoI: [-180, -360] });
+  bombilla(ctx, t, 700, 330, 0.7, 1); bombilla(ctx, t, 1220, 330, 0.7, 1); pop(ctx, F(a, 0.3, 0.5), 960, 460, () => texto(ctx, '=', 0, 0, 140, '#ffd93d'));
+  etiqueta(ctx, t, 0.7, 'CLEVER, BOTH OF US', 960, 150, 76); });
+N[45] = (ctx, a) => escena(ctx, a, { chozas: [[200, 0.5]], humos: [200] }, () => { const t = a.t; const sc = Math.sin(t * 7);
+  cueroMarco(ctx, 1050, 1000, 1.0);
+  P(ctx, t, MUJ, 1400, 1010, 0.95, { mood: 'esfuerzo', lado: -1, mira: [-0.7, -0.2], manoI: [-250, -440 + sc * 80], sostieneI: hueso(-0.8) });
+  ctx.save(); ctx.translate(500, 1000); rr(ctx, -10, -420, 20, 420, 6); volumen(ctx, '#7a5030', -10, -420, 20, 420, 2); ctx.restore();
+  P(ctx, t, { ...MUJ, ropa: '#a07a50', pants: '#7a5a3a' }, 500, 920, 0.6, { mood: 'neutral', mira: [0, 0] });
+  etiqueta(ctx, t, 0.5, 'CRAFTED WITH CARE', 960, 150, 76); });
+N[46] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const k = ease(F(a, 0.1, 0.8));
+  rr(ctx, 260, 640, 1400, 26, 13); volumen(ctx, '#8a5a32', 260, 640, 1400, 26, 3);
+  for (const [x, l] of [[260, '400,000 YA'], [1660, '40,000 YA']]) { rr(ctx, x - 6, 600, 12, 100, 6); ctx.fillStyle = '#6b4a2e'; ctx.fill(); plano(ctx, l, x, 760, 48, '#6a4a2a'); }
+  P(ctx, t, NEA, lerp(300, 1580, k), 630, 0.6, { mood: 'feliz', anda: k < 1 ? t * 7 : null, lado: 1, mira: [0.6, 0], sostieneD: lanza(-1.3, 340) });
+  etiqueta(ctx, t, 0.3, 'STRONG + SMART', 960, 200, 90); plano(ctx, '≈ 360,000 YEARS', 960, 900, 70, '#e8503a'); }, '#f3e6c8', '#e2cfa6');
+N[47] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', chozas: [[1700, 0.5]], fuego: [960, 960, 800], rachas: 0.8 }, () => { const t = a.t; const k = ease(F(a, 0, 0.7));
+  fuego(ctx, t, 960, 990, 0.8); tronco(ctx, 640, 1010, 260, 60); tronco(ctx, 1280, 1010, 260, 60);
+  P(ctx, t, NEA, lerp(200, 600, k), 1010, 0.8, { mood: 'feliz', anda: k < 1 ? t * 6 : null, sentado: k >= 1 ? 1 : 0, lado: 1, mira: [0.6, 0] });
+  P(ctx, t, MUJ, lerp(1750, 1320, k), 1010, 0.8, { mood: 'feliz', anda: k < 1 ? t * 6 : null, sentado: k >= 1 ? 1 : 0, lado: -1, mira: [-0.6, 0] });
+  P(ctx, t, NINA, lerp(1900, 1180, k), 1010, 0.5, { mood: 'feliz', anda: k < 1 ? t * 7 : null, lado: -1, mira: [-0.6, 0] });
+  P(ctx, t, YOU, lerp(60, 760, k), 1010, 0.8, { mood: 'feliz', anda: k < 1 ? t * 6 : null, sentado: k >= 1 ? 1 : 0, lado: 1, mira: [0.6, 0] });
+  chispas(ctx, t, 960, 900, 12); etiqueta(ctx, t, 0.6, 'GATHER ROUND', 960, 160, 80); });
+// CAP 5
+N[48] = (ctx, a) => dato(ctx, a, () => { const t = a.t;
+  mapa(ctx, t, 960, 560, 1300, 720, [[-260, -80, 340, 200, 0.2], [180, 60, 260, 160], [400, 220, 200, 120]], null);
+  [[-380, -120], [-200, -40], [-60, -160], [60, 20], [-280, 80], [260, 120], [420, 220], [140, -60]].forEach(([x, y], i) => pop(ctx, F(a, 0.08 + i * 0.09, 0.2 + i * 0.09), 960 + x, 560 + y, () => fuego(ctx, t + i, 0, 30, 0.28)));
+  plano(ctx, 'EUROPE', 700, 380, 50, '#6a4a2a'); plano(ctx, 'MIDDLE EAST', 1380, 860, 44, '#6a4a2a'); etiqueta(ctx, t, 0.2, 'HEARTHS EVERYWHERE', 960, 140, 76); }, '#f3e6c8', '#e2cfa6');
+N[49] = (ctx, a) => escena(ctx, a, { hora: 'noche', fuego: [1200, 950, 800], z0: 1.15, z1: 1.22, fx: 760, fy: 620 }, () => { const t = a.t; const ch = Math.abs(Math.sin(t * 7));
+  fuego(ctx, t, 1250, 1000, 0.7);
+  P(ctx, t, YOU, 760, 1080, 1.2, { mood: 'feliz', cierra: true, boca: ch > 0.5 ? 'o' : 'sonrisa', mira: [0.4, 0], manoD: [110, -330 + ch * 20], sostieneD: tira(-0.3) });
+  for (let i = 0; i < 3; i++) { const kk = (t * 0.6 + i / 3) % 1; ctx.save(); ctx.globalAlpha = 1 - kk; corazon(ctx, 960 + i * 60, 520 - kk * 200, 0.4 + kk * 0.3); ctx.restore(); }
+  humo(ctx, t, 900, 520, 0.6, '#f4f0ea'); gotas(ctx, t, 900, 720, 2, '#f0c060'); etiqueta(ctx, t, 0.6, 'BEST MEAL EVER', 1350, 260, 76); });
+N[50] = (ctx, a) => escena(ctx, a, { hora: 'noche', fuego: [700, 950, 800], z0: 1.25, z1: 1.32, fx: 1050, fy: 560 }, () => { const t = a.t;
+  fuego(ctx, t, 650, 1000, 0.6);
+  P(ctx, t, ANC, 1050, 1180, 1.3, { mood: 'triste', mira: [-0.4, 0], manoI: [-180, -240], manoD: [60, -120] });
+  ctx.save(); ctx.globalAlpha = 0.75; ctx.beginPath(); ctx.arc(1050 + 40 * 1.3, 1180 - 262 * 1.3 - 118 * 1.3 - 8, 26, 0, 7); ctx.fillStyle = '#e8ecf0'; ctx.fill(); ctx.restore();
+  rodea(ctx, 1110, 640, 90, 80, F(a, 0.1, 0.4)); rodea(ctx, 1140, 1000, 90, 160, F(a, 0.45, 0.75));
+  tarjeta(ctx, 1550, 420, 420, 220, '#fbf6ea', 0.03); plano(ctx, 'BLIND EYE', 1550, 380, 50); plano(ctx, 'WITHERED ARM', 1550, 460, 50, '#e8503a'); });
+N[51] = (ctx, a) => escena(ctx, a, { hora: 'noche', fuego: [900, 950, 900] }, () => { const t = a.t; const k = ease(F(a, 0.05, 0.5)), k2 = ease(F(a, 0.5, 0.85));
+  fuego(ctx, t, 900, 1000, 0.7); P(ctx, t, ANC, 1150, 1010, 0.9, { mood: k2 > 0.5 ? 'feliz' : 'neutral', sentado: 1, lado: -1, mira: [-0.5, 0] });
+  P(ctx, t, NINO, lerp(1700, 1340, k), 1010, 0.55, { mood: 'feliz', anda: k < 1 ? t * 7 : null, lado: -1, mira: [-0.6, 0], manoI: [-180, -260], sostieneI: tira(0.4) });
+  P(ctx, t, MUJ, lerp(1700, 1360, k2), 1010, 0.85, { mood: 'feliz', anda: k2 > 0 && k2 < 1 ? t * 6 : null, lado: -1, mira: [-0.6, 0.2], manoI: [-250, -330], manoD: [-160, -360] });
+  if (k2 > 0.6) { ctx.save(); ctx.translate(1150, 820); piel(ctx, 0, 40, 220, 120, '#9a6a3e'); ctx.restore(); }
+  etiqueta(ctx, t, 0.8, 'WARMEST SPOT', 960, 160, 80); });
+
+// CAP 5 (sigue)
+const escudo = (ctx, x, y, s = 1, col = '#4aa0e8') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(0, -150); ctx.quadraticCurveTo(130, -130, 130, -60); ctx.quadraticCurveTo(130, 90, 0, 160); ctx.quadraticCurveTo(-130, 90, -130, -60); ctx.quadraticCurveTo(-130, -130, 0, -150); ctx.closePath(); volumen(ctx, col, -130, -150, 260, 310, 5); ctx.restore(); };
+const placa = (ctx, x, y, txt, col = '#ffd93d') => { ctx.save(); ctx.translate(x, y); rr(ctx, -60, -26, 120, 52, 20); ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = '#2a2230'; ctx.lineWidth = 4; ctx.stroke(); texto(ctx, txt, 0, 2, 30, '#2a2230'); ctx.restore(); };
+const estrella = (ctx, t, x0, y0) => { const k = (t * 0.5) % 1; ctx.save(); ctx.globalAlpha = 1 - k; ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(x0 + k * 600, y0 + k * 200); ctx.lineTo(x0 + k * 600 - 120, y0 + k * 200 - 40); ctx.stroke(); ctx.restore(); };
+
+N[52] = (ctx, a) => dato(ctx, a, () => { const t = a.t;
+  mapa(ctx, t, 760, 560, 1000, 620, [[-100, 0, 320, 200], [200, 120, 220, 140]], [120, 60], F(a, 0.1, 0.5));
+  pop(ctx, F(a, 0.3, 0.5), 880, 470, () => placa(ctx, 0, 0, 'IRAQ', '#ff5a4a'));
+  pop(ctx, F(a, 0.45, 0.7), 1500, 600, () => { cueva(ctx, t, 0, 140, 0.7); plano(ctx, 'SHANIDAR', 0, 220, 50, '#6a4a2a'); });
+  etiqueta(ctx, t, 0.2, 'A REAL SKELETON', 960, 140, 76); }, '#f3e6c8', '#e2cfa6');
+N[53] = (ctx, a) => escena(ctx, a, { hora: ['dia', 'atardecer', 'noche', 'alba'][Math.floor(F(a, 0, 1) * 3.99)], nieve: 0.4, chozas: [[1500, 0.6]], humos: [1500] }, () => { const t = a.t; const n = Math.floor(lerp(1, 12, F(a, 0, 1)));
+  P(ctx, t, ANC, 960, 1010, 1.0, { mood: 'feliz', sentado: 1, mira: [0, 0] }); P(ctx, t, NINO, 700, 1010, 0.55, { mood: 'feliz', lado: 1, mira: [0.6, 0] });
+  relojArena(ctx, t, 400, 500, 0.7, (t * 0.5) % 1); plano(ctx, n + ' WINTERS', 400, 720, 60, '#ffffff'); etiqueta(ctx, t, 0.2, 'YEARS GO BY', 960, 150, 80); });
+N[54] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', fuego: [960, 960, 800] }, () => { const t = a.t;
+  fuego(ctx, t, 960, 1000, 0.6); P(ctx, t, ANC, 960, 1060, 0.95, { mood: 'feliz', sentado: 1, mira: [0, 0] });
+  [[NEA, 560, 1], [MUJ, 720, 1], [NINA, 1180, -1], [NEA2, 1360, -1]].forEach(([sp, x, l], i) => P(ctx, t + i, sp, x, 1010, sp === NINA ? 0.5 : 0.8, { mood: 'feliz', lado: l, mira: [l * 0.6, 0], manoD: l > 0 ? [180, -260] : undefined, manoI: l < 0 ? [-180, -260] : undefined }));
+  tarjeta(ctx, 960, 260, 420, 120, '#fbf6ea', -0.03); plano(ctx, 'BRUTES?', 960, 262, 70, '#2a2230'); tachon(ctx, 960, 260, 380, F(a, 0.3, 0.55));
+  pop(ctx, F(a, 0.6, 0.8), 1300, 330, () => corazon(ctx, 0, 0, 0.8)); });
+N[55] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const b = 1 + 0.08 * Math.max(0, Math.sin(t * 6));
+  craneo(ctx, 760, 560, 1.4, 'neandertal'); pop(ctx, F(a, 0.3, 0.55), 1280, 520, () => { ctx.scale(b, b); corazon(ctx, 0, 0, 1.6); });
+  plano(ctx, 'HE WAS CARED FOR', 960, 920, 70, '#e8503a'); }, '#f3e6c8', '#e2cfa6');
+N[56] = (ctx, a) => escena(ctx, a, { hora: 'noche', chozas: [[600, 0.7], [1300, 0.6]], fuego: [960, 960, 400] }, () => { const t = a.t;
+  fuego(ctx, t, 960, 1000, 0.3); estrella(ctx, t, 300, 120); zzz(ctx, t, 640, 640); zzz(ctx, t + 1, 1330, 700);
+  etiqueta(ctx, t, 0.4, 'ALL QUIET', 960, 150, 80); });
+// CAP 6
+N[57] = (ctx, a) => escena(ctx, a, { hora: 'noche', z0: 1.25, z1: 1.35, fx: 900, fy: 560 }, () => { const t = a.t; const pal = Math.sin(t * 16) > 0.3;
+  P(ctx, t, YOU, 900, 1200, 1.3, { mood: 'triste', boca: pal ? 'grito' : null, mira: [0.3, 0], manoD: [150, -480], incl: Math.sin(t * 20) * 0.03 });
+  diente(ctx, t, 1400, 520, 1.1, 1); for (let i = 0; i < 6; i++) { const an = i * 1.05 + t * 3; ctx.strokeStyle = '#ff5a4a'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(1400 + Math.cos(an) * 160, 520 + Math.sin(an) * 160); ctx.lineTo(1400 + Math.cos(an) * 220, 520 + Math.sin(an) * 220); ctx.stroke(); }
+  etiqueta(ctx, t, 0.3, 'TOOTHACHE', 960, 270, 80, '#ff5a4a', '#ffffff'); });
+N[58] = (ctx, a) => escena(ctx, a, { hora: 'noche', chozas: [[400, 0.7], [1500, 0.7]] }, () => { const t = a.t;
+  P(ctx, t, YOU, 960, 1010, 0.9, { mood: 'triste', boca: 'grito', mira: [0, -0.3], manoD: [120, -420], manoI: [-120, -420] });
+  asoma(ctx, t, 400, 1000, 0.7, NEA, F(a, 0.2, 0.4), [0.8, 0]); asoma(ctx, t, 1500, 1000, 0.7, MUJ, F(a, 0.35, 0.55), [-0.8, 0]);
+  signo(ctx, t, 0.1, 960, 440, 'OWWW', '#ff5a4a'); signo(ctx, t, 0.5, 420, 620, '?', '#ffd93d'); signo(ctx, t, 0.6, 1500, 620, '?', '#ffd93d'); });
+N[59] = (ctx, a) => escena(ctx, a, { hora: 'noche', chozas: [[1700, 0.6]], fuego: [500, 950, 500] }, () => { const t = a.t; const k = ease(F(a, 0, 0.6));
+  fuego(ctx, t, 400, 1000, 0.4);
+  P(ctx, t, YOU, 760, 1010, 0.9, { mood: 'triste', sentado: 1, lado: 1, mira: [0.6, 0], manoD: [110, -330] });
+  P(ctx, t, ANC, lerp(1700, 1080, k), 1010, 0.9, { mood: 'feliz', anda: k < 1 ? t * 4 : null, lado: -1, mira: [-0.6, 0], manoI: [-220, -320], sostieneI: corteza('#f4f1ea', 0.2) });
+  etiqueta(ctx, t, 0.7, 'TRY THIS', 960, 150, 80); });
+N[60] = (ctx, a) => escena(ctx, a, { hora: 'noche', z0: 1.25, z1: 1.32, fx: 960, fy: 560 }, () => { const t = a.t; const ch = Math.sin(t * 9);
+  P(ctx, t, YOU, 960, 1200, 1.3, { mood: 'aburrido', cierra: ch > 0, boca: ch > 0 ? 'o' : null, mira: [0, 0], manoD: [90, -470], sostieneD: corteza('#f4f1ea', 1.3), incl: ch * 0.02 });
+  for (let i = 0; i < 3; i++) { ctx.save(); ctx.globalAlpha = 0.8; ctx.fillStyle = '#9acd5a'; ctx.beginPath(); ctx.arc(1300 + i * 40, 420 - ((t * 60 + i * 50) % 150), 14, 0, 7); ctx.fill(); ctx.restore(); }
+  etiqueta(ctx, t, 0.3, 'BITTER!', 1400, 260, 90, '#9acd5a'); });
+N[61] = (ctx, a) => escena(ctx, a, { z0: 1.05, z1: 1.1, sinBosque: true }, () => { const t = a.t;
+  alamo(ctx, t, 960, 1010, 1.3); P(ctx, t, ANC, 1300, 1010, 0.8, { mood: 'feliz', lado: -1, mira: [-0.6, -0.3], manoI: [-220, -320] });
+  pop(ctx, F(a, 0.2, 0.45), 960, 300, () => { tarjeta(ctx, 0, 0, 440, 120, '#2fb36a', 0, null); texto(ctx, '+ PHARMACY', 0, 4, 56, '#ffffff'); });
+  plano(ctx, 'POPLAR BARK = SALICYLIC ACID', 960, 1060, 46, '#2a2230'); });
+N[62] = (ctx, a) => dato(ctx, a, () => { const t = a.t;
+  mapa(ctx, t, 700, 560, 900, 620, [[-160, 40, 360, 220]], [-100, 0], F(a, 0.1, 0.5)); pop(ctx, F(a, 0.3, 0.5), 600, 470, () => placa(ctx, 0, 0, 'SPAIN', '#ff5a4a'));
+  pop(ctx, F(a, 0.45, 0.7), 1450, 560, () => { craneo(ctx, 0, 0, 1.0, 'neandertal'); ctx.beginPath(); ctx.ellipse(70, 60, 60, 44, 0, 0, 7); ctx.fillStyle = 'rgba(255,90,74,0.55)'; ctx.fill(); });
+  plano(ctx, 'EL SIDRÓN', 1450, 860, 56, '#6a4a2a'); plano(ctx, 'ABSCESS', 1450, 930, 44, '#e8503a'); }, '#f3e6c8', '#e2cfa6');
+N[63] = (ctx, a) => escena(ctx, a, { sinBosque: true, z0: 1.15, z1: 1.2, fx: 960, fy: 700 }, () => { const t = a.t; const ch = Math.sin(t * 8);
+  cueva(ctx, t, 960, 1080, 1.4, '#8a7a6a'); ctx.save(); ctx.translate(960, 1080); ctx.beginPath(); ctx.ellipse(0, -200, 560, 340, 0, Math.PI, 0); ctx.fillStyle = '#3a2e26'; ctx.fill(); ctx.restore();
+  P(ctx, t, NEA, 960, 1080, 1.05, { mood: 'triste', sentado: 1, cierra: ch > 0, boca: ch > 0 ? 'o' : null, mira: [0, 0], manoD: [90, -460], sostieneD: corteza('#f4f1ea', 1.3) });
+  etiqueta(ctx, t, 0.3, '50,000 YEARS AGO', 960, 260, 76); });
+N[64] = (ctx, a) => escena(ctx, a, { chozas: [[1700, 0.5]], z0: 1.08, z1: 1.12 }, () => { const t = a.t; const k = F(a, 0.1, 0.8);
+  P(ctx, t, YOU, 960, 1010, 1.0, { mood: 'sorpresa', mira: [0, 0.4], manoI: [-200, -260], manoD: [200, -260] });
+  for (const s of [-1, 1]) { ctx.save(); ctx.translate(960 + s * 150, 820); rr(ctx, -40, 0, 80, 70, 14); volumen(ctx, '#f0f0f4', -40, 0, 80, 70, 2); ctx.restore(); }
+  const it = [(c) => telefono(c, 0.5), (c) => { ctx.beginPath(); ctx.arc(0, 0, 18, 0, 7); ctx.fillStyle = '#c0c4cc'; ctx.fill(); }, (c) => { rr(c, -30, -8, 60, 16, 6); c.fillStyle = '#ffd93d'; c.fill(); }];
+  it.forEach((f, i) => { const kk = F(a, 0.1 + i * 0.15, 0.4 + i * 0.15); if (kk <= 0) return; ctx.save(); ctx.translate(960 + (i - 1) * 180, 880 + kk * 120); ctx.rotate(kk * 3); f(ctx); ctx.restore(); });
+  etiqueta(ctx, t, 0.5, 'NOTHING USEFUL', 960, 150, 80); });
+N[65] = (ctx, a) => dato(ctx, a, () => { const t = a.t;
+  pop(ctx, F(a, 0.05, 0.3), 960, 540, () => { aguja(ctx, 0, 0, 2.2, 0.5, 1); });
+  brillos(ctx, t, 1150, 420, 100, '#ffd93d'); rodea(ctx, 1200, 420, 90, 90, F(a, 0.3, 0.6)); plano(ctx, 'THE EYE', 1380, 340, 54, '#e8503a');
+  plano(ctx, 'BONE NEEDLE', 960, 920, 70, '#6a4a2a'); }, '#f3e6c8', '#e2cfa6');
+N[66] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const sh = Math.sin(t * 9) * 30;
+  ctx.save(); ctx.translate(760 + sh, 560); ctx.beginPath(); ctx.ellipse(0, 0, 260, 80, 0, 0, Math.PI); ctx.closePath(); volumen(ctx, '#b08a5a', -260, 0, 520, 80, 3);
+  ctx.strokeStyle = '#6b4a2e'; ctx.lineWidth = 3; for (let i = -5; i <= 5; i++) { ctx.beginPath(); ctx.moveTo(i * 44, 0); ctx.lineTo(i * 36, 70); ctx.stroke(); } ctx.restore();
+  for (let i = 0; i < 8; i++) { const yy = 660 + ((t * 300 + i * 70) % 400); ctx.beginPath(); ctx.arc(700 + (i % 4) * 40, yy, 8, 0, 7); ctx.fillStyle = '#9a8060'; ctx.fill(); }
+  pop(ctx, F(a, 0.4, 0.6), 1400, 540, () => { tarjeta(ctx, 0, 0, 460, 150, '#ff5a4a', -0.05, null); texto(ctx, 'NOT FOUND', 0, 4, 70, '#ffffff'); });
+  plano(ctx, 'NO NEANDERTHAL NEEDLE… YET', 960, 960, 50, '#6a4a2a'); }, '#f3e6c8', '#e2cfa6');
+N[67] = (ctx, a) => escena(ctx, a, { nieve: 1, rachas: 2, viento: 1 }, () => { const t = a.t; const tr = Math.sin(t * 30) * 0.03;
+  P(ctx, t, HUM, 620, 1010, 1.0, { mood: 'feliz', mira: [0.4, 0] }); P(ctx, t, NEA, 1300, 1010, 1.0, { mood: 'miedo', incl: tr, mira: [-0.4, 0], manoI: [-120, -300], manoD: [120, -300] });
+  plano(ctx, 'FITTED', 620, 1080, 56, '#2fb36a'); plano(ctx, 'DRAPED', 1300, 1080, 56, '#e8503a');
+  for (let i = 0; i < 4; i++) { ctx.strokeStyle = 'rgba(255,255,255,0.9)'; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(1500 - i * 30, 600 + i * 60 + Math.sin(t * 9 + i) * 10); ctx.lineTo(1380 - i * 30, 600 + i * 60); ctx.stroke(); }
+  etiqueta(ctx, t, 0.3, 'BLIZZARD TEST', 960, 150, 80); });
+N[68] = (ctx, a) => escena(ctx, a, { chozas: [[200, 0.5], [1750, 0.5]], humos: [200, 1750] }, () => { const t = a.t; const k = ease(F(a, 0, 0.5)), k2 = F(a, 0.5, 0.8);
+  P(ctx, t, NEA, lerp(500, 820, k), 1010, 0.95, { mood: 'feliz', anda: k < 1 ? t * 5 : null, lado: 1, mira: [0.6, 0], manoD: [200, -300], sostieneD: k2 < 0.5 ? (c) => fardo(c, 40, 0, 0.5) : piedraM(0, 0.6) });
+  P(ctx, t, HUM, lerp(1450, 1120, k), 1010, 0.95, { mood: 'feliz', anda: k < 1 ? t * 5 : null, lado: -1, mira: [-0.6, 0], manoI: [-200, -300], sostieneI: k2 < 0.5 ? piedraM(0, 0.6) : (c) => fardo(c, -40, 0, 0.5) });
+  pop(ctx, F(a, 0.7, 0.9), 960, 420, () => corazon(ctx, 0, 0, 0.7)); etiqueta(ctx, t, 0.4, 'TRADE', 960, 150, 80); });
+// CAP 7
+N[69] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const k = ease(F(a, 0, 0.6));
+  ctx.save(); ctx.translate(960, 560); ctx.scale(lerp(1, 0.3, k), lerp(1, 0.3, k)); ctx.globalAlpha = 1 - k * 0.8; P(ctx, t, YOU, 0, 400, 1.1, { mood: 'sorpresa', mira: [0, 0] }); ctx.restore();
+  ctx.save(); ctx.globalAlpha = k; adn(ctx, t, 960, 540, 1100, 400, { n: 16, resalta: [5, 11], col: '#4aa0e8' }); ctx.restore();
+  etiqueta(ctx, t, 0.6, 'ZOOM INTO YOU', 960, 140, 76); }, '#f3e6c8', '#e2cfa6');
+N[70] = (ctx, a) => escena(ctx, a, { hora: 'alba', chozas: [[1700, 0.6]], humos: [1700] }, () => { const t = a.t; const k = ease(F(a, 0.2, 0.6));
+  [[NEA2, 1250], [NINA, 1450], [ANC, 1620]].forEach(([sp, x], i) => P(ctx, t + i, sp, x, 1010, sp === NINA ? 0.5 : 0.8, { mood: 'feliz', lado: -1, mira: [-0.6, 0] }));
+  P(ctx, t, MUJ, 1050, 1010, 0.9, { mood: 'feliz', lado: -1, mira: [-0.6, 0], manoI: [-240, lerp(-300, -440, k)], manoD: [-180, lerp(-300, -440, k)] });
+  P(ctx, t, k > 0.8 ? { ...YOU, pieles: true } : YOU, 720, 1010, 0.95, { mood: k > 0.8 ? 'feliz' : 'sorpresa', lado: 1, mira: [0.6, 0] });
+  if (k < 0.8) { ctx.save(); ctx.translate(lerp(960, 760, k), lerp(600, 680, k)); piel(ctx, 0, 0, 240, 140, '#9a6a3e'); ctx.restore(); }
+  etiqueta(ctx, t, 0.7, 'ONE OF US', 960, 150, 80); });
+N[71] = (ctx, a) => escena(ctx, a, { chozas: [[1750, 0.5]], humos: [1750] }, () => { const t = a.t;
+  P(ctx, t, NEA, 700, 1010, 0.95, { mood: 'feliz', lado: 1, mira: [0.6, 0], manoD: [200, -300] }); P(ctx, t, HUM, 1220, 1010, 0.95, { mood: 'feliz', lado: -1, mira: [-0.6, 0], manoI: [-200, -300] });
+  P(ctx, t, NINO, 960, 1010, 0.5, { mood: 'feliz', salto: Math.abs(Math.sin(t * 5)) * 30, manoI: [-120, -360], manoD: [120, -360] });
+  pop(ctx, F(a, 0.3, 0.5), 960, 400, () => corazon(ctx, 0, 0, 0.9)); etiqueta(ctx, t, 0.5, 'MIXED FAMILIES', 960, 150, 80); });
+N[72] = (ctx, a) => escena(ctx, a, { sinBosque: true }, () => { const t = a.t;
+  const sps = [YOU, HUM, MUJ, { ...YOU, ropa: '#c8423a' }, { ...HUM, ropa: '#2fb36a' }, { ...YOU, ropa: '#ffd93d' }, HUM];
+  sps.forEach((sp, i) => { const x = 220 + i * 250; P(ctx, t + i, sp, x, 1010, 0.7, { mood: 'feliz', mira: [0, 0] }); pop(ctx, F(a, 0.1 + i * 0.08, 0.25 + i * 0.08), x, 860, () => placa(ctx, 0, 0, 'DNA ' + ['2%', '1.8%', '2.1%', '1.5%', '2%', '1.9%', '2.2%'][i])); });
+  etiqueta(ctx, t, 0.2, 'MOST OF US', 960, 150, 80); });
+N[73] = (ctx, a) => escena(ctx, a, { z0: 1.3, z1: 1.38, fx: 960, fy: 700, hora: 'noche' }, () => { const t = a.t; const g = 0.5 + 0.5 * Math.sin(t * 3);
+  P(ctx, t, YOU, 960, 1300, 1.4, { mood: 'sorpresa', mira: [0, 0.5], manoI: [-110, -200], manoD: [110, -200] });
+  ctx.save(); ctx.globalAlpha = 0.35 + 0.4 * g; ctx.beginPath(); ctx.arc(960, 1010, 130, 0, 7); ctx.fillStyle = '#ffd93d'; ctx.fill(); ctx.restore(); brillos(ctx, t, 960, 1010, 150, '#ffd93d');
+  etiqueta(ctx, t, 0.3, '≈ 2% NEANDERTHAL', 960, 280, 80); });
+N[74] = (ctx, a) => dato(ctx, a, () => { const t = a.t;
+  pop(ctx, F(a, 0.05, 0.3), 620, 520, () => { escudo(ctx, 0, 0, 1.1); texto(ctx, '+', 0, 0, 160, '#ffffff'); }); plano(ctx, 'IMMUNE SYSTEM', 620, 780, 54, '#2a2230');
+  for (let i = 0; i < 4; i++) { const an = t * 1.5 + i * 1.57; const r = 260 + Math.sin(t * 4 + i) * 20; ctx.save(); ctx.translate(620 + Math.cos(an) * r, 520 + Math.sin(an) * r); ctx.beginPath(); ctx.arc(0, 0, 26, 0, 7); ctx.fillStyle = '#9acd5a'; ctx.fill(); ctx.restore(); }
+  pop(ctx, F(a, 0.35, 0.6), 1300, 520, () => { rr(ctx, -170, -130, 340, 260, 40); volumen(ctx, '#e0ac82', -170, -130, 340, 260, 4); for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.arc(-120 + i * 48, -60 + (i % 2) * 70, 10, 0, 7); ctx.fillStyle = '#c08a62'; ctx.fill(); } });
+  plano(ctx, 'SKIN', 1300, 780, 54, '#2a2230'); etiqueta(ctx, t, 0.2, 'THEIR GIFTS', 960, 140, 76); }, '#f3e6c8', '#e2cfa6');
+N[75] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', sinBosque: true }, () => { const t = a.t; const k = F(a, 0, 1); const pos = Math.min(4, Math.floor(k * 5));
+  const sps = [NEA, MUJ, HUM, { ...HUM, ropa: '#4a6aa0' }, YOU];
+  sps.forEach((sp, i) => P(ctx, t + i, sp, 220 + i * 370, 1010, 0.8, { mood: 'feliz', lado: 1, mira: [0.6, 0], manoD: [200, -300] }));
+  const x = 220 + (pos + ((k * 5) % 1)) * 370 + 200; adn(ctx, t, Math.min(x, 1720), 640, 120, 160, { n: 5, col: '#ffd93d' }); brillos(ctx, t, Math.min(x, 1720), 640, 90, '#ffd93d');
+  etiqueta(ctx, t, 0.2, 'PASSED DOWN', 960, 150, 80); });
+N[76] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', chozas: [[1700, 0.55]], humos: [1700], z0: 1.05, z1: 1.12 }, () => { const t = a.t;
+  P(ctx, t, NEA, 1150, 1010, 1.0, { mood: 'feliz', lado: -1, mira: [-0.5, 0], manoI: [-300, -380] });
+  P(ctx, t, { ...YOU, pieles: true }, 780, 1010, 1.0, { mood: 'feliz', lado: 1, mira: [0.5, -0.1] });
+  for (let i = 0; i < 4; i++) { const kk = (t * 0.4 + i / 4) % 1; ctx.save(); ctx.globalAlpha = 1 - kk; corazon(ctx, 900 + i * 60, 460 - kk * 220, 0.5); ctx.restore(); }
+  etiqueta(ctx, t, 0.5, 'FAMILY', 960, 150, 90); });
+
+// ---------- orden final: cada beat de narración = 2 planos (viejo + nuevo) ----------
+export const nuevoPrimero = new Set([]);
+export const nuevos = N;
+export const ancho = {};
+{ let k = 0; for (let i = 0; i < 79; i++) { const v = VIEJO[i], n = N[i]; if (n && nuevoPrimero.has(i)) { ancho[k++] = n; ancho[k++] = v; } else { ancho[k++] = v; if (n) ancho[k++] = n; } } }
