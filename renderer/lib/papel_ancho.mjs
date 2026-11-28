@@ -24,15 +24,19 @@ export function P(ctx, t, sp, x, y, s, pose = {}) {
   const r = personaje(ctx, t, sp, x, y, s, pose);
   const fa = pose.anda, andando = fa !== undefined && fa !== null && fa !== false;
   const bote = andando ? Math.abs(Math.sin(fa)) * 12 : 0;
-  const hx = x, hy = y - (pose.salto || 0) - bote - (380 - 40 * (pose.sentado || 0)) * s;
   // cuerpo: piezas de piel (correa cruzada + borde con flecos) tapan los cordones de la sudadera
-  if (sp.pieles) { const by = y - (pose.salto || 0) - bote + 40 * (pose.sentado || 0) * s; const an = pose.ancho || sp.ancho || 1;
-    ctx.save(); ctx.translate(x, by); ctx.scale(s, s);
+  const ap = pose.aplasta || 0, resp = Math.sin(t * 2.6 + x * 0.01) * 0.012, lado = pose.lado || 1;
+  // misma transformación que el cuerpo de personaje() (inclinación, aplastar, respirar)
+  const cuerpo = () => { ctx.translate(x, y - (pose.salto || 0) - bote); ctx.scale(s * (1 + ap * 0.08), s * (1 + resp - ap * 0.08)); ctx.rotate((pose.incl || 0) + (andando ? lado * 0.04 : 0)); ctx.translate(0, 40 * (pose.sentado || 0)); };
+  if (sp.pieles) { const an = pose.ancho || sp.ancho || 1;
+    ctx.save(); cuerpo();
     ctx.beginPath(); ctx.moveTo(-70 * an, -268); ctx.lineTo(-30 * an, -272); ctx.lineTo(96 * an, -96); ctx.lineTo(60 * an, -84); ctx.closePath(); volumen(ctx, sp.correa || '#5a3a22', -70, -272, 170, 190, 3);
     ctx.beginPath(); ctx.moveTo(-104 * an, -84); for (let i = 0; i <= 10; i++) ctx.lineTo((-104 + i * 20.8) * an, -84 + (i % 2 ? 26 : 4)); ctx.lineTo(104 * an, -100); ctx.quadraticCurveTo(0, -116, -104 * an, -100); ctx.closePath(); volumen(ctx, tono(sp.ropa, -0.2), -104, -116, 208, 60, 3);
     ctx.beginPath(); ctx.ellipse(0, -266, 70 * an, 20, 0, 0, 7); volumen(ctx, sp.cuello || '#d8c4a0', -70, -286, 140, 40, 3);
     ctx.restore(); }
-  ctx.save(); ctx.translate(hx, hy); ctx.scale(s, s); ctx.rotate(pose.cabeza || 0);
+  // misma transformación que la cabeza de personaje(): inclinación, aplastar, respirar y balanceo
+  // (antes la barba/casco iban fijos y se descolocaban cuando el cuerpo se inclinaba)
+  ctx.save(); cuerpo(); ctx.translate(0, -262); ctx.rotate((pose.cabeza || 0) + Math.sin(t * 1.7) * 0.02); ctx.translate(0, -118);
   if (sp.cejaN) { rr(ctx, -96, -70, 192, 26, 13); ctx.fillStyle = tono(sp.skin, -0.12); ctx.fill(); ctx.strokeStyle = L; ctx.lineWidth = 3; ctx.stroke();
     ctx.beginPath(); ctx.ellipse(0, 40, 22, 18, 0, 0, 7); ctx.fillStyle = tono(sp.skin, -0.1); ctx.fill(); }
   if (sp.barba) { const col = typeof sp.barba === 'string' ? sp.barba : sp.hairCol; const lg = sp.barbaLarga ? 70 : 30;
