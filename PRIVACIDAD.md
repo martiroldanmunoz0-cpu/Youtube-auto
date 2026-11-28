@@ -2,7 +2,7 @@
 
 Última actualización: 27 de noviembre de 2026
 
-**Curio Lab Publisher** es una herramienta privada que utiliza únicamente el propietario del canal de YouTube **The Curio Lab** ([@curiosdiario](https://www.youtube.com/@curiosdiario)) para gestionar su propio canal. No tiene otros usuarios.
+**Curio Lab Publisher** es una herramienta privada que utiliza únicamente el propietario del canal de YouTube **The Curio Lab** ([@thecuriolabfac](https://www.youtube.com/@thecuriolabfac)) para gestionar su propio canal. No tiene otros usuarios.
 
 ## Servicios de API de YouTube
 Esta herramienta utiliza los **Servicios de API de YouTube**. Al usarla, el usuario acepta quedar vinculado por los **[Términos de servicio de YouTube](https://www.youtube.com/t/terms)**.
