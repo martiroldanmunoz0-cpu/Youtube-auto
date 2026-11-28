@@ -136,6 +136,13 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
 - Profesionales y llamativas, con los personajes actuales.
 - Cada miniatura se genera para SU vídeo (no a partir de referencias), para que no se parezcan todas.
 - Títulos que den ganas de hacer clic.
+- Portada de largo, fórmula aprobada por el dueño (largo-35/36 v2, estilo ConChaser):
+  1. Se entiende el tema de un vistazo: la premisa en 2 líneas grandes de Anton ("BORN A VIKING?", "24 HOURS WITH NEANDERTHALS"), blanco + amarillo, contorno negro grueso. Nunca etiquetas sueltas sin contexto ni frases que no sean de lo que va el vídeo.
+  2. Peligro o conflicto: el momento más tenso del guion (ola gigante, lanza apuntándote, etc.). Nada de escenas tranquilas.
+  3. "Tú" en primer plano con cara exagerada (miedo/sorpresa), grande y con brillo; si hay otro personaje, que choque con él.
+  4. Como mucho 1 etiqueta de neón extra (p. ej. "AGE 16"). Texto y objetos nunca tapan caras.
+  5. Fondo del lugar concreto, contraste alto, sin contornos de nubes encima.
+  Helpers en largo-35/36-01.mjs: PT, NEON, ALERTA, PGLOW.
 
 # Calendario y publicación
 
