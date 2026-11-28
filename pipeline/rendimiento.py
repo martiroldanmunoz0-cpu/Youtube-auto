@@ -120,7 +120,10 @@ def analizar_claude(inf: dict, cfg: dict) -> dict:
         + "REGLA: NO se rehace ni se vuelve a publicar ningún vídeo flojo. Solo se apunta qué falló y cómo hacerlo mejor en los "
         "PRÓXIMOS. Sé concreto, en español, y basado en las cifras (cítalas). Si hay pocos datos para concluir algo, dilo. "
         "No inventes impresiones ni CTR: no están en los datos. Responde SOLO un JSON con estas claves:\n"
-        '{"resumen": "3-5 frases: cómo fue el periodo frente al anterior",\n'
+        '{"frenos": [{"freno": "lo que más impide llegar a más gente (gancho 0-3 s, caída a mitad, final sin bucle, tema, título, '
+        'poca búsqueda/sugeridos, no convierte en suscriptores...)", "prueba": "cifras: en qué segundo/frase se va la gente y cuánta", '
+        '"solucion": "cambio concreto en los próximos vídeos"}] (máx. 3, el que más frena primero),\n'
+        ' "resumen": "3-5 frases: cómo fue el periodo frente al anterior",\n'
         ' "patrones_exito": ["qué tienen en común los mejores: tema, título, gancho, duración, fuente de tráfico..."],\n'
         ' "flojos": [{"id": "...", "titulo": "...", "que_falla": "diagnóstico con cifras", "mejora": "qué hacer distinto en los próximos vídeos de ese estilo"}],\n'
         ' "trafico": "qué dicen las fuentes de tráfico y qué hacer (búsqueda, sugeridos, feed Shorts...)",\n'
@@ -161,7 +164,9 @@ def informe_md(inf: dict, an: dict) -> str:
           f"| Ingresos estimados | {inf['ingresos']} | |",
           "| Impresiones / CTR | solo en YouTube Studio → Analytics → Alcance (la API no los da) | |", "",
           "**Fuentes de tráfico:** " + ", ".join(f"{k} {_fmt(v)}" for k, v in inf["fuentes_canal"].items()), "",
-          "## Resumen", an.get("resumen", ""), "", "## Vídeos (nota 0-100 frente a los de su tipo)",
+          "## 🚧 Qué nos impide llegar a más gente"] + [
+        f"{i}. **{f.get('freno', '')}** — {f.get('prueba', '')}\n   - Solución: {f.get('solucion', '')}"
+        for i, f in enumerate(an.get("frenos", []), 1)] + ["", "## Resumen", an.get("resumen", ""), "", "## Vídeos (nota 0-100 frente a los de su tipo)",
           "| | Vídeo | Tipo | Vistas | % visto | Media | Subs/1000 | Interacción | Fuente principal |", "|---|---|---|---|---|---|---|---|---|"]
     for v in inf["videos"]:
         ico = {"top": "🟢", "flojo": "🔴"}.get(v.get("grupo"), "⚪")

@@ -53,6 +53,8 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
 ## E. Aprender de los datos
 - `retencion.yml` (diario): dónde se va la gente → `lecciones.json` → entra en los guiones nuevos.
 - `rendimiento.yml` (lunes y día 3): revisión semanal/mensual. Solo mejoras futuras; nunca rehacer vídeos subidos.
+- El dueño quiere saber qué impide llegar a más gente: la revisión semanal/mensual abre con «🚧 Qué nos impide llegar a más gente»
+  (top 3 frenos con cifras: dónde se va la gente y qué falta). Al abrir chat, si hay issue `rendimiento` nuevo, resúmeselo en 3 líneas.
 
 # Reglas para escribir Shorts (también a mano)
 
