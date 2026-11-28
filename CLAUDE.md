@@ -43,3 +43,55 @@
 - No cierres issues ni borres tareas programadas sin permiso, salvo los 🎨 medida / revisión / problema dentro del flujo aprobado.
 - Nada de música, personajes ni marcas con copyright. Las personas reales se dibujan como personajes genéricos.
   No inventes citas. No clones voces.
+
+# Animaciones y escenas (lo más importante)
+
+- Guía técnica completa: `docs/ESCENAS_A_MEDIDA.md` (léela antes de dibujar).
+- TODO animado en cada fotograma y en cada escena. Nada vacío ni de relleno (nada de «circulitos»).
+- Animación muy detallada y fluida: muchos fotogramas que cambian entre sí. Las acciones se VEN
+  (si alguien se corta, se ve el dedo cortándose). Da igual que el render tarde 2 horas.
+- Los personajes están DENTRO del escenario: si pasa en una ciudad, se dibuja la ciudad y el personaje
+  está en ella. Tienen su propia animación e interactúan con el entorno (cogen, empujan, se sientan…).
+  Nivel de detalle tipo Jeremy Bearimy, pero sin copiar sus dibujos ni guiones.
+- Estilo papel a medida, para Shorts y largos, para siempre.
+- Variedad: no repitas escenas. En los largos cada plano es una escena distinta (se dibujan TODOS, 70-100).
+- Largos: pantalla horizontal completa (versión `ancho`), nunca encuadre vertical con desenfoque.
+  Nada se corta por los bordes aunque los personajes se muevan.
+- Historias reales: el personaje se parece lo más posible a la persona real, dentro del estilo dibujado.
+- Vigila formatos de narración nuevos que estén funcionando y aplícalos si encajan.
+
+# Guiones
+
+- Estructuras variadas: no siempre «día 1 / hora 1».
+- Shorts: 40-60 s, empiezan con pregunta o tema claro + gancho fuerte, y acaban enlazando con el inicio (bucle).
+- Diálogo y gancho muy buenos; objetivo 90 % de retención. Haz lo que le gusta al público (mira `retencion.yml`).
+- No abuses de onomatopeyas (pim, pum, zas).
+
+# Sonido y voz
+
+- Efectos que encajen con la acción y variados + ambiente según la situación (pitidos de hospital, pájaros…).
+- Nada de whoosh ni «brum» repetidos en los cambios de escena. Sin risas.
+- Música de fondo: el piano del dueño, muy baja; la voz se oye clara.
+- Voz: la voz IA que aprobó («esta nueva voz es perfecta»); que no suene demasiado ronca.
+  Revisa las voces por si hay errores. No quiere pagar ElevenLabs.
+
+# Miniaturas y títulos
+
+- Profesionales y llamativas, con los personajes actuales.
+- Cada miniatura se genera para SU vídeo (no a partir de referencias), para que no se parezcan todas.
+- Títulos que den ganas de hacer clic.
+
+# Calendario y publicación
+
+- Máximo 2 Shorts y 1 largo al día, en horas buenas distintas (horario de EE. UU., ver config.yaml).
+- Llena cada día con 2 antes de pasar al siguiente; vale el mismo día si queda hueco.
+- El calendario siempre sincronizado; los vídeos quitados salen de él.
+- Tanda semanal: lunes 5:00 (hora de España), 2 vídeos largos de calidad. Shorts solo por encargo.
+
+# Flujo de trabajo
+
+- Los encargos personales se hacen al momento, no esperan al lunes.
+- Con las escenas hechas, se monta solo. Solo se pide permiso ANTES de empezar, con una explicación corta de cómo será.
+- Cada vídeo pasa a revisión en cuanto termina (no se esperan unos a otros).
+- Las revisiones de rendimiento solo apuntan mejoras para los próximos vídeos; nunca rehacen vídeos ya subidos.
+- Sé atento: revisa gancho, bucle y detalles antes de montar; no esperes a que el dueño lo note.
