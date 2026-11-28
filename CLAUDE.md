@@ -22,7 +22,7 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
 
 ## B. Vídeo largo (8-10 min, horizontal)
 1. Explica cómo será y pide permiso una vez. Lanza `largo.yml` con `inputs[tema]` y `inputs[a_medida]=true`.
-   Escribe `data/guiones/largo-N-01.json` (70-100 planos, `capitulo` en el primero de cada capítulo).
+   Escribe `data/guiones/largo-N-01.json` (~150 planos: unas 2 escenas por frase de narración; `capitulo` en el primero de cada capítulo).
 2. Historia = un viaje. Estructura variada, nada de «día 1, hora 1».
 3. Dibuja TODOS los planos en `renderer/scenes/medida/<id>.mjs` con `export const ancho = { n: (ctx,a,K)=>… }`
    (1920×1080, estilo cine: `renderer/lib/cine.mjs`, decorados `SET`, `papel_ancho.mjs`). Cada plano distinto;
@@ -84,12 +84,14 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
 - Los ganchos los eliges tú solo. Los vídeos largos de historia se cuentan como un viaje.
 - Antes de proponer ideas nuevas, comprueba que no están ya en data/queue.json.
 - Si pide ver la miniatura antes de subir, no publiques hasta que dé el ok.
+- No toques los Shorts ya subidos. No retrases vídeos a otros días: mantén su hora.
+- Al empezar un chat nuevo, lee `docs/PENDIENTE.md` y sigue con lo que quede.
 
 # Reglas técnicas
 
 - Secretos: solo en GitHub Secrets. Nunca pidas ni pegues claves o contraseñas.
 - Lanzar workflows: `gh api -X POST repos/martiroldanmunoz0-cpu/Youtube-auto/actions/workflows/<wf>.yml/dispatches -f ref=main -f "inputs[...]=..."`.
-  GraphQL vía gh está bloqueado: usa REST.
+  GraphQL vía gh está bloqueado: usa REST. No llames a youtubei/v1/browse.
 - Escenas a medida:
   1. Escribe renderer/scenes/medida/<id>.mjs (export `ancho` para los largos).
   2. Prueba con `node tools/hoja_ancho.mjs <id> <out.png>` desde renderer/.
@@ -110,7 +112,7 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
   está en ella. Tienen su propia animación e interactúan con el entorno (cogen, empujan, se sientan…).
   Nivel de detalle tipo Jeremy Bearimy, pero sin copiar sus dibujos ni guiones.
 - Estilo papel a medida, para Shorts y largos, para siempre.
-- Variedad: no repitas escenas. En los largos cada plano es una escena distinta (se dibujan TODOS, 70-100).
+- Variedad: no repitas escenas. En los largos cada plano es una escena distinta (se dibujan TODOS, ~150: muchísimas escenas e interacciones entre personajes y con el ambiente).
 - Largos: pantalla horizontal completa (versión `ancho`), nunca encuadre vertical con desenfoque.
   Nada se corta por los bordes aunque los personajes se muevan.
 - Historias reales: el personaje se parece lo más posible a la persona real, dentro del estilo dibujado.
