@@ -78,7 +78,7 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
 - Publicar: automático, NUNCA dos a la vez (cada uno en un hueco libre). Los avisos menores se publican sin preguntar.
 - Para publicar un vídeo en revisión, cierra su issue con la casilla marcada. No lances también publicar.yml.
 - Vídeos duplicados: se borran después de subirlos y se quitan del calendario.
-- Borrados: SIEMPRE con eliminar.yml y UNO A UNO.
+- Borrados: SIEMPRE con eliminar.yml y UNO A UNO. Borrar = quitarlo también del canal de YouTube (si ya está subido o publicado, `aunque_publico=true`), no solo de la cola o el calendario. Comprueba al acabar que ya no está en el canal.
 - Escenas: hechas a medida en papel, con personajes que interactúan con el entorno.
 - Sonido: sin efectos de risa y con sonido de ambiente en cada plano (campo `ambiente`).
 - Los ganchos los eliges tú solo. Los vídeos largos de historia se cuentan como un viaje.
