@@ -79,6 +79,14 @@ def build_story(story: dict, out_dir: Path, cfg: dict, reuse_voice: bool = True)
     if not reuse_voice and cache.exists():
         shutil.rmtree(cache)  # el revisor encontró un fallo de voz: se generan de nuevo (y se revisan otra vez)
     print(f"\n== {sid}: {story['title']}" + ("" if reuse_voice else " (regenerando voces)"))
+    # Shorts: el gancho y el bucle se revisan SIEMPRE antes de montar (también en los guiones escritos a mano)
+    if not sid.startswith("largo") and not story.get("gancho_revisado") and os.environ.get("ANTHROPIC_API_KEY"):
+        try:
+            from scripts import revisar_gancho_y_bucle  # noqa: PLC0415
+
+            story["revision_gancho"] = revisar_gancho_y_bucle(story)
+        except Exception as e:  # noqa: BLE001
+            print(f"  aviso: no se pudo revisar el gancho ({str(e)[:160]})")
 
     # 1) Voz por plano -> tiempos (en los sketches, cada personaje tiene su voz)
     cast = story.get("cast") or {}
@@ -232,6 +240,7 @@ def build_story(story: dict, out_dir: Path, cfg: dict, reuse_voice: bool = True)
     story["qa"] = qa.check(mp4, timeline, " ".join([b["text"] for b in story["beats"]] + ([outro] if outro else [])), end_dur)
     if voxtts is not None:
         story["qa"] += list(dict.fromkeys(voxtts.WARNINGS))  # frases que no salieron perfectas (misma voz)
+    story["qa"] += story.get("revision_gancho") or []
     story["qa"] += [f"Una escena no se pudo dibujar y salió en blanco ({e.split('AVISO escena con error')[-1].strip()[:120]})" for e in scene_errors]
     if unknown_pieces:
         # Ya no es un fallo para el dueño: se usó la pieza más parecida y queda apuntada para dibujarla el lunes
@@ -248,7 +257,7 @@ def build_one(st: dict, wd: Path, cfg: dict) -> bool:
         st["video"] = build_story(st, wd, cfg).name
         # Si el revisor encontró un fallo de IMAGEN/MONTAJE, se vuelve a montar reutilizando las voces (1-2 min).
         # Los avisos de VOZ no se regeneran (sería muy lento): se quedan en el issue para que decidas tú.
-        image_problems = [q for q in st.get("qa", []) if not q.startswith("Frase revisable") and not any(k in q for k in VOICE_ISSUES)]
+        image_problems = [q for q in st.get("qa", []) if not q.startswith(("Frase revisable", "Gancho reescrito", "Bucle añadido", "No se pudo revisar el gancho")) and not any(k in q for k in VOICE_ISSUES)]
         if image_problems:
             first = st["qa"]
             print("  vuelvo a montar la imagen reutilizando las voces ya revisadas...", flush=True)

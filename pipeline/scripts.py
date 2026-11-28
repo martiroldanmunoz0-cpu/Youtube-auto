@@ -902,6 +902,65 @@ def fix_loop_phrase(bucle: str, first: str, last: str) -> str:
     return bucle
 
 
+def revisar_gancho_y_bucle(story: dict) -> list[str]:
+    """Red de seguridad para TODOS los Shorts (también los escritos a mano): un revisor estricto puntúa el gancho
+    (plano 1) y, si no es excelente, lo reescribe; y si el vídeo no acaba con una frase que enlace con el
+    principio, la escribe y la añade al final con la imagen del plano 1 (bucle). Se hace una sola vez por guion."""
+    beats = story.get("beats") or []
+    if story.get("gancho_revisado") or len(beats) < 3 or str(story.get("id", "")).startswith("largo"):
+        return []
+    tiene_bucle = bool(beats[-1].get("bucle"))
+    cuerpo = beats[:-1] if tiene_bucle else beats
+    LENGUA = "inglés (American English)" if idioma() == "en" else "español"
+    guion = "\n".join(f"{i + 1}. [{b.get('speaker', 'narrador')}] {b['text']}" for i, b in enumerate(cuerpo))
+    schema = {"type": "object", "additionalProperties": False,
+              "required": ["puntuacion", "motivo", "gancho_nuevo", "frase_bucle"],
+              "properties": {"puntuacion": {"type": "integer"}, "motivo": {"type": "string"},
+                             "gancho_nuevo": {"type": "string"}, "frase_bucle": {"type": "string"}}}
+    out = _cheap_json(
+        f"Eres el revisor más exigente de ganchos de YouTube Shorts. Más de la mitad de la gente desliza en el PRIMER "
+        f"segundo y ve el vídeo SIN título: solo oye la primera frase y ve la imagen.\n"
+        f"Título: {story.get('title', '')}\nTexto grande en pantalla al empezar: {story.get('cover_text', '')}\n"
+        f"Guion (plano 1 = gancho):\n{guion}\n\n"
+        "1) Puntúa el plano 1 de 1 a 10. Un 8+ exige TODO esto: alguien que SOLO oye esa frase sabe de qué va el vídeo "
+        "(prueba del desconocido; un fragmento de diálogo que necesita contexto, como 'Sir... we lost the war' o "
+        "'It's a shrimp', suspende); cuenta lo más impactante o crea una amenaza/apuesta directa para el espectador; "
+        "es concreto (cifra, objeto, situación visible); no destripa el final; máximo 9 palabras; nada de "
+        "introducciones ('Imagine', 'This is the story of', fechas, lugares).\n"
+        f"2) 'gancho_nuevo': si la puntuación es menor que 8, reescribe el plano 1 en {LENGUA} cumpliendo todo lo "
+        "anterior, contando lo MISMO que muestra la imagen del plano 1 (mismo tema y momento) y de forma que el "
+        "plano 2 siga encajando justo después. Si es 8 o más, déjalo vacío.\n"
+        f"3) 'frase_bucle': la ÚLTIMA frase del vídeo, en {LENGUA}, máximo 14 palabras, SIN punto final, que sale de "
+        "la propia historia y que, dicha justo antes del plano 1 (el gancho final, nuevo o no), suena como UNA sola "
+        "frase natural, para que al repetirse el vídeo no se note el corte (p. ej. 'And it all started the moment' + "
+        "'she fell 33,000 feet.'). Prohibido hablar del vídeo, de la pregunta, del principio o de 'otra vez'.",
+        schema)
+    if not out:
+        return ["No se pudo revisar el gancho ni el bucle (revisor no disponible)"]
+    notas = []
+    nuevo = re.sub(r"\s+", " ", out.get("gancho_nuevo") or "").strip()
+    try:
+        punt = int(out.get("puntuacion") or 0)
+    except (TypeError, ValueError):
+        punt = 0
+    if punt < 8 and nuevo and len(nuevo.split()) <= 12 and nuevo != beats[0]["text"]:
+        notas.append(f"Gancho reescrito ({punt}/10: {out.get('motivo', '')[:160]}): «{beats[0]['text']}» -> «{nuevo}»")
+        beats[0]["text"] = nuevo
+        tiene_bucle = False  # la frase del bucle tiene que llevar al gancho NUEVO
+    bucle = fix_loop_phrase(re.sub(r"\s+", " ", out.get("frase_bucle") or "").strip().rstrip("."), beats[0]["text"], cuerpo[-1]["text"])
+    if not tiene_bucle and bucle and not META_BUCLE.search(bucle):
+        if beats[-1].get("bucle"):
+            beats.pop()
+        first = beats[0]
+        beats.append({**{k: v for k, v in first.items() if k != "capitulo"},
+                      "text": bucle if bucle.endswith(("…", "...")) else bucle + "…", "camera": "static", "transition": "cut", "bucle": True})
+        notas.append(f"Bucle añadido: «{beats[-1]['text']}» + «{beats[0]['text']}»")
+    story["gancho_revisado"] = True
+    for n in notas:
+        print(f"  {n}")
+    return notas
+
+
 # Red de seguridad: frases que describen algo con animación propia -> esa acción (si el plano era una persona quieta)
 ACCION_POR_FRASE = [
     (r"nubla|borros|se te cierran los ojos|parpade", "vista_nublada"), (r"hincha|infla", "hincharse"),

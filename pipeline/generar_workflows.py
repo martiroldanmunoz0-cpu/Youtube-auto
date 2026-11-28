@@ -204,6 +204,7 @@ jobs:
       - name: Montar mis vídeos y publicar cada uno para revisión en cuanto está listo
         env:
           GH_TOKEN: ${{{{ github.token }}}}
+          ANTHROPIC_API_KEY: ${{{{ secrets.ANTHROPIC_API_KEY }}}}
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
