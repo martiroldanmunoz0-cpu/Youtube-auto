@@ -1,0 +1,30 @@
+{
+  "semana": "largo-35-01",
+  "tanda": "largo-37",
+  "pedido": null,
+  "tag": "largo-37",
+  "videos": [
+    {
+      "id": "largo-35-01",
+      "title": "What If You Spent One Day With Neanderthals?",
+      "description": "Would you have stayed or run? 👇\n\nWhat if you spent one day with Neanderthals? A science-based journey through the Ice Age, from Neanderthal brains and language to fire, medicine and the DNA they left inside you. Based on real fossils like Kebara 2 and Shanidar 1, and on the DNA work that won the 2022 Nobel Prize. Which myth surprised you most? #neanderthals #whatif #science #history #evolution",
+      "tags": [
+        "what if you met a neanderthal",
+        "neanderthals",
+        "neanderthal dna",
+        "neanderthal myths",
+        "neanderthal vs human",
+        "ice age",
+        "human evolution",
+        "svante paabo nobel prize",
+        "shanidar 1",
+        "neanderthal documentary",
+        "what if",
+        "the curio lab"
+      ],
+      "video": "largo-35-01.mp4",
+      "portada": "largo-35-01_portada.jpg",
+      "lista": "What If...?"
+    }
+  ]
+}
