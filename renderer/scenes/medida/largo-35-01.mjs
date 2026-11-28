@@ -382,16 +382,23 @@ const PT = (ctx, s, x, y, size, col, rot = -0.04) => { ctx.save(); ctx.translate
 const PTAG = (ctx, s, x, y, size = 96) => { ctx.save(); ctx.translate(x, y); ctx.rotate(-0.04); ctx.font = `${size}px Anton`; const w = ctx.measureText(s).width + 80; rr(ctx, 0, 0, w, size * 1.4, size * 0.7); ctx.fillStyle = '#e8132b'; ctx.fill(); ctx.lineWidth = 10; ctx.strokeStyle = '#0d0a14'; ctx.stroke(); ctx.fillStyle = '#fff'; ctx.textBaseline = 'middle'; ctx.fillText(s, 40, size * 0.72); ctx.restore(); };
 const PGLOW = (ctx, fn, col = 'rgba(255,255,255,0.95)', blur = 45) => { ctx.save(); ctx.shadowColor = col; ctx.shadowBlur = blur; fn(); ctx.restore(); fn(); };
 const PIZQ = (ctx, w = 980, col = '12,8,24') => { const g = ctx.createLinearGradient(0, 0, w, 0); g.addColorStop(0, `rgba(${col},0.9)`); g.addColorStop(0.7, `rgba(${col},0.5)`); g.addColorStop(1, `rgba(${col},0)`); ctx.fillStyle = g; ctx.fillRect(0, 0, w, AH); };
+// etiqueta de neón estilo "What If": caja oscura con borde brillante y colita hacia lo que señala
+const NEON = (ctx, s, x, y, size, col, cola = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(-0.03); ctx.font = `${size}px Anton`; const w = ctx.measureText(s).width + size * 0.9, h = size * 1.45;
+  ctx.beginPath(); rr(ctx, -w / 2, -h / 2, w, h, size * 0.35); if (cola) { ctx.moveTo(cola - 30, h / 2); ctx.lineTo(cola, h / 2 + 55); ctx.lineTo(cola + 30, h / 2); }
+  ctx.fillStyle = 'rgba(14,10,24,0.82)'; ctx.fill(); ctx.shadowColor = col; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = col; ctx.stroke(); ctx.stroke(); ctx.shadowBlur = 0; ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(255,255,255,0.85)'; ctx.stroke();
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.shadowColor = col; ctx.shadowBlur = 30; ctx.fillStyle = '#fff'; ctx.fillText(s, 0, size * 0.06); ctx.shadowBlur = 0; ctx.lineWidth = 3; ctx.strokeStyle = col; ctx.strokeText(s, 0, size * 0.06); ctx.restore(); };
+const ALERTA = (ctx, x, y, s = 1, col = '#ffd93d') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.strokeStyle = col; ctx.lineCap = 'round'; ctx.lineWidth = 16; ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 8; for (const [a, l] of [[-2.2, 70], [-1.6, 90], [-1.0, 70]]) { ctx.beginPath(); ctx.moveTo(Math.cos(a) * 40, Math.sin(a) * 40); ctx.lineTo(Math.cos(a) * (40 + l), Math.sin(a) * (40 + l)); ctx.stroke(); } ctx.restore(); };
 export function portada(ctx) { const a = { t: 1.4, d: 4, params: {} }; const c = cam(a, 1, 1);
-  campo(ctx, a, c, { hora: 'atardecer', chozas: [[1750, 0.6]], humos: [1750] });
-  tinte(ctx, '#1a2a5a', 0.18); PIZQ(ctx, 980);
-  fuego(ctx, 1.4, 1240, 1010, 1.1); luzFuego(ctx, 1.4, 1240, 960, 900, 1.2);
-  // el neandertal enorme, enfadado, apuntándote con la lanza
-  PGLOW(ctx, () => P(ctx, 1.4, NEA, 1620, 1450, 1.95, { mood: 'enfado', manoI: [-180, -230], manoD: [150, -220], mira: [-0.6, 0] }), 'rgba(255,200,120,0.9)');
-  // tú, asustado, delante de la punta
-  PGLOW(ctx, () => P(ctx, 1.4, YOU, 1020, 1180, 1.25, { mood: 'miedo', manoI: [-120, -330], manoD: [120, -330], mira: [0.6, 0] }));
-  ctx.save(); ctx.translate(1540, 1000); ctx.rotate(0.07); ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 14; lanza(Math.PI + 0.05, 640)(ctx); ctx.restore();
-  chispas(ctx, 1.4, 1240, 960, 16);
-  PT(ctx, '24 HOURS', 50, 380, 230, '#ffffff'); PT(ctx, 'WITH THEM', 50, 640, 210, '#ffd93d');
-  PTAG(ctx, 'ICE AGE', 70, 730, 100);
-  vineta(ctx, 0.45); }
+  campo(ctx, a, c, { hora: 'noche', chozas: [[260, 0.6]], humos: [260] });
+  tinte(ctx, '#1a2a5a', 0.12);
+  fuego(ctx, 1.4, 960, 1130, 1.3); luzFuego(ctx, 1.4, 960, 1000, 1100, 1.4);
+  // el neandertal te mira de cerca con la lanza levantada
+  PGLOW(ctx, () => P(ctx, 1.4, NEA, 1450, 1330, 1.95, { mood: 'enfado', manoI: [-170, -240], manoD: [150, -230], mira: [-0.7, 0.1] }), 'rgba(255,190,110,0.9)');
+  ctx.save(); ctx.translate(1130, 880); ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 14; lanza(Math.PI + 0.1, 620)(ctx); ctx.restore();
+  // tú, de hoy, con miedo junto al fuego
+  PGLOW(ctx, () => P(ctx, 1.4, YOU, 520, 1330, 1.9, { mood: 'miedo', manoI: [-170, -330], manoD: [160, -340], mira: [0.6, 0] }));
+  chispas(ctx, 1.4, 960, 1000, 18);
+  ALERTA(ctx, 520, 440, 1.1);
+  NEON(ctx, '24 HOURS', 520, 170, 110, '#ffd93d', 0);
+  NEON(ctx, 'FRIEND?', 1500, 200, 110, '#3dff6a', -50);
+  vineta(ctx, 0.4); }

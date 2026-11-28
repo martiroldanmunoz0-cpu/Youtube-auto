@@ -490,16 +490,25 @@ function cascoCuernos(ctx, x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, 
   for (const k of [-1, 1]) { ctx.beginPath(); ctx.moveTo(k * 90, -40); ctx.quadraticCurveTo(k * 210, -60, k * 220, -230); ctx.quadraticCurveTo(k * 170, -110, k * 70, -90); ctx.closePath(); volumen(ctx, '#f4ead2', k > 0 ? 70 : -220, -230, 150, 190, 4); }
   ctx.beginPath(); ctx.moveTo(-130, 0); ctx.quadraticCurveTo(-130, -150, 0, -156); ctx.quadraticCurveTo(130, -150, 130, 0); ctx.closePath(); volumen(ctx, '#b8bec8', -130, -156, 260, 156, 5);
   rr(ctx, -136, -16, 272, 30, 10); volumen(ctx, '#c9a24a', -136, -16, 272, 30, 4); ctx.restore(); }
+// etiqueta de neón estilo "What If": caja oscura con borde brillante y colita hacia lo que señala
+const NEON = (ctx, s, x, y, size, col, cola = 0) => { ctx.save(); ctx.translate(x, y); ctx.rotate(-0.03); ctx.font = `${size}px Anton`; const w = ctx.measureText(s).width + size * 0.9, h = size * 1.45;
+  ctx.beginPath(); rr(ctx, -w / 2, -h / 2, w, h, size * 0.35); if (cola) { ctx.moveTo(cola - 30, h / 2); ctx.lineTo(cola, h / 2 + 55); ctx.lineTo(cola + 30, h / 2); }
+  ctx.fillStyle = 'rgba(14,10,24,0.82)'; ctx.fill(); ctx.shadowColor = col; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = col; ctx.stroke(); ctx.stroke(); ctx.shadowBlur = 0; ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(255,255,255,0.85)'; ctx.stroke();
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.shadowColor = col; ctx.shadowBlur = 30; ctx.fillStyle = '#fff'; ctx.fillText(s, 0, size * 0.06); ctx.shadowBlur = 0; ctx.lineWidth = 3; ctx.strokeStyle = col; ctx.strokeText(s, 0, size * 0.06); ctx.restore(); };
+const ALERTA = (ctx, x, y, s = 1, col = '#ffd93d') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.strokeStyle = col; ctx.lineCap = 'round'; ctx.lineWidth = 16; ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 8; for (const [a, l] of [[-2.2, 70], [-1.6, 90], [-1.0, 70]]) { ctx.beginPath(); ctx.moveTo(Math.cos(a) * 40, Math.sin(a) * 40); ctx.lineTo(Math.cos(a) * (40 + l), Math.sin(a) * (40 + l)); ctx.stroke(); } ctx.restore(); };
 export function portada(ctx) { const a = { t: 1.2, d: 4, params: {} }; const c = cam(a, 1, 1);
-  fiordo(ctx, a, c, { hora: 'atardecer', barco: [560, 0.9, 0], casas: [[1700, 0.55]] });
-  tinte(ctx, '#ff7a30', 0.08); PIZQ(ctx, 1000);
-  // el vikingo de verdad: casco de hierro SIN cuernos, escudo y hacha
-  const VK = { ...ADU, casco: 'hierro', trenzas: true, ropa: '#8a3a2e' };
-  PGLOW(ctx, () => P(ctx, 1.2, VK, 1500, 1500, 2.3, { mood: 'sorpresa', manoI: [-190, -320], manoD: [150, -330], mira: [-0.6, 0] }));
-  escudo(ctx, 1790, 920, 180);
-  // el casco con cuernos del mito, tachado
-  PGLOW(ctx, () => cascoCuernos(ctx, 1000, 640, 0.95, -0.12), 'rgba(255,240,200,0.9)', 35);
-  ctx.save(); ctx.strokeStyle = '#e8132b'; ctx.lineCap = 'round'; ctx.lineWidth = 46; ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 12; ctx.beginPath(); ctx.moveTo(830, 420); ctx.lineTo(1170, 720); ctx.moveTo(1170, 420); ctx.lineTo(830, 720); ctx.stroke(); ctx.restore();
-  PT(ctx, 'REAL', 60, 380, 270, '#ffffff'); PT(ctx, 'VIKINGS', 60, 660, 250, '#ffd93d');
-  PTAG(ctx, 'MYTH vs FACT', 80, 760, 100);
-  vineta(ctx, 0.45); }
+  fiordo(ctx, a, c, { hora: 'atardecer', barco: [1000, 0.75, 0], casas: [[300, 0.5]] });
+  tinte(ctx, '#ff7a30', 0.1);
+  // tu padre vikingo de verdad (casco de hierro sin cuernos) se ríe del casco de cuernos
+  const VK = { ...PADRE, casco: 'hierro', trenzas: true, ropa: '#8a3a2e', pieles: true };
+  escudo(ctx, 1800, 930, 170);
+  PGLOW(ctx, () => P(ctx, 1.2, VK, 1480, 1330, 1.85, { mood: 'feliz', manoI: [-250, -250], manoD: [170, -150], mira: [-0.7, 0.1] }));
+  // tú, recién nacido vikingo ya mayor, con el casco de cuernos en la mano
+  const TU = { ...YOU, ropa: '#6e5a3c', pieles: true };
+  PGLOW(ctx, () => P(ctx, 1.2, TU, 560, 1330, 1.95, { mood: 'sorpresa', manoI: [-120, -300], manoD: [190, -360], mira: [0.5, -0.4] }));
+  PGLOW(ctx, () => cascoCuernos(ctx, 945, 640, 0.95, 0.12), 'rgba(255,90,90,0.9)', 40);
+  ALERTA(ctx, 560, 440, 1.1);
+  NEON(ctx, 'YOU, 850 AD', 520, 170, 110, '#ffd93d', 20);
+  NEON(ctx, 'MYTH', 1000, 360, 110, '#ff2a4a', -40);
+  NEON(ctx, 'REAL', 1560, 250, 110, '#3dff6a', -60);
+  vineta(ctx, 0.4); }
