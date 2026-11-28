@@ -1,397 +1,772 @@
 [
   {
     "start": 0.0,
-    "end": 2.68,
+    "end": 2.3,
     "text": "A Neanderthal raises a spear at your chest."
   },
   {
-    "start": 2.68,
-    "end": 8.08,
+    "start": 2.3,
+    "end": 7.86,
     "text": "Could you survive one day with his tribe? Stay until the end, because the last minute is about your own body."
   },
   {
-    "start": 8.08,
-    "end": 15.64,
-    "text": "You're standing in a frozen valley in Europe, about forty-five thousand years ago. Snow crunches under your boots with every step."
+    "start": 7.86,
+    "end": 12.11,
+    "text": "You're standing in a frozen valley in Europe, about forty-five thousand years ago."
   },
   {
-    "start": 15.64,
-    "end": 22.32,
-    "text": "Smoke curls up from a camp hidden behind the pine trees. You walked straight into it, and nobody here is smiling."
+    "start": 12.11,
+    "end": 14.75,
+    "text": "Snow crunches under your boots with every step."
   },
   {
-    "start": 22.32,
-    "end": 29.12,
-    "text": "He's about five foot five, shorter than you, but built like a wrestler, with a barrel chest and arms as thick as logs."
+    "start": 14.75,
+    "end": 18.14,
+    "text": "Smoke curls up from a camp hidden behind the pine trees."
   },
   {
-    "start": 29.12,
-    "end": 36.24,
-    "text": "Your first thought is the one everybody has: this is a brute, a dumb caveman who grunts and hits things. Right?"
+    "start": 18.14,
+    "end": 21.18,
+    "text": "You walked straight into it, and nobody here is smiling."
   },
   {
-    "start": 36.24,
-    "end": 41.48,
-    "text": "Hold that thought, because we're going to test every myth you've ever heard, one stage of this day at a time."
+    "start": 21.18,
+    "end": 24.66,
+    "text": "He's about five foot five, shorter than you, but built like a wrestler,"
   },
   {
-    "start": 41.48,
-    "end": 48.12,
-    "text": "Myth one: dumb brutes. Fossil skulls show that Neanderthal brains averaged around fifteen hundred cubic centimeters."
+    "start": 24.66,
+    "end": 28.1,
+    "text": "with a barrel chest and arms as thick as logs."
   },
   {
-    "start": 48.12,
-    "end": 53.68,
-    "text": "That's about the same as yours, and often a little bigger. Size isn't everything, but this was no empty head."
+    "start": 28.1,
+    "end": 32.22,
+    "text": "Your first thought is the one everybody has: this is a brute,"
   },
   {
-    "start": 53.68,
-    "end": 60.27,
-    "text": "He studies you slowly. Your thin legs, your strange clothes, your empty hands. He is sizing you up, not charging."
+    "start": 32.22,
+    "end": 35.27,
+    "text": "a dumb caveman who grunts and hits things. Right?"
   },
   {
-    "start": 60.27,
-    "end": 67.59,
-    "text": "Behind him, children peek out from a hut made of hides and bones. Nobody here is panicking. They're just curious."
+    "start": 35.27,
+    "end": 39.87,
+    "text": "Hold that thought, because we're going to test every myth you've ever heard,"
   },
   {
-    "start": 67.59,
-    "end": 74.11,
-    "text": "Slowly, you show him your open palms. You carry nothing. The spear drops a few inches, and you can finally breathe."
+    "start": 39.87,
+    "end": 41.91,
+    "text": "one stage of this day at a time."
   },
   {
-    "start": 74.11,
-    "end": 77.91,
-    "text": "Now you have to talk to him. And that's where this day gets really complicated."
+    "start": 41.91,
+    "end": 43.92,
+    "text": "Myth one: dumb brutes."
   },
   {
-    "start": 77.91,
-    "end": 84.39,
-    "text": "You try English. Hello, friend, peace. He tilts his head like a confused dog and stares at your mouth."
+    "start": 43.92,
+    "end": 49.42,
+    "text": "Fossil skulls show that Neanderthal brains averaged around fifteen hundred cubic centimeters."
   },
   {
-    "start": 84.39,
-    "end": 90.91,
-    "text": "He answers with a rolling string of sounds, low and almost musical. You have absolutely no idea what he just said."
+    "start": 49.42,
+    "end": 52.57,
+    "text": "That's about the same as yours, and often a little bigger."
   },
   {
-    "start": 90.91,
-    "end": 97.11,
-    "text": "So could Neanderthals talk at all? For decades scientists weren't sure, until they dug up a very special skeleton in Israel."
+    "start": 52.57,
+    "end": 56.6,
+    "text": "Size isn't everything, but this was no empty head."
   },
   {
-    "start": 97.11,
-    "end": 104.11,
-    "text": "It's called Kebara 2, about sixty thousand years old. And in its throat sat a tiny, delicate hyoid bone."
+    "start": 56.6,
+    "end": 61.81,
+    "text": "He studies you slowly. Your thin legs, your strange clothes, your empty hands."
   },
   {
-    "start": 104.11,
-    "end": 110.83,
-    "text": "The hyoid anchors your tongue and helps shape speech. His was almost identical to yours, as if it came from your own throat."
+    "start": 61.81,
+    "end": 64.17,
+    "text": "He is sizing you up, not charging."
   },
   {
-    "start": 110.83,
-    "end": 117.88,
-    "text": "Then came the DNA. Neanderthals carried the same version of FOXP2, a gene linked to speech and language in humans."
+    "start": 64.17,
+    "end": 68.13,
+    "text": "Behind him, children peek out from a hut made of hides and bones."
   },
   {
-    "start": 117.88,
-    "end": 125.03,
-    "text": "Nobody knows exactly how they talked. Maybe words, maybe songs, maybe something in between. But the hardware was there."
+    "start": 68.13,
+    "end": 70.92,
+    "text": "Nobody here is panicking. They're just curious."
   },
   {
-    "start": 125.03,
-    "end": 130.59,
-    "text": "Frustrated, you point at the fire. Then at your mouth. He stares for a second, then lifts a strip of meat."
+    "start": 70.92,
+    "end": 74.31,
+    "text": "Slowly, you show him your open palms. You carry nothing."
   },
   {
-    "start": 130.59,
-    "end": 137.19,
-    "text": "You nod hard and he grins. Gestures work in every language, even in one that died out forty thousand years ago."
+    "start": 74.31,
+    "end": 77.1,
+    "text": "The spear drops a few inches, and you can finally breathe."
   },
   {
-    "start": 137.19,
-    "end": 145.12,
-    "text": "He grunts a name, pats his chest, and walks off. You follow, because he's hunting today and you're coming too. That's when the day gets dangerous."
+    "start": 77.1,
+    "end": 78.63,
+    "text": "Now you have to talk to him."
   },
   {
-    "start": 145.12,
-    "end": 150.78,
-    "text": "Six hunters wait at the edge of a frozen steppe, with spears in their hands and frost on their beards."
+    "start": 78.63,
+    "end": 81.59,
+    "text": "And that's where this day gets really complicated."
   },
   {
-    "start": 150.78,
-    "end": 157.99,
-    "text": "Their spears are heavy wooden thrusting spears, not light javelins. They were made for stabbing up close, not throwing from far away."
+    "start": 81.59,
+    "end": 84.87,
+    "text": "You try English. Hello, friend, peace."
   },
   {
-    "start": 157.99,
-    "end": 163.66,
-    "text": "Hundreds of yards away, a herd of bison grazes in the cold light. Each one weighs more than a small car."
+    "start": 84.87,
+    "end": 88.6,
+    "text": "He tilts his head like a confused dog and stares at your mouth."
   },
   {
-    "start": 163.66,
-    "end": 170.18,
-    "text": "The plan is simple and terrifying: sneak up, get within arm's reach of the animal, and strike with everything you have."
+    "start": 88.6,
+    "end": 92.77,
+    "text": "He answers with a rolling string of sounds, low and almost musical."
   },
   {
-    "start": 170.18,
-    "end": 175.48,
-    "text": "You crouch in the snow, heart pounding, watching your breath turn to fog while the herd slowly gets closer."
+    "start": 92.77,
+    "end": 95.39,
+    "text": "You have absolutely no idea what he just said."
   },
   {
-    "start": 175.48,
-    "end": 182.11,
-    "text": "Then the signal comes, and everyone runs. You sprint across frozen grass, lungs burning, trying to keep up with them."
+    "start": 95.39,
+    "end": 97.75,
+    "text": "So could Neanderthals talk at all?"
   },
   {
-    "start": 182.11,
-    "end": 187.49,
-    "text": "Up ahead, a hunter leaps at the bison's flank and drives his spear deep into the animal's shoulder."
+    "start": 97.75,
+    "end": 102.67,
+    "text": "For decades scientists weren't sure, until they dug up a very special skeleton in Israel."
   },
   {
-    "start": 187.49,
-    "end": 192.31,
-    "text": "The bison spins around, furious, and suddenly you are right in its path with nowhere to go."
+    "start": 102.67,
+    "end": 105.83,
+    "text": "It's called Kebara 2, about sixty thousand years old."
   },
   {
-    "start": 192.31,
-    "end": 198.71,
-    "text": "It slams into you and knocks you flat on your back. Stars everywhere. You can't breathe, and you can't move."
+    "start": 105.83,
+    "end": 109.72,
+    "text": "And in its throat sat a tiny, delicate hyoid bone."
   },
   {
-    "start": 198.71,
-    "end": 204.43,
-    "text": "The Neanderthal next to you takes the same hit. He barely flinches, shakes it off, and finishes the job."
+    "start": 109.72,
+    "end": 112.67,
+    "text": "The hyoid anchors your tongue and helps shape speech."
   },
   {
-    "start": 204.43,
-    "end": 212.23,
-    "text": "Their skeletons explain why. Researchers found injury patterns in Neanderthal bones that look like those of modern rodeo riders."
+    "start": 112.67,
+    "end": 116.7,
+    "text": "His was almost identical to yours, as if it came from your own throat."
   },
   {
-    "start": 212.23,
-    "end": 219.87,
-    "text": "Broken ribs, battered skulls, crushed arms. Hunting meant fighting giant animals face to face, over and over again."
+    "start": 116.7,
+    "end": 118.26,
+    "text": "Then came the DNA."
   },
   {
-    "start": 219.87,
-    "end": 224.88,
-    "text": "They hunted red deer too, and they were good at it. By sunset, the whole camp will eat."
+    "start": 118.26,
+    "end": 124.3,
+    "text": "Neanderthals carried the same version of FOXP2, a gene linked to speech and language in humans."
   },
   {
-    "start": 224.88,
-    "end": 230.92,
-    "text": "Back at camp, the meat is carried in, and you realize something humiliating. You are the weakest person here."
+    "start": 124.3,
+    "end": 126.48,
+    "text": "Nobody knows exactly how they talked."
   },
   {
-    "start": 230.92,
-    "end": 238.88,
-    "text": "Neanderthals had thicker bones and massive muscles. Even their grip was enormous. A teenager here might beat you at arm wrestling."
+    "start": 126.48,
+    "end": 131.08,
+    "text": "Maybe words, maybe songs, maybe something in between. But the hardware was there."
   },
   {
-    "start": 238.88,
-    "end": 244.76,
-    "text": "You try lifting a heavy bundle of hides. A teenage girl takes it from your hands, laughing, and carries it away."
+    "start": 131.08,
+    "end": 134.4,
+    "text": "Frustrated, you point at the fire. Then at your mouth."
   },
   {
-    "start": 244.76,
-    "end": 250.16,
-    "text": "Fine, they win on strength. But brains versus brawn? You're about to be surprised all over again."
+    "start": 134.4,
+    "end": 137.37,
+    "text": "He stares for a second, then lifts a strip of meat."
   },
   {
-    "start": 250.16,
-    "end": 255.72,
-    "text": "A woman kneels beside the fire, holding a chunk of birch bark. She is slowly heating it in the flames."
+    "start": 137.37,
+    "end": 139.19,
+    "text": "You nod hard and he grins."
   },
   {
-    "start": 255.72,
-    "end": 262.4,
-    "text": "The bark releases a thick, black, sticky tar. She smears it onto a stone point and binds it to the end of a spear."
+    "start": 139.19,
+    "end": 144.01,
+    "text": "Gestures work in every language, even in one that died out forty thousand years ago."
   },
   {
-    "start": 262.4,
-    "end": 268.44,
-    "text": "That's real chemistry. You have to heat the bark with little air and never let it burn. It's harder than it looks."
+    "start": 144.01,
+    "end": 147.49,
+    "text": "He grunts a name, pats his chest, and walks off."
   },
   {
-    "start": 268.44,
-    "end": 278.06,
-    "text": "Archaeologists have found tar-covered Neanderthal tools that are around two hundred thousand years old. No pottery, no instructions, just fire and patience."
+    "start": 147.49,
+    "end": 152.41,
+    "text": "You follow, because he's hunting today and you're coming too. That's when the day gets dangerous."
   },
   {
-    "start": 278.06,
-    "end": 284.21,
-    "text": "A lightbulb goes off in your head. Your own ancestors never had a monopoly on being clever, not even close."
+    "start": 152.41,
+    "end": 155.19,
+    "text": "Six hunters wait at the edge of a frozen steppe,"
   },
   {
-    "start": 284.21,
-    "end": 291.21,
-    "text": "You also notice bone tools, shaped to soften leather. Their clothing and gear were carefully crafted, never an afterthought."
+    "start": 155.19,
+    "end": 158.01,
+    "text": "with spears in their hands and frost on their beards."
   },
   {
-    "start": 291.21,
-    "end": 298.27,
-    "text": "Myth number two, broken. These people were strong and smart at the same time, and that combination kept them alive for ages."
+    "start": 158.01,
+    "end": 161.92,
+    "text": "Their spears are heavy wooden thrusting spears, not light javelins."
   },
   {
-    "start": 298.27,
-    "end": 303.03,
-    "text": "The sun sinks, the wind rises, and the whole camp gathers around the fire for the night."
+    "start": 161.92,
+    "end": 165.24,
+    "text": "They were made for stabbing up close, not throwing from far away."
   },
   {
-    "start": 303.03,
-    "end": 309.55,
-    "text": "Fire was central to their lives. Evidence of controlled hearths shows up in Neanderthal caves across Europe and beyond."
+    "start": 165.24,
+    "end": 168.86,
+    "text": "Hundreds of yards away, a herd of bison grazes in the cold light."
   },
   {
-    "start": 309.55,
-    "end": 317.99,
-    "text": "Faces glow orange. Someone passes you a strip of roasted meat. It's smoky, fatty, and warm, and it's the best meal you've ever had."
+    "start": 168.86,
+    "end": 171.2,
+    "text": "Each one weighs more than a small car."
   },
   {
-    "start": 317.99,
-    "end": 324.83,
-    "text": "Then you notice an old man sitting close to the flames. One eye is nearly blind, and his right arm hangs thin and withered."
+    "start": 171.2,
+    "end": 174.6,
+    "text": "The plan is simple and terrifying: sneak up,"
   },
   {
-    "start": 324.83,
-    "end": 330.87,
-    "text": "He can't hunt anymore. Yet the others bring him food and make sure he gets the warmest spot by the fire."
+    "start": 174.6,
+    "end": 178.08,
+    "text": "get within arm's reach of the animal, and strike with everything you have."
   },
   {
-    "start": 330.87,
-    "end": 337.87,
-    "text": "A real Neanderthal like him exists. Shanidar 1, found in a cave in Iraq, lived with terrible injuries."
+    "start": 178.08,
+    "end": 180.35,
+    "text": "You crouch in the snow, heart pounding,"
   },
   {
-    "start": 337.87,
-    "end": 345.03,
-    "text": "Shanidar 1 had a head injury, a withered arm, and probably hearing loss. And yet he lived for years afterward."
+    "start": 180.35,
+    "end": 184.2,
+    "text": "watching your breath turn to fog while the herd slowly gets closer."
   },
   {
-    "start": 345.03,
-    "end": 350.82,
-    "text": "That only works if someone fed him, protected him, and cared for him, year after year. That's not a pack of brutes."
+    "start": 184.2,
+    "end": 187.52,
+    "text": "Then the signal comes, and everyone runs."
   },
   {
-    "start": 350.82,
-    "end": 358.38,
-    "text": "Myth number three: Neanderthals didn't care about the weak. The bones say otherwise, and that is a surprisingly tender thought."
+    "start": 187.52,
+    "end": 192.28,
+    "text": "You sprint across frozen grass, lungs burning, trying to keep up with them."
   },
   {
-    "start": 358.38,
-    "end": 364.33,
-    "text": "A little girl curls up beside you under a fur. Stars burn above the snow, and the camp falls quiet."
+    "start": 192.28,
+    "end": 195.21,
+    "text": "Up ahead, a hunter leaps at the bison's flank"
   },
   {
-    "start": 364.33,
-    "end": 369.01,
-    "text": "For the first time today, you aren't afraid. But then a sharp pain starts to throb in your tooth."
+    "start": 195.21,
+    "end": 198.37,
+    "text": "and drives his spear deep into the animal's shoulder."
   },
   {
-    "start": 369.01,
-    "end": 374.78,
-    "text": "The pain stabs your jaw. You press a hand to your cheek and groan so loudly that half the camp wakes up."
+    "start": 198.37,
+    "end": 200.82,
+    "text": "The bison spins around, furious,"
   },
   {
-    "start": 374.78,
-    "end": 379.86,
-    "text": "The old man watches you for a moment, then shuffles over and quietly hands you a strip of bark."
+    "start": 200.82,
+    "end": 204.03,
+    "text": "and suddenly you are right in its path with nowhere to go."
   },
   {
-    "start": 379.86,
-    "end": 385.35,
-    "text": "It's poplar bark. You chew it, and it tastes bitter, like medicine, but you keep chewing anyway."
+    "start": 204.03,
+    "end": 207.09,
+    "text": "It slams into you and knocks you flat on your back."
   },
   {
-    "start": 385.35,
-    "end": 392.08,
-    "text": "Poplar contains salicylic acid, the natural painkiller that inspired aspirin. Your ancestors had a pharmacy in a tree."
+    "start": 207.09,
+    "end": 210.54,
+    "text": "Stars everywhere. You can't breathe, and you can't move."
   },
   {
-    "start": 392.08,
-    "end": 397.78,
-    "text": "And this isn't a guess. At El Sidrón in Spain, a Neanderthal suffered from a painful tooth abscess."
+    "start": 210.54,
+    "end": 213.22,
+    "text": "The Neanderthal next to you takes the same hit."
   },
   {
-    "start": 397.78,
-    "end": 404.27,
-    "text": "Scientists analyzed the tartar on his teeth and found poplar DNA. He may have been treating his own pain."
+    "start": 213.22,
+    "end": 216.87,
+    "text": "He barely flinches, shakes it off, and finishes the job."
   },
   {
-    "start": 404.27,
-    "end": 410.06,
-    "text": "The ache fades. You owe these people more than a thank you, so you dig through your pockets for a gift."
+    "start": 216.87,
+    "end": 218.65,
+    "text": "Their skeletons explain why."
   },
   {
-    "start": 410.06,
-    "end": 415.09,
-    "text": "You pull out a bone needle with a tiny hole at one end, an eye, and hold it up to the firelight."
+    "start": 218.65,
+    "end": 223.77,
+    "text": "Researchers found injury patterns in Neanderthal bones that look like those of modern rodeo riders."
   },
   {
-    "start": 415.09,
-    "end": 419.89,
-    "text": "They pass it around, stunned. No needle with an eye has ever been found at a Neanderthal site."
+    "start": 223.77,
+    "end": 227.01,
+    "text": "Broken ribs, battered skulls, crushed arms."
   },
   {
-    "start": 419.89,
-    "end": 426.57,
-    "text": "Fitted clothes could have meant surviving the coldest winters. Some researchers think that gave modern humans a real edge."
+    "start": 227.01,
+    "end": 231.4,
+    "text": "Hunting meant fighting giant animals face to face, over and over again."
   },
   {
-    "start": 426.57,
-    "end": 433.73,
-    "text": "The woman smiles and holds the needle against the firelight. Every gift you trade makes the two groups a little closer."
+    "start": 231.4,
+    "end": 234.37,
+    "text": "They hunted red deer too, and they were good at it."
   },
   {
-    "start": 433.73,
-    "end": 439.45,
-    "text": "So how close did they actually get? The answer isn't in the fossils. It's inside you, and you're about to see it."
+    "start": 234.37,
+    "end": 236.73,
+    "text": "By sunset, the whole camp will eat."
   },
   {
-    "start": 439.45,
-    "end": 445.75,
-    "text": "Dawn breaks and the snow glows pink. You look at the faces around you and realize you're not really a visitor."
+    "start": 236.73,
+    "end": 240.53,
+    "text": "Back at camp, the meat is carried in, and you realize something humiliating."
   },
   {
-    "start": 445.75,
-    "end": 452.22,
-    "text": "Modern humans and Neanderthals did more than meet. They had children together, and those children grew up in both worlds."
+    "start": 240.53,
+    "end": 242.33,
+    "text": "You are the weakest person here."
   },
   {
-    "start": 452.22,
-    "end": 458.98,
-    "text": "In 2010, a team led by Svante Pääbo sequenced Neanderthal DNA and found pieces of it inside living people."
+    "start": 242.33,
+    "end": 247.41,
+    "text": "Neanderthals had thicker bones and massive muscles. Even their grip was enormous."
   },
   {
-    "start": 458.98,
-    "end": 465.61,
-    "text": "If your ancestry is from outside Africa, about one to two percent of your DNA is Neanderthal. It's already in your body."
+    "start": 247.41,
+    "end": 250.09,
+    "text": "A teenager here might beat you at arm wrestling."
   },
   {
-    "start": 465.61,
-    "end": 472.45,
-    "text": "Pääbo won the 2022 Nobel Prize for this discovery. Some of those genes still shape your immune system and your skin."
+    "start": 250.09,
+    "end": 252.77,
+    "text": "You try lifting a heavy bundle of hides."
   },
   {
-    "start": 472.45,
-    "end": 479.53,
-    "text": "They didn't simply vanish. Part of them walked into our camp, and stayed, and it's still passing from parent to child today."
+    "start": 252.77,
+    "end": 256.7,
+    "text": "A teenage girl takes it from your hands, laughing, and carries it away."
   },
   {
-    "start": 479.53,
-    "end": 485.88,
-    "text": "The hunter steps up beside you, lowers his spear, and nods. Somehow, after one day, you feel like family."
+    "start": 256.7,
+    "end": 260.47,
+    "text": "Fine, they win on strength. But brains versus brawn?"
   },
   {
-    "start": 485.88,
-    "end": 490.8,
+    "start": 260.47,
+    "end": 262.73,
+    "text": "You're about to be surprised all over again."
+  },
+  {
+    "start": 262.73,
+    "end": 266.37,
+    "text": "A woman kneels beside the fire, holding a chunk of birch bark."
+  },
+  {
+    "start": 266.37,
+    "end": 269.02,
+    "text": "She is slowly heating it in the flames."
+  },
+  {
+    "start": 269.02,
+    "end": 272.18,
+    "text": "The bark releases a thick, black, sticky tar."
+  },
+  {
+    "start": 272.18,
+    "end": 276.25,
+    "text": "She smears it onto a stone point and binds it to the end of a spear."
+  },
+  {
+    "start": 276.25,
+    "end": 280.79,
+    "text": "That's real chemistry. You have to heat the bark with little air and never let it burn."
+  },
+  {
+    "start": 280.79,
+    "end": 282.29,
+    "text": "It's harder than it looks."
+  },
+  {
+    "start": 282.29,
+    "end": 287.2,
+    "text": "Archaeologists have found tar-covered Neanderthal tools that are around two hundred thousand years old."
+  },
+  {
+    "start": 287.2,
+    "end": 290.85,
+    "text": "No pottery, no instructions, just fire and patience."
+  },
+  {
+    "start": 290.85,
+    "end": 292.68,
+    "text": "A lightbulb goes off in your head."
+  },
+  {
+    "start": 292.68,
+    "end": 296.94,
+    "text": "Your own ancestors never had a monopoly on being clever, not even close."
+  },
+  {
+    "start": 296.94,
+    "end": 300.1,
+    "text": "You also notice bone tools, shaped to soften leather."
+  },
+  {
+    "start": 300.1,
+    "end": 303.8,
+    "text": "Their clothing and gear were carefully crafted, never an afterthought."
+  },
+  {
+    "start": 303.8,
+    "end": 305.49,
+    "text": "Myth number two, broken."
+  },
+  {
+    "start": 305.49,
+    "end": 310.89,
+    "text": "These people were strong and smart at the same time, and that combination kept them alive for ages."
+  },
+  {
+    "start": 310.89,
+    "end": 313.34,
+    "text": "The sun sinks, the wind rises,"
+  },
+  {
+    "start": 313.34,
+    "end": 315.8,
+    "text": "and the whole camp gathers around the fire for the night."
+  },
+  {
+    "start": 315.8,
+    "end": 317.97,
+    "text": "Fire was central to their lives."
+  },
+  {
+    "start": 317.97,
+    "end": 322.73,
+    "text": "Evidence of controlled hearths shows up in Neanderthal caves across Europe and beyond."
+  },
+  {
+    "start": 322.73,
+    "end": 327.17,
+    "text": "Faces glow orange. Someone passes you a strip of roasted meat."
+  },
+  {
+    "start": 327.17,
+    "end": 331.13,
+    "text": "It's smoky, fatty, and warm, and it's the best meal you've ever had."
+  },
+  {
+    "start": 331.13,
+    "end": 334.35,
+    "text": "Then you notice an old man sitting close to the flames."
+  },
+  {
+    "start": 334.35,
+    "end": 338.95,
+    "text": "One eye is nearly blind, and his right arm hangs thin and withered."
+  },
+  {
+    "start": 338.95,
+    "end": 340.35,
+    "text": "He can't hunt anymore."
+  },
+  {
+    "start": 340.35,
+    "end": 344.11,
+    "text": "Yet the others bring him food and make sure he gets the warmest spot by the fire."
+  },
+  {
+    "start": 344.11,
+    "end": 346.75,
+    "text": "A real Neanderthal like him exists."
+  },
+  {
+    "start": 346.75,
+    "end": 351.0,
+    "text": "Shanidar 1, found in a cave in Iraq, lived with terrible injuries."
+  },
+  {
+    "start": 351.0,
+    "end": 355.32,
+    "text": "Shanidar 1 had a head injury, a withered arm, and probably hearing loss."
+  },
+  {
+    "start": 355.32,
+    "end": 357.25,
+    "text": "And yet he lived for years afterward."
+  },
+  {
+    "start": 357.25,
+    "end": 362.08,
+    "text": "That only works if someone fed him, protected him, and cared for him, year after year."
+  },
+  {
+    "start": 362.08,
+    "end": 363.8,
+    "text": "That's not a pack of brutes."
+  },
+  {
+    "start": 363.8,
+    "end": 367.44,
+    "text": "Myth number three: Neanderthals didn't care about the weak."
+  },
+  {
+    "start": 367.44,
+    "end": 371.17,
+    "text": "The bones say otherwise, and that is a surprisingly tender thought."
+  },
+  {
+    "start": 371.17,
+    "end": 373.77,
+    "text": "A little girl curls up beside you under a fur."
+  },
+  {
+    "start": 373.77,
+    "end": 376.99,
+    "text": "Stars burn above the snow, and the camp falls quiet."
+  },
+  {
+    "start": 376.99,
+    "end": 379.64,
+    "text": "For the first time today, you aren't afraid."
+  },
+  {
+    "start": 379.64,
+    "end": 382.72,
+    "text": "But then a sharp pain starts to throb in your tooth."
+  },
+  {
+    "start": 382.72,
+    "end": 384.28,
+    "text": "The pain stabs your jaw."
+  },
+  {
+    "start": 384.28,
+    "end": 388.63,
+    "text": "You press a hand to your cheek and groan so loudly that half the camp wakes up."
+  },
+  {
+    "start": 388.63,
+    "end": 390.81,
+    "text": "The old man watches you for a moment,"
+  },
+  {
+    "start": 390.81,
+    "end": 393.94,
+    "text": "then shuffles over and quietly hands you a strip of bark."
+  },
+  {
+    "start": 393.94,
+    "end": 396.89,
+    "text": "It's poplar bark. You chew it, and it tastes bitter,"
+  },
+  {
+    "start": 396.89,
+    "end": 399.57,
+    "text": "like medicine, but you keep chewing anyway."
+  },
+  {
+    "start": 399.57,
+    "end": 404.25,
+    "text": "Poplar contains salicylic acid, the natural painkiller that inspired aspirin."
+  },
+  {
+    "start": 404.25,
+    "end": 406.73,
+    "text": "Your ancestors had a pharmacy in a tree."
+  },
+  {
+    "start": 406.73,
+    "end": 408.09,
+    "text": "And this isn't a guess."
+  },
+  {
+    "start": 408.09,
+    "end": 412.45,
+    "text": "At El Sidrón in Spain, a Neanderthal suffered from a painful tooth abscess."
+  },
+  {
+    "start": 412.45,
+    "end": 416.93,
+    "text": "Scientists analyzed the tartar on his teeth and found poplar DNA."
+  },
+  {
+    "start": 416.93,
+    "end": 418.97,
+    "text": "He may have been treating his own pain."
+  },
+  {
+    "start": 418.97,
+    "end": 422.92,
+    "text": "The ache fades. You owe these people more than a thank you,"
+  },
+  {
+    "start": 422.92,
+    "end": 425.41,
+    "text": "so you dig through your pockets for a gift."
+  },
+  {
+    "start": 425.41,
+    "end": 428.47,
+    "text": "You pull out a bone needle with a tiny hole at one end,"
+  },
+  {
+    "start": 428.47,
+    "end": 430.61,
+    "text": "an eye, and hold it up to the firelight."
+  },
+  {
+    "start": 430.61,
+    "end": 433.01,
+    "text": "They pass it around, stunned."
+  },
+  {
+    "start": 433.01,
+    "end": 436.76,
+    "text": "No needle with an eye has ever been found at a Neanderthal site."
+  },
+  {
+    "start": 436.76,
+    "end": 439.92,
+    "text": "Fitted clothes could have meant surviving the coldest winters."
+  },
+  {
+    "start": 439.92,
+    "end": 443.56,
+    "text": "Some researchers think that gave modern humans a real edge."
+  },
+  {
+    "start": 443.56,
+    "end": 446.72,
+    "text": "The woman smiles and holds the needle against the firelight."
+  },
+  {
+    "start": 446.72,
+    "end": 450.68,
+    "text": "Every gift you trade makes the two groups a little closer."
+  },
+  {
+    "start": 450.68,
+    "end": 454.64,
+    "text": "So how close did they actually get? The answer isn't in the fossils."
+  },
+  {
+    "start": 454.64,
+    "end": 457.08,
+    "text": "It's inside you, and you're about to see it."
+  },
+  {
+    "start": 457.08,
+    "end": 459.6,
+    "text": "Dawn breaks and the snow glows pink."
+  },
+  {
+    "start": 459.6,
+    "end": 463.05,
+    "text": "You look at the faces around you and realize you're not really a visitor."
+  },
+  {
+    "start": 463.05,
+    "end": 466.15,
+    "text": "Modern humans and Neanderthals did more than meet."
+  },
+  {
+    "start": 466.15,
+    "end": 470.01,
+    "text": "They had children together, and those children grew up in both worlds."
+  },
+  {
+    "start": 470.01,
+    "end": 474.74,
+    "text": "In 2010, a team led by Svante Pääbo sequenced Neanderthal DNA"
+  },
+  {
+    "start": 474.74,
+    "end": 477.51,
+    "text": "and found pieces of it inside living people."
+  },
+  {
+    "start": 477.51,
+    "end": 483.16,
+    "text": "If your ancestry is from outside Africa, about one to two percent of your DNA is Neanderthal."
+  },
+  {
+    "start": 483.16,
+    "end": 484.48,
+    "text": "It's already in your body."
+  },
+  {
+    "start": 484.48,
+    "end": 488.19,
+    "text": "Pääbo won the 2022 Nobel Prize for this discovery."
+  },
+  {
+    "start": 488.19,
+    "end": 491.88,
+    "text": "Some of those genes still shape your immune system and your skin."
+  },
+  {
+    "start": 491.88,
+    "end": 493.75,
+    "text": "They didn't simply vanish."
+  },
+  {
+    "start": 493.75,
+    "end": 498.68,
+    "text": "Part of them walked into our camp, and stayed, and it's still passing from parent to child today."
+  },
+  {
+    "start": 498.68,
+    "end": 502.75,
+    "text": "The hunter steps up beside you, lowers his spear, and nods."
+  },
+  {
+    "start": 502.75,
+    "end": 505.69,
+    "text": "Somehow, after one day, you feel like family."
+  },
+  {
+    "start": 505.69,
+    "end": 511.25,
     "text": "Would you have stayed with the tribe, or run back into the snow? Tell me in the comments."
   },
   {
-    "start": 490.8,
-    "end": 496.94,
+    "start": 511.25,
+    "end": 516.4,
     "text": "If you liked this, watch our next video, where we find out what really happens inside your body when you stop sleeping."
   }
 ]
