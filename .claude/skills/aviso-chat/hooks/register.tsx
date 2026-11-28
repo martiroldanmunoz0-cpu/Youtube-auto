@@ -35,8 +35,17 @@ export const register: Register = on => {
 
   on('ui.render', { component: 'AbovePrompt' }, async ($, e, next) => {
     const p = await read($, percent)
-    if (e.props.hasSurvey || p === null || p < AVISO) return next(e)
+    if (e.props.hasSurvey) return next(e)
     const { Box, Text } = $.ui.resolve(e)
+    if (p === null || p < AVISO) {
+      return (
+        <Box>
+          <Text dimColor>
+            {p === null ? '🟢 Chat: midiendo…' : `🟢 Chat al ${p}%: todo bien`}
+          </Text>
+        </Box>
+      )
+    }
     const urgente = p >= URGENTE
     return (
       <Box>
