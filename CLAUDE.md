@@ -86,6 +86,9 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
 - Si pide ver la miniatura antes de subir, no publiques hasta que dé el ok.
 - No toques los Shorts ya subidos. No retrases vídeos a otros días: mantén su hora.
 - Al empezar un chat nuevo, lee `docs/PENDIENTE.md` y sigue con lo que quede.
+- MEMORIA: toda orden, preferencia o regla nueva del dueño (o que quite una antigua) se guarda EN EL MOMENTO en este CLAUDE.md
+  (reglas permanentes) o en `docs/PENDIENTE.md` (tareas en curso), con commit + push a main. Si quita algo, se borra de aquí.
+  Así cualquier chat nuevo lo sabe todo.
 
 # Reglas técnicas
 
