@@ -1,0 +1,28 @@
+{
+  "semana": "pedido-e2-01",
+  "tanda": "pedido-e2",
+  "pedido": null,
+  "tag": "pedido-e2",
+  "videos": [
+    {
+      "id": "pedido-e2-01",
+      "title": "What If the Sun Disappeared Right Now? #shorts",
+      "description": "What would you do in those 8 minutes? 👇\n\nIf the Sun vanished, you wouldn't know for about 8 minutes and 20 seconds. Then the sky goes black, the Moon goes dark, Earth flies off in a straight line and the temperature crashes.\nLife around deep-sea volcanic vents could keep going long after the rest of us.\n#whatif #sun #space #science #shorts",
+      "tags": [
+        "what if the sun disappeared",
+        "what if",
+        "sun",
+        "space facts",
+        "8 minutes",
+        "astronomy",
+        "science shorts",
+        "hypothetical",
+        "earth without sun",
+        "the curio lab"
+      ],
+      "video": "pedido-e2-01.mp4",
+      "portada": "pedido-e2-01_portada.jpg",
+      "lista": "What If...?"
+    }
+  ]
+}
