@@ -1,392 +1,757 @@
 [
   {
     "start": 0.0,
-    "end": 1.72,
+    "end": 1.75,
     "text": "You'll never wear a horned helmet."
   },
   {
-    "start": 1.72,
-    "end": 4.56,
+    "start": 1.75,
+    "end": 4.19,
     "text": "So what would it really be like to be born a Viking?"
   },
   {
-    "start": 4.56,
-    "end": 12.52,
-    "text": "We'll follow your whole life, from a Norwegian farm to your grave, busting one myth at every stage. And the final twist is the best one."
+    "start": 4.19,
+    "end": 10.64,
+    "text": "We'll follow your whole life, from a Norwegian farm to your grave, busting one myth at every stage."
   },
   {
-    "start": 12.52,
-    "end": 20.23,
-    "text": "The year is about eight fifty. You are born in a small wooden farmhouse beside a fjord in Norway, and your first cry is drowned out by the wind."
+    "start": 10.64,
+    "end": 13.38,
+    "text": "And the final twist is the best one."
   },
   {
-    "start": 20.23,
-    "end": 26.27,
-    "text": "Nobody throws a party. A baby here is a pair of extra hands, and in a few years those hands will be working."
+    "start": 13.38,
+    "end": 15.05,
+    "text": "The year is about eight fifty."
   },
   {
-    "start": 26.27,
-    "end": 31.76,
-    "text": "By age five, you are already herding sheep up the steep hillside, with a stubborn lamb under one arm."
+    "start": 15.05,
+    "end": 21.85,
+    "text": "You are born in a small wooden farmhouse beside a fjord in Norway, and your first cry is drowned out by the wind."
   },
   {
-    "start": 31.76,
-    "end": 38.02,
-    "text": "Then you haul heavy buckets of water from the stream. Every trip, your arms shake, and the bucket sloshes over your feet."
+    "start": 21.85,
+    "end": 23.31,
+    "text": "Nobody throws a party."
   },
   {
-    "start": 38.02,
-    "end": 44.86,
-    "text": "Vikings were not born warriors. Mostly, they were farmers, and a child's day was chores from the first light to the last."
+    "start": 23.31,
+    "end": 28.11,
+    "text": "A baby here is a pair of extra hands, and in a few years those hands will be working."
   },
   {
-    "start": 44.86,
-    "end": 51.11,
-    "text": "Archaeologists have dug up the proof: tiny wooden toy swords, carved by a parent for a kid just like you."
+    "start": 28.11,
+    "end": 31.59,
+    "text": "By age five, you are already herding sheep up the steep hillside,"
   },
   {
-    "start": 51.11,
-    "end": 57.26,
-    "text": "And toy boats, little hulls whittled from wood, that you could sail in a puddle, dreaming of the real thing."
+    "start": 31.59,
+    "end": 34.36,
+    "text": "with a stubborn lamb under one arm."
   },
   {
-    "start": 57.26,
-    "end": 64.23,
-    "text": "So myth number one is busted. Your childhood was not constant war. It was sheep, buckets, and a toy boat."
+    "start": 34.36,
+    "end": 37.36,
+    "text": "Then you haul heavy buckets of water from the stream."
   },
   {
-    "start": 64.23,
-    "end": 69.47,
-    "text": "But by ten, playtime is over. The farm needs you ready for anything, because this world is dangerous."
+    "start": 37.36,
+    "end": 40.49,
+    "text": "Every trip, your arms shake, and the bucket sloshes over your feet."
   },
   {
-    "start": 69.47,
-    "end": 75.3,
-    "text": "First, you learn to swim in freezing fjord water, kicking hard while an older cousin shouts at you from the rocks."
+    "start": 40.49,
+    "end": 42.9,
+    "text": "Vikings were not born warriors."
   },
   {
-    "start": 75.3,
-    "end": 81.34,
-    "text": "Next, you strap wooden skis to your boots and race down the snowy slopes. Skiing was a real Norse skill."
+    "start": 42.9,
+    "end": 48.1,
+    "text": "Mostly, they were farmers, and a child's day was chores from the first light to the last."
   },
   {
-    "start": 81.34,
-    "end": 86.39,
-    "text": "Then comes the spear. You throw it at a straw target again and again until your shoulders burn."
+    "start": 48.1,
+    "end": 51.74,
+    "text": "Archaeologists have dug up the proof: tiny wooden toy swords,"
   },
   {
-    "start": 86.39,
-    "end": 91.91,
-    "text": "And you get a round wooden shield, painted bright, thick enough to stop an arrow, though not a bad day."
+    "start": 51.74,
+    "end": 54.5,
+    "text": "carved by a parent for a kid just like you."
   },
   {
-    "start": 91.91,
-    "end": 98.51,
-    "text": "Notice what you are not holding. A sword. Swords were expensive and rare, a family heirloom, not a farmer's tool."
+    "start": 54.5,
+    "end": 57.66,
+    "text": "And toy boats, little hulls whittled from wood,"
   },
   {
-    "start": 98.51,
-    "end": 104.61,
-    "text": "Most Vikings fought with spears and axes, because iron was precious, and a good sword cost a small fortune."
+    "start": 57.66,
+    "end": 60.34,
+    "text": "that you could sail in a puddle, dreaming of the real thing."
   },
   {
-    "start": 104.61,
-    "end": 110.97,
-    "text": "At sixteen, your father says three words: pack your bag. Your first sea voyage begins at dawn."
+    "start": 60.34,
+    "end": 62.7,
+    "text": "So myth number one is busted."
   },
   {
-    "start": 110.97,
-    "end": 117.0,
-    "text": "Waiting on the beach is a longship, long, narrow, and carved with a snarling dragon head at the bow."
+    "start": 62.7,
+    "end": 67.49,
+    "text": "Your childhood was not constant war. It was sheep, buckets, and a toy boat."
   },
   {
-    "start": 117.0,
-    "end": 122.45,
-    "text": "Here's the shock. The hull sits in only about three feet of water, about as deep as a kitchen counter is tall."
+    "start": 67.49,
+    "end": 69.8,
+    "text": "But by ten, playtime is over."
   },
   {
-    "start": 122.45,
-    "end": 129.02,
-    "text": "That shallow draft means you can row up rivers deep into a country, and even drag the ship across land on logs."
+    "start": 69.8,
+    "end": 73.71,
+    "text": "The farm needs you ready for anything, because this world is dangerous."
   },
   {
-    "start": 129.02,
-    "end": 134.5,
-    "text": "Thirty men grab oars, and you pull with them. The sail snaps open, and the shore slides away."
+    "start": 73.71,
+    "end": 76.94,
+    "text": "First, you learn to swim in freezing fjord water,"
   },
   {
-    "start": 134.5,
-    "end": 140.87,
-    "text": "But the open North Sea has other plans. Black clouds roll in, and the first wave lifts the ship like a toy."
+    "start": 76.94,
+    "end": 80.17,
+    "text": "kicking hard while an older cousin shouts at you from the rocks."
   },
   {
-    "start": 140.87,
-    "end": 147.01,
-    "text": "Waves tower over the rail. There are no cabins, no life jackets, and no one to call. You bail water with a bucket."
+    "start": 80.17,
+    "end": 84.85,
+    "text": "Next, you strap wooden skis to your boots and race down the snowy slopes."
   },
   {
-    "start": 147.01,
-    "end": 152.89,
-    "text": "Every sailor is praying to Thor. Cold spray stings your face, and you taste salt and fear."
+    "start": 84.85,
+    "end": 87.21,
+    "text": "Skiing was a real Norse skill."
   },
   {
-    "start": 152.89,
-    "end": 159.13,
-    "text": "Hours later, the storm breaks. You survived your first voyage, and you now belong to the crew."
+    "start": 87.21,
+    "end": 88.7,
+    "text": "Then comes the spear."
   },
   {
-    "start": 159.13,
-    "end": 164.85,
-    "text": "And that was the easy part. Next comes the question everyone asks: were Vikings just raiders?"
+    "start": 88.7,
+    "end": 92.76,
+    "text": "You throw it at a straw target again and again until your shoulders burn."
   },
   {
-    "start": 164.85,
-    "end": 168.97,
-    "text": "The answer depends on the year. Let's start with the raid everyone remembers."
+    "start": 92.76,
+    "end": 95.28,
+    "text": "And you get a round wooden shield, painted bright,"
   },
   {
-    "start": 168.97,
-    "end": 176.38,
-    "text": "In seven ninety-three, Viking ships land at Lindisfarne, an English monastery on a small island. It is the raid that scared all of Europe."
+    "start": 95.28,
+    "end": 98.24,
+    "text": "thick enough to stop an arrow, though not a bad day."
   },
   {
-    "start": 176.38,
-    "end": 183.29,
-    "text": "Monks run. Warriors sprint across the beach, grabbing silver and gold, and church bells ring in panic."
+    "start": 98.24,
+    "end": 101.24,
+    "text": "Notice what you are not holding. A sword."
   },
   {
-    "start": 183.29,
-    "end": 188.66,
-    "text": "Yes, that really happened, and it terrified Europe. But here is what the movies skip."
+    "start": 101.24,
+    "end": 105.52,
+    "text": "Swords were expensive and rare, a family heirloom, not a farmer's tool."
   },
   {
-    "start": 188.66,
-    "end": 194.76,
-    "text": "Most of your life as a Viking, you spend not fighting, but trading, with a scale and a sack of goods."
+    "start": 105.52,
+    "end": 109.79,
+    "text": "Most Vikings fought with spears and axes, because iron was precious,"
   },
   {
-    "start": 194.76,
-    "end": 201.34,
-    "text": "Furs, walrus ivory, and amber cross your deck. You haggle in a dozen accents and learn to count in other languages."
+    "start": 109.79,
+    "end": 112.15,
+    "text": "and a good sword cost a small fortune."
   },
   {
-    "start": 201.34,
-    "end": 206.56,
-    "text": "Your trade route runs east, along Russian rivers, all the way to the glittering markets of Baghdad."
+    "start": 112.15,
+    "end": 116.33,
+    "text": "At sixteen, your father says three words: pack your bag."
   },
   {
-    "start": 206.56,
-    "end": 212.18,
-    "text": "How do we know? Because archaeologists have found tens of thousands of Arab silver coins buried across Scandinavia."
+    "start": 116.33,
+    "end": 118.53,
+    "text": "Your first sea voyage begins at dawn."
   },
   {
-    "start": 212.18,
-    "end": 218.22,
-    "text": "Each coin is stamped with Arabic writing. A farmer's wallet here holds money minted thousands of miles away."
+    "start": 118.53,
+    "end": 121.53,
+    "text": "Waiting on the beach is a longship, long, narrow,"
   },
   {
-    "start": 218.22,
-    "end": 222.79,
-    "text": "So no, you were not just a savage in a boat. You were part of a global trade network."
+    "start": 121.53,
+    "end": 124.32,
+    "text": "and carved with a snarling dragon head at the bow."
   },
   {
-    "start": 222.79,
-    "end": 227.91,
-    "text": "Back home, you bury your silver in a pot under the floor, because banks do not exist yet."
+    "start": 124.32,
+    "end": 127.96,
+    "text": "Here's the shock. The hull sits in only about three feet of water,"
   },
   {
-    "start": 227.91,
-    "end": 234.66,
-    "text": "Not every Viking trip ends in profit. Some end in battle, and you watch friends fall on a foreign beach."
+    "start": 127.96,
+    "end": 130.8,
+    "text": "about as deep as a kitchen counter is tall."
   },
   {
-    "start": 234.66,
-    "end": 239.74,
-    "text": "You run back to the ship with your heart pounding, and you promise yourself you will never forget that day."
+    "start": 130.8,
+    "end": 134.43,
+    "text": "That shallow draft means you can row up rivers deep into a country,"
   },
   {
-    "start": 239.74,
-    "end": 246.21,
-    "text": "That night around the fire, an old sailor tells you the truth: most Viking journeys were for silver, land, and a better life."
+    "start": 134.43,
+    "end": 137.07,
+    "text": "and even drag the ship across land on logs."
   },
   {
-    "start": 246.21,
-    "end": 251.58,
-    "text": "But the greatest danger is waiting at home, and it isn't a sword. It is the Norse winter."
+    "start": 137.07,
+    "end": 140.23,
+    "text": "Thirty men grab oars, and you pull with them."
   },
   {
-    "start": 251.58,
-    "end": 258.32,
-    "text": "Snow buries the farm. The fjord freezes solid. The thermometer says zero degrees Fahrenheit, and there is no heating system."
+    "start": 140.23,
+    "end": 143.55,
+    "text": "The sail snaps open, and the shore slides away."
   },
   {
-    "start": 258.32,
-    "end": 265.55,
-    "text": "You huddle inside the longhouse, a long hall with turf walls, a smoky central fire, and one very small window."
+    "start": 143.55,
+    "end": 145.89,
+    "text": "But the open North Sea has other plans."
   },
   {
-    "start": 265.55,
-    "end": 271.27,
-    "text": "And here is the surprise. Your cows and sheep sleep under the very same roof as your family."
+    "start": 145.89,
+    "end": 150.01,
+    "text": "Black clouds roll in, and the first wave lifts the ship like a toy."
   },
   {
-    "start": 271.27,
-    "end": 276.83,
-    "text": "It smells terrible. But the animals' body heat is a free furnace, and it keeps you alive."
+    "start": 150.01,
+    "end": 155.31,
+    "text": "Waves tower over the rail. There are no cabins, no life jackets, and no one to call."
   },
   {
-    "start": 276.83,
-    "end": 282.81,
-    "text": "Outside, a blizzard howls. Inside, you share a bed bench with your siblings, wrapped in wool and furs."
+    "start": 155.31,
+    "end": 157.59,
+    "text": "You bail water with a bucket."
   },
   {
-    "start": 282.81,
-    "end": 288.21,
-    "text": "Food runs low. You eat dried fish, salted meat, and hard bread, and you count what is left."
+    "start": 157.59,
+    "end": 159.63,
+    "text": "Every sailor is praying to Thor."
   },
   {
-    "start": 288.21,
-    "end": 293.02,
-    "text": "If the stored food runs out before spring, the weakest in the house will not see the sun again."
+    "start": 159.63,
+    "end": 163.39,
+    "text": "Cold spray stings your face, and you taste salt and fear."
   },
   {
-    "start": 293.02,
-    "end": 300.18,
-    "text": "Now, another myth. Movies show Vikings as filthy, greasy barbarians who never washed. Is that true?"
+    "start": 163.39,
+    "end": 165.66,
+    "text": "Hours later, the storm breaks."
   },
   {
-    "start": 300.18,
-    "end": 306.35,
-    "text": "No. Archaeologists find combs in grave after grave, carved from bone and antler, buried with their owners."
+    "start": 165.66,
+    "end": 169.53,
+    "text": "You survived your first voyage, and you now belong to the crew."
   },
   {
-    "start": 306.35,
-    "end": 310.95,
-    "text": "They also found tweezers and ear cleaners. Vikings cared a lot about looking good."
+    "start": 169.53,
+    "end": 171.21,
+    "text": "And that was the easy part."
   },
   {
-    "start": 310.95,
-    "end": 317.42,
-    "text": "Even the language gives it away. In Old Norse, Saturday is laugardagr, which means washing day."
+    "start": 171.21,
+    "end": 175.49,
+    "text": "Next comes the question everyone asks: were Vikings just raiders?"
   },
   {
-    "start": 317.42,
-    "end": 322.18,
-    "text": "So on Saturdays you would wash up, then comb your hair and beard before the weekend."
+    "start": 175.49,
+    "end": 177.05,
+    "text": "The answer depends on the year."
   },
   {
-    "start": 322.18,
-    "end": 328.36,
-    "text": "Spring comes, and with it a new kind of danger: a feud with your neighbor over a stolen cow."
+    "start": 177.05,
+    "end": 179.57,
+    "text": "Let's start with the raid everyone remembers."
   },
   {
-    "start": 328.36,
-    "end": 333.12,
-    "text": "In the Viking world, there is no police force. No sheriff. No king arriving to fix it."
+    "start": 179.57,
+    "end": 185.61,
+    "text": "In seven ninety-three, Viking ships land at Lindisfarne, an English monastery on a small island."
   },
   {
-    "start": 333.12,
-    "end": 339.64,
-    "text": "Instead, you walk for days to the Thing, an open-air assembly where free men gather to settle disputes."
+    "start": 185.61,
+    "end": 187.94,
+    "text": "It is the raid that scared all of Europe."
   },
   {
-    "start": 339.64,
-    "end": 345.31,
-    "text": "Hundreds of people crowd a grassy plain. A speaker called the lawspeaker recites the law from memory."
+    "start": 187.94,
+    "end": 190.73,
+    "text": "Monks run. Warriors sprint across the beach,"
   },
   {
-    "start": 345.31,
-    "end": 349.82,
-    "text": "You stand up and argue your case. The assembly weighs it, and a vote decides who is right."
+    "start": 190.73,
+    "end": 193.84,
+    "text": "grabbing silver and gold, and church bells ring in panic."
   },
   {
-    "start": 349.82,
-    "end": 356.71,
-    "text": "The most famous Thing is Iceland's Althing, founded in nine thirty. It is often called one of the oldest parliaments in the world."
+    "start": 193.84,
+    "end": 197.08,
+    "text": "Yes, that really happened, and it terrified Europe."
   },
   {
-    "start": 356.71,
-    "end": 361.72,
-    "text": "Long before most of Europe had parliaments, free Vikings were making laws by assembly."
+    "start": 197.08,
+    "end": 199.08,
+    "text": "But here is what the movies skip."
   },
   {
-    "start": 361.72,
-    "end": 366.72,
-    "text": "Pay a fine, and the feud ends. Ignore the verdict, and you could be declared an outlaw."
+    "start": 199.08,
+    "end": 202.15,
+    "text": "Most of your life as a Viking, you spend not fighting,"
   },
   {
-    "start": 366.72,
-    "end": 372.73,
-    "text": "An outlaw loses all protection. Anyone can hunt you down, and no one may feed you or give you shelter."
+    "start": 202.15,
+    "end": 205.0,
+    "text": "but trading, with a scale and a sack of goods."
   },
   {
-    "start": 372.73,
-    "end": 380.02,
-    "text": "Still, the Thing was surprisingly fair for its age. And women had rights you will not see in most medieval stories."
+    "start": 205.0,
+    "end": 208.13,
+    "text": "Furs, walrus ivory, and amber cross your deck."
   },
   {
-    "start": 380.02,
-    "end": 385.05,
-    "text": "A Viking woman could own land, run the farm when her husband sailed away, and even divorce him."
+    "start": 208.13,
+    "end": 212.41,
+    "text": "You haggle in a dozen accents and learn to count in other languages."
   },
   {
-    "start": 385.05,
-    "end": 390.13,
-    "text": "Your wife stands beside you at the Thing, and she keeps the keys to the farm at her belt."
+    "start": 212.41,
+    "end": 215.83,
+    "text": "Your trade route runs east, along Russian rivers,"
   },
   {
-    "start": 390.13,
-    "end": 396.56,
-    "text": "Years pass. Your hair turns gray, your back aches, and your children now herd the sheep you once chased."
+    "start": 215.83,
+    "end": 218.35,
+    "text": "all the way to the glittering markets of Baghdad."
   },
   {
-    "start": 396.56,
-    "end": 402.96,
-    "text": "Most Vikings did not live long, but if you survive childhood, battle, and winter, you might reach fifty or sixty."
+    "start": 218.35,
+    "end": 219.59,
+    "text": "How do we know?"
   },
   {
-    "start": 402.96,
-    "end": 410.6,
-    "text": "When you finally die, your family buries you with your things: a comb, tools, perhaps a knife and your favorite jewelry."
+    "start": 219.59,
+    "end": 224.6,
+    "text": "Because archaeologists have found tens of thousands of Arab silver coins buried across Scandinavia."
   },
   {
-    "start": 410.6,
-    "end": 417.16,
-    "text": "Quiet falls. Snow drifts over your grave mound, and the fjord lies still, as it did on the day you were born."
+    "start": 224.6,
+    "end": 227.1,
+    "text": "Each coin is stamped with Arabic writing."
   },
   {
-    "start": 417.16,
-    "end": 424.29,
-    "text": "Now jump a thousand years ahead. In nineteen forty-three, workers digging on a farm at Gjermundbu, in Norway, hit something metal."
+    "start": 227.1,
+    "end": 231.1,
+    "text": "A farmer's wallet here holds money minted thousands of miles away."
   },
   {
-    "start": 424.29,
-    "end": 431.26,
-    "text": "It is a Viking helmet, the only nearly complete one ever found. It is round, made of iron, and has no horns."
+    "start": 231.1,
+    "end": 233.84,
+    "text": "So no, you were not just a savage in a boat."
   },
   {
-    "start": 431.26,
-    "end": 436.98,
-    "text": "So where did the horns come from? From the theater. In eighteen seventy-six, a famous German opera was staged."
+    "start": 233.84,
+    "end": 236.03,
+    "text": "You were part of a global trade network."
   },
   {
-    "start": 436.98,
-    "end": 442.76,
-    "text": "Costume designers gave singers horned helmets because they looked dramatic, and that image stuck in our minds forever."
+    "start": 236.03,
+    "end": 239.01,
+    "text": "Back home, you bury your silver in a pot under the floor,"
   },
   {
-    "start": 442.76,
-    "end": 446.15,
+    "start": 239.01,
+    "end": 240.87,
+    "text": "because banks do not exist yet."
+  },
+  {
+    "start": 240.87,
+    "end": 243.46,
+    "text": "Not every Viking trip ends in profit."
+  },
+  {
+    "start": 243.46,
+    "end": 247.38,
+    "text": "Some end in battle, and you watch friends fall on a foreign beach."
+  },
+  {
+    "start": 247.38,
+    "end": 249.83,
+    "text": "You run back to the ship with your heart pounding,"
+  },
+  {
+    "start": 249.83,
+    "end": 252.97,
+    "text": "and you promise yourself you will never forget that day."
+  },
+  {
+    "start": 252.97,
+    "end": 254.69,
+    "text": "That night around the fire,"
+  },
+  {
+    "start": 254.69,
+    "end": 260.25,
+    "text": "an old sailor tells you the truth: most Viking journeys were for silver, land, and a better life."
+  },
+  {
+    "start": 260.25,
+    "end": 263.97,
+    "text": "But the greatest danger is waiting at home, and it isn't a sword."
+  },
+  {
+    "start": 263.97,
+    "end": 265.62,
+    "text": "It is the Norse winter."
+  },
+  {
+    "start": 265.62,
+    "end": 268.78,
+    "text": "Snow buries the farm. The fjord freezes solid."
+  },
+  {
+    "start": 268.78,
+    "end": 273.06,
+    "text": "The thermometer says zero degrees Fahrenheit, and there is no heating system."
+  },
+  {
+    "start": 273.06,
+    "end": 276.98,
+    "text": "You huddle inside the longhouse, a long hall with turf walls,"
+  },
+  {
+    "start": 276.98,
+    "end": 280.62,
+    "text": "a smoky central fire, and one very small window."
+  },
+  {
+    "start": 280.62,
+    "end": 282.66,
+    "text": "And here is the surprise."
+  },
+  {
+    "start": 282.66,
+    "end": 286.06,
+    "text": "Your cows and sheep sleep under the very same roof as your family."
+  },
+  {
+    "start": 286.06,
+    "end": 287.43,
+    "text": "It smells terrible."
+  },
+  {
+    "start": 287.43,
+    "end": 291.53,
+    "text": "But the animals' body heat is a free furnace, and it keeps you alive."
+  },
+  {
+    "start": 291.53,
+    "end": 293.65,
+    "text": "Outside, a blizzard howls."
+  },
+  {
+    "start": 293.65,
+    "end": 298.68,
+    "text": "Inside, you share a bed bench with your siblings, wrapped in wool and furs."
+  },
+  {
+    "start": 298.68,
+    "end": 299.98,
+    "text": "Food runs low."
+  },
+  {
+    "start": 299.98,
+    "end": 304.81,
+    "text": "You eat dried fish, salted meat, and hard bread, and you count what is left."
+  },
+  {
+    "start": 304.81,
+    "end": 307.17,
+    "text": "If the stored food runs out before spring,"
+  },
+  {
+    "start": 307.17,
+    "end": 310.45,
+    "text": "the weakest in the house will not see the sun again."
+  },
+  {
+    "start": 310.45,
+    "end": 311.85,
+    "text": "Now, another myth."
+  },
+  {
+    "start": 311.85,
+    "end": 316.77,
+    "text": "Movies show Vikings as filthy, greasy barbarians who never washed. Is that true?"
+  },
+  {
+    "start": 316.77,
+    "end": 320.34,
+    "text": "No. Archaeologists find combs in grave after grave,"
+  },
+  {
+    "start": 320.34,
+    "end": 323.18,
+    "text": "carved from bone and antler, buried with their owners."
+  },
+  {
+    "start": 323.18,
+    "end": 325.81,
+    "text": "They also found tweezers and ear cleaners."
+  },
+  {
+    "start": 325.81,
+    "end": 328.08,
+    "text": "Vikings cared a lot about looking good."
+  },
+  {
+    "start": 328.08,
+    "end": 329.91,
+    "text": "Even the language gives it away."
+  },
+  {
+    "start": 329.91,
+    "end": 333.48,
+    "text": "In Old Norse, Saturday is laugardagr, which means washing day."
+  },
+  {
+    "start": 333.48,
+    "end": 335.81,
+    "text": "So on Saturdays you would wash up,"
+  },
+  {
+    "start": 335.81,
+    "end": 338.43,
+    "text": "then comb your hair and beard before the weekend."
+  },
+  {
+    "start": 338.43,
+    "end": 341.75,
+    "text": "Spring comes, and with it a new kind of danger:"
+  },
+  {
+    "start": 341.75,
+    "end": 344.2,
+    "text": "a feud with your neighbor over a stolen cow."
+  },
+  {
+    "start": 344.2,
+    "end": 347.36,
+    "text": "In the Viking world, there is no police force."
+  },
+  {
+    "start": 347.36,
+    "end": 350.03,
+    "text": "No sheriff. No king arriving to fix it."
+  },
+  {
+    "start": 350.03,
+    "end": 352.71,
+    "text": "Instead, you walk for days to the Thing,"
+  },
+  {
+    "start": 352.71,
+    "end": 356.48,
+    "text": "an open-air assembly where free men gather to settle disputes."
+  },
+  {
+    "start": 356.48,
+    "end": 359.05,
+    "text": "Hundreds of people crowd a grassy plain."
+  },
+  {
+    "start": 359.05,
+    "end": 362.34,
+    "text": "A speaker called the lawspeaker recites the law from memory."
+  },
+  {
+    "start": 362.34,
+    "end": 364.77,
+    "text": "You stand up and argue your case."
+  },
+  {
+    "start": 364.77,
+    "end": 367.93,
+    "text": "The assembly weighs it, and a vote decides who is right."
+  },
+  {
+    "start": 367.93,
+    "end": 371.54,
+    "text": "The most famous Thing is Iceland's Althing, founded in nine thirty."
+  },
+  {
+    "start": 371.54,
+    "end": 374.7,
+    "text": "It is often called one of the oldest parliaments in the world."
+  },
+  {
+    "start": 374.7,
+    "end": 377.33,
+    "text": "Long before most of Europe had parliaments,"
+  },
+  {
+    "start": 377.33,
+    "end": 380.15,
+    "text": "free Vikings were making laws by assembly."
+  },
+  {
+    "start": 380.15,
+    "end": 382.56,
+    "text": "Pay a fine, and the feud ends."
+  },
+  {
+    "start": 382.56,
+    "end": 385.48,
+    "text": "Ignore the verdict, and you could be declared an outlaw."
+  },
+  {
+    "start": 385.48,
+    "end": 387.23,
+    "text": "An outlaw loses all protection."
+  },
+  {
+    "start": 387.23,
+    "end": 391.51,
+    "text": "Anyone can hunt you down, and no one may feed you or give you shelter."
+  },
+  {
+    "start": 391.51,
+    "end": 394.77,
+    "text": "Still, the Thing was surprisingly fair for its age."
+  },
+  {
+    "start": 394.77,
+    "end": 398.5,
+    "text": "And women had rights you will not see in most medieval stories."
+  },
+  {
+    "start": 398.5,
+    "end": 400.65,
+    "text": "A Viking woman could own land,"
+  },
+  {
+    "start": 400.65,
+    "end": 404.03,
+    "text": "run the farm when her husband sailed away, and even divorce him."
+  },
+  {
+    "start": 404.03,
+    "end": 406.3,
+    "text": "Your wife stands beside you at the Thing,"
+  },
+  {
+    "start": 406.3,
+    "end": 408.77,
+    "text": "and she keeps the keys to the farm at her belt."
+  },
+  {
+    "start": 408.77,
+    "end": 412.09,
+    "text": "Years pass. Your hair turns gray, your back aches,"
+  },
+  {
+    "start": 412.09,
+    "end": 415.41,
+    "text": "and your children now herd the sheep you once chased."
+  },
+  {
+    "start": 415.41,
+    "end": 419.05,
+    "text": "Most Vikings did not live long, but if you survive childhood,"
+  },
+  {
+    "start": 419.05,
+    "end": 422.02,
+    "text": "battle, and winter, you might reach fifty or sixty."
+  },
+  {
+    "start": 422.02,
+    "end": 425.34,
+    "text": "When you finally die, your family buries you with your things:"
+  },
+  {
+    "start": 425.34,
+    "end": 428.79,
+    "text": "a comb, tools, perhaps a knife and your favorite jewelry."
+  },
+  {
+    "start": 428.79,
+    "end": 433.63,
+    "text": "Quiet falls. Snow drifts over your grave mound, and the fjord lies still,"
+  },
+  {
+    "start": 433.63,
+    "end": 435.48,
+    "text": "as it did on the day you were born."
+  },
+  {
+    "start": 435.48,
+    "end": 437.84,
+    "text": "Now jump a thousand years ahead."
+  },
+  {
+    "start": 437.84,
+    "end": 443.72,
+    "text": "In nineteen forty-three, workers digging on a farm at Gjermundbu, in Norway, hit something metal."
+  },
+  {
+    "start": 443.72,
+    "end": 447.43,
+    "text": "It is a Viking helmet, the only nearly complete one ever found."
+  },
+  {
+    "start": 447.43,
+    "end": 451.03,
+    "text": "It is round, made of iron, and has no horns."
+  },
+  {
+    "start": 451.03,
+    "end": 454.0,
+    "text": "So where did the horns come from? From the theater."
+  },
+  {
+    "start": 454.0,
+    "end": 457.87,
+    "text": "In eighteen seventy-six, a famous German opera was staged."
+  },
+  {
+    "start": 457.87,
+    "end": 461.67,
+    "text": "Costume designers gave singers horned helmets because they looked dramatic,"
+  },
+  {
+    "start": 461.67,
+    "end": 464.26,
+    "text": "and that image stuck in our minds forever."
+  },
+  {
+    "start": 464.26,
+    "end": 468.12,
     "text": "So your whole life gets remembered for the one thing you never wore."
   },
   {
-    "start": 446.15,
-    "end": 450.11,
+    "start": 468.12,
+    "end": 471.6,
     "text": "Which Viking myth surprised you most? Tell us in the comments."
   },
   {
-    "start": 450.11,
-    "end": 454.61,
+    "start": 471.6,
+    "end": 475.82,
     "text": "If you liked this, watch our next video, where you try to live a thousand years."
   }
 ]
