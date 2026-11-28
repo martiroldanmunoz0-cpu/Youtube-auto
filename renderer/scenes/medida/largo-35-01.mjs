@@ -393,12 +393,10 @@ export function portada(ctx) { const a = { t: 1.4, d: 4, params: {} }; const c =
   tinte(ctx, '#1a2a5a', 0.12);
   fuego(ctx, 1.4, 960, 1130, 1.3); luzFuego(ctx, 1.4, 960, 1000, 1100, 1.4);
   // el neandertal te mira de cerca con la lanza levantada
-  PGLOW(ctx, () => P(ctx, 1.4, NEA, 1450, 1330, 1.95, { mood: 'enfado', manoI: [-170, -240], manoD: [150, -230], mira: [-0.7, 0.1] }), 'rgba(255,190,110,0.9)');
-  ctx.save(); ctx.translate(1130, 880); ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 14; lanza(Math.PI + 0.1, 620)(ctx); ctx.restore();
+  PGLOW(ctx, () => P(ctx, 1.4, NEA, 1450, 1400, 1.95, { mood: 'enfado', manoI: [-170, -240], manoD: [150, -230], mira: [-0.7, 0.1] }), 'rgba(255,190,110,0.9)');
+  ctx.save(); ctx.translate(1130, 950); ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 14; lanza(Math.PI + 0.1, 620)(ctx); ctx.restore();
   // tú, de hoy, con miedo junto al fuego
-  PGLOW(ctx, () => P(ctx, 1.4, YOU, 520, 1330, 1.9, { mood: 'miedo', manoI: [-170, -330], manoD: [160, -340], mira: [0.6, 0] }));
+  PGLOW(ctx, () => P(ctx, 1.4, YOU, 520, 1400, 1.9, { mood: 'miedo', manoI: [-170, -330], manoD: [160, -340], mira: [0.6, 0] }));
   chispas(ctx, 1.4, 960, 1000, 18);
-  ALERTA(ctx, 520, 440, 1.1);
-  NEON(ctx, '24 HOURS', 520, 170, 110, '#ffd93d', 0);
-  NEON(ctx, 'FRIEND?', 1500, 200, 110, '#3dff6a', -50);
+  PT(ctx, '24 HOURS WITH', 60, 190, 150, '#ffffff', -0.02); PT(ctx, 'NEANDERTHALS', 50, 420, 215, '#ffd93d', -0.02);
   vineta(ctx, 0.4); }

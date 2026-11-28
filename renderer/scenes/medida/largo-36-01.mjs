@@ -496,19 +496,21 @@ const NEON = (ctx, s, x, y, size, col, cola = 0) => { ctx.save(); ctx.translate(
   ctx.fillStyle = 'rgba(14,10,24,0.82)'; ctx.fill(); ctx.shadowColor = col; ctx.shadowBlur = 40; ctx.lineWidth = 12; ctx.strokeStyle = col; ctx.stroke(); ctx.stroke(); ctx.shadowBlur = 0; ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(255,255,255,0.85)'; ctx.stroke();
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.shadowColor = col; ctx.shadowBlur = 30; ctx.fillStyle = '#fff'; ctx.fillText(s, 0, size * 0.06); ctx.shadowBlur = 0; ctx.lineWidth = 3; ctx.strokeStyle = col; ctx.strokeText(s, 0, size * 0.06); ctx.restore(); };
 const ALERTA = (ctx, x, y, s = 1, col = '#ffd93d') => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.strokeStyle = col; ctx.lineCap = 'round'; ctx.lineWidth = 16; ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 8; for (const [a, l] of [[-2.2, 70], [-1.6, 90], [-1.0, 70]]) { ctx.beginPath(); ctx.moveTo(Math.cos(a) * 40, Math.sin(a) * 40); ctx.lineTo(Math.cos(a) * (40 + l), Math.sin(a) * (40 + l)); ctx.stroke(); } ctx.restore(); };
-export function portada(ctx) { const a = { t: 1.2, d: 4, params: {} }; const c = cam(a, 1, 1);
-  fiordo(ctx, a, c, { hora: 'atardecer', barco: [1000, 0.75, 0], casas: [[300, 0.5]] });
-  tinte(ctx, '#ff7a30', 0.1);
-  // tu padre vikingo de verdad (casco de hierro sin cuernos) se ríe del casco de cuernos
-  const VK = { ...PADRE, casco: 'hierro', trenzas: true, ropa: '#8a3a2e', pieles: true };
-  escudo(ctx, 1800, 930, 170);
-  PGLOW(ctx, () => P(ctx, 1.2, VK, 1480, 1330, 1.85, { mood: 'feliz', manoI: [-250, -250], manoD: [170, -150], mira: [-0.7, 0.1] }));
-  // tú, recién nacido vikingo ya mayor, con el casco de cuernos en la mano
+export function portada(ctx) { const a = { t: 1.2, d: 4, params: {} }; const c = cam(a, 1, 1); const t = 1.2;
+  fiordo(ctx, a, c, { hora: 'tormenta' });
+  tinte(ctx, '#0a1830', 0.3);
+  rayo(ctx, t, 760, -20, 640, 420, 1, 3);
+  // el drakkar inclinado subiendo una ola gigante
+  // ola gigante que se levanta por encima del barco
+  ctx.save(); ctx.beginPath(); ctx.moveTo(300, 1100); ctx.bezierCurveTo(700, 1000, 1000, 600, 1150, 260); ctx.bezierCurveTo(1230, 120, 1420, 110, 1480, 220); ctx.bezierCurveTo(1400, 180, 1330, 230, 1340, 320); ctx.bezierCurveTo(1360, 600, 1700, 900, 2000, 1000); ctx.lineTo(2000, 1100); ctx.closePath();
+  const gw = ctx.createLinearGradient(0, 200, 0, 1080); gw.addColorStop(0, '#3fa3c8'); gw.addColorStop(0.5, '#1d6a8e'); gw.addColorStop(1, '#0c3550'); ctx.fillStyle = gw; ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fill(); ctx.shadowBlur = 0; ctx.lineWidth = 8; ctx.strokeStyle = '#0d1a24'; ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(1150, 260); ctx.bezierCurveTo(1230, 120, 1420, 110, 1480, 220); ctx.bezierCurveTo(1400, 180, 1330, 230, 1340, 320); ctx.bezierCurveTo(1300, 250, 1220, 240, 1150, 260); ctx.fillStyle = '#eaf6ff'; ctx.fill(); ctx.stroke(); ctx.restore();
+  drakkar(ctx, t, 820, 900, 0.62, { vela: 1, remos: 1, rot: -0.38 });
+  olas(ctx, t, 960, 'rgba(20,64,96,0.97)', 50, 3); salpica(ctx, 980, 880, 0.35, '#e4f2ff', 14, 240);
+  // tú, con 16 años, achicando agua muerto de miedo
   const TU = { ...YOU, ropa: '#6e5a3c', pieles: true };
-  PGLOW(ctx, () => P(ctx, 1.2, TU, 560, 1330, 1.95, { mood: 'sorpresa', manoI: [-120, -300], manoD: [190, -360], mira: [0.5, -0.4] }));
-  PGLOW(ctx, () => cascoCuernos(ctx, 945, 640, 0.95, 0.12), 'rgba(255,90,90,0.9)', 40);
-  ALERTA(ctx, 560, 440, 1.1);
-  NEON(ctx, 'YOU, 850 AD', 520, 170, 110, '#ffd93d', 20);
-  NEON(ctx, 'MYTH', 1000, 360, 110, '#ff2a4a', -40);
-  NEON(ctx, 'REAL', 1560, 250, 110, '#3dff6a', -60);
-  vineta(ctx, 0.4); }
+  PGLOW(ctx, () => P(ctx, t, TU, 1560, 1330, 1.85, { mood: 'miedo', manoI: [-190, -340], manoD: [180, -330], mira: [-0.5, -0.4] }));
+  ALERTA(ctx, 1560, 440, 1.1);
+  PT(ctx, 'BORN A', 60, 280, 220, '#ffffff'); PT(ctx, 'VIKING?', 60, 520, 250, '#ffd93d');
+  NEON(ctx, 'AGE 16', 1600, 200, 100, '#ff2a4a', -40);
+  vineta(ctx, 0.45); }
