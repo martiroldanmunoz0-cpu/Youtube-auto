@@ -387,9 +387,10 @@
     "tag": "pedido-e3",
     "issue": 141,
     "estado": "programado",
-    "publish_at": "2026-11-29T22:00:00Z",
+    "publish_at": "2026-11-29T18:00:00Z",
     "youtube_id": "Wlw76MkPZb8",
     "lista_ok": true,
-    "portada_ok": true
+    "portada_ok": true,
+    "reprogramado": true
   }
 ]
