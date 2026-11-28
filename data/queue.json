@@ -332,10 +332,11 @@
     "tag": "pedido-e2",
     "issue": 139,
     "estado": "programado",
-    "publish_at": "2026-11-28T22:00:00Z",
+    "publish_at": "2026-11-28T18:00:00Z",
     "youtube_id": "bZ9NXCaUeAo",
     "lista_ok": true,
-    "portada_ok": true
+    "portada_ok": true,
+    "reprogramado": true
   },
   {
     "id": "pedido-e4-01",
