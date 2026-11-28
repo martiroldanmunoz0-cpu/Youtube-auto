@@ -358,33 +358,43 @@ def process_queue(cfg: dict) -> list[str]:
 
 
 def sync_youtube(queue: list[dict], cfg: dict) -> int:
-    """Mira en YouTube qué vídeos "programados" ya están públicos (publicados antes de tiempo, a mano) o se han
-    borrado, y libera su hueco en el calendario. Devuelve cuántos ha cambiado. Nunca bloquea la programación."""
+    """Mira en YouTube qué vídeos de la cola ya están públicos (publicados antes de tiempo, a mano) o se han borrado.
+    Los programados que ya son públicos liberan su hueco; los que YA NO EXISTEN en YouTube salen de la cola (y del
+    calendario) y se apuntan en data/eliminados.json. Devuelve cuántos ha cambiado. Nunca bloquea la programación."""
     if not cfg["publicacion"].get("subir_por_api", True):
         return 0
     now = dt.datetime.now(dt.timezone.utc)
-    future = [q for q in queue if q.get("estado") == "programado" and q.get("youtube_id") and q.get("publish_at")
-              and _parse(q["publish_at"]) > now]
-    if not future:
+    con_id = [q for q in queue if q.get("youtube_id")]
+    if not con_id:
         return 0
     try:
         yt = youtube_client()
         status = {}
-        for i in range(0, len(future), 50):
-            res = yt.videos().list(part="status", id=",".join(q["youtube_id"] for q in future[i:i + 50])).execute()
+        for i in range(0, len(con_id), 50):
+            res = yt.videos().list(part="status", id=",".join(q["youtube_id"] for q in con_id[i:i + 50])).execute()
             status.update({it["id"]: it["status"].get("privacyStatus") for it in res.get("items", [])})
     except Exception as e:  # noqa: BLE001
         print(f"  aviso: no se pudo revisar el estado en YouTube ({str(e)[:150]})")
         return 0
     changed = 0
-    for q in future:
-        st = status.get(q["youtube_id"])
-        if st in ("public", "unlisted") or st is None:
+    borrados = [q for q in con_id if q["youtube_id"] not in status]
+    if borrados and len(borrados) < len(con_id):  # si no aparece NINGUNO, sospecha de un fallo de la API: no se toca nada
+        log_path = QUEUE.parent / "eliminados.json"
+        log = read_json(log_path, [])
+        for q in borrados:
+            queue.remove(q)
+            log.append({**q, "estado": "no_encontrado", "eliminado": now.strftime("%Y-%m-%dT%H:%M:%SZ")})
+            print(f"  {q['id']}: ya no está en YouTube -> fuera de la cola y del calendario")
+        write_json(log_path, log)
+        changed += len(borrados)
+    for q in queue:
+        if q.get("estado") == "programado" and q.get("youtube_id") and q.get("publish_at") and _parse(q["publish_at"]) > now \
+                and status.get(q["youtube_id"]) in ("public", "unlisted"):
             q["fecha_prevista"] = q["publish_at"]
             q["publish_at"] = _iso(now)
-            q["estado"] = "publicado" if st else "no_encontrado"
+            q["estado"] = "publicado"
             changed += 1
-            print(f"  {q['id']}: {'ya está publicado' if st else 'ya no está en YouTube'} -> se libera su hueco del {q['fecha_prevista'][:10]}")
+            print(f"  {q['id']}: ya está publicado -> se libera su hueco del {q['fecha_prevista'][:10]}")
     return changed
 
 

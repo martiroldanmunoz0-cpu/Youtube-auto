@@ -651,7 +651,7 @@ nav .n.bad{background:var(--bad);color:#fff}
   };
   function itemsByDay() {
     const byDay = {};
-    for (const q of queue) if (q.publish_at) { const t = new Date(q.publish_at); (byDay[dayKey(t)] ||= []).push({...q, t}); }
+    for (const q of queue) if (q.publish_at && !["no_encontrado", "eliminado"].includes(q.estado)) { const t = new Date(q.publish_at); (byDay[dayKey(t)] ||= []).push({...q, t}); }
     Object.values(byDay).forEach(a => a.sort((p, q) => p.t - q.t));
     return byDay;
   }
