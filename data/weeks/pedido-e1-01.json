@@ -1,0 +1,28 @@
+{
+  "semana": "pedido-e1-01",
+  "tanda": "pedido-e1",
+  "pedido": null,
+  "tag": "pedido-e1",
+  "videos": [
+    {
+      "id": "pedido-e1-01",
+      "title": "What If All the Water on Earth Vanished? #shorts",
+      "description": "How long do you think you'd last? 👇\n\nWhat if every drop of water on Earth vanished, except the water inside you? The oceans empty, the rain stops and the plants dry out, and you would have about three days.\nThe deepest point of the ocean is about 11 km down, so Mount Everest (8.8 km) would fit inside it.\n#whatif #water #earth #science #shorts",
+      "tags": [
+        "what if",
+        "what if water disappeared",
+        "no water on earth",
+        "what if scenarios",
+        "earth science",
+        "survival",
+        "oceans",
+        "science shorts",
+        "hypothetical",
+        "the curio lab"
+      ],
+      "video": "pedido-e1-01.mp4",
+      "portada": "pedido-e1-01_portada.jpg",
+      "lista": "What If...?"
+    }
+  ]
+}
