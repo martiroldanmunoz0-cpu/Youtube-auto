@@ -33,7 +33,9 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
 6. `python pipeline/aplicar_medida.py <id> --lista`, commit, push.
 7. Monta SIEMPRE con `largo.yml` + `inputs[id]=<id>` + `inputs[a_medida]=true` (voz en 8 máquinas, ~1 h).
    NUNCA rehacer.yml (se corta a las 2 h 30).
-8. Si el dueño pidió ver la miniatura: enséñasela y NO publiques hasta su ok.
+8. Si el dueño pidió ver la miniatura: enséñasela y NO publiques hasta su ok. OJO: la publicación automática
+   programa el vídeo nada más terminar; si hay que esperar su ok, haz la portada y enséñasela ANTES de montar.
+   Sin `export function portada` sale un fotograma cualquiera como miniatura (malo): nunca montes un largo sin ella.
 
 ## C. Semana automática
 - Lunes 04:01 (España) `semanal.yml`: plan en `data/planes/` + 2 guiones largos a medida.

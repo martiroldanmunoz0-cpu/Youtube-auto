@@ -376,3 +376,22 @@ Object.assign(A, {
       tumbado(ctx, t, YOU, 900, 780, 0.9, { mood: 'feliz', cierra: true }, -Math.PI / 2); rr(ctx, 320, 690, 220, 90, 40); volumen(ctx, '#f4f0ff', 320, 690, 220, 90, 4); rr(ctx, 560, 740, 800, 130, 40); volumen(ctx, '#e8503a', 560, 740, 800, 130, 5); zzz(ctx, t, 520, 580); });
     etiqueta(ctx, t, 0.5, 'NEXT: WHAT HAPPENS WHEN YOU SLEEP', 960, 140, 60); vineta(ctx, 0.5); },
 });
+
+// ---------- portada (miniatura) ----------
+const PT = (ctx, s, x, y, size, col, rot = -0.04) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.font = `${size}px Anton`; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic'; ctx.lineJoin = 'round'; ctx.lineWidth = size * 0.2; ctx.strokeStyle = '#0d0a14'; ctx.strokeText(s, 0, 0); ctx.fillStyle = col; ctx.fillText(s, 0, 0); ctx.restore(); };
+const PTAG = (ctx, s, x, y, size = 96) => { ctx.save(); ctx.translate(x, y); ctx.rotate(-0.04); ctx.font = `${size}px Anton`; const w = ctx.measureText(s).width + 80; rr(ctx, 0, 0, w, size * 1.4, size * 0.7); ctx.fillStyle = '#e8132b'; ctx.fill(); ctx.lineWidth = 10; ctx.strokeStyle = '#0d0a14'; ctx.stroke(); ctx.fillStyle = '#fff'; ctx.textBaseline = 'middle'; ctx.fillText(s, 40, size * 0.72); ctx.restore(); };
+const PGLOW = (ctx, fn, col = 'rgba(255,255,255,0.95)', blur = 45) => { ctx.save(); ctx.shadowColor = col; ctx.shadowBlur = blur; fn(); ctx.restore(); fn(); };
+const PIZQ = (ctx, w = 980, col = '12,8,24') => { const g = ctx.createLinearGradient(0, 0, w, 0); g.addColorStop(0, `rgba(${col},0.9)`); g.addColorStop(0.7, `rgba(${col},0.5)`); g.addColorStop(1, `rgba(${col},0)`); ctx.fillStyle = g; ctx.fillRect(0, 0, w, AH); };
+export function portada(ctx) { const a = { t: 1.4, d: 4, params: {} }; const c = cam(a, 1, 1);
+  campo(ctx, a, c, { hora: 'atardecer', chozas: [[1750, 0.6]], humos: [1750] });
+  tinte(ctx, '#1a2a5a', 0.18); PIZQ(ctx, 980);
+  fuego(ctx, 1.4, 1240, 1010, 1.1); luzFuego(ctx, 1.4, 1240, 960, 900, 1.2);
+  // el neandertal enorme, enfadado, apuntándote con la lanza
+  PGLOW(ctx, () => P(ctx, 1.4, NEA, 1620, 1450, 1.95, { mood: 'enfado', manoI: [-180, -230], manoD: [150, -220], mira: [-0.6, 0] }), 'rgba(255,200,120,0.9)');
+  // tú, asustado, delante de la punta
+  PGLOW(ctx, () => P(ctx, 1.4, YOU, 1020, 1180, 1.25, { mood: 'miedo', manoI: [-120, -330], manoD: [120, -330], mira: [0.6, 0] }));
+  ctx.save(); ctx.translate(1540, 1000); ctx.rotate(0.07); ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 14; lanza(Math.PI + 0.05, 640)(ctx); ctx.restore();
+  chispas(ctx, 1.4, 1240, 960, 16);
+  PT(ctx, '24 HOURS', 50, 380, 230, '#ffffff'); PT(ctx, 'WITH THEM', 50, 640, 210, '#ffd93d');
+  PTAG(ctx, 'ICE AGE', 70, 730, 100);
+  vineta(ctx, 0.45); }

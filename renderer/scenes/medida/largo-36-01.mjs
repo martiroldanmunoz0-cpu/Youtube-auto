@@ -480,3 +480,26 @@ Object.assign(A, {
     P(ctx, t, { ...OLD, barbaLarga: true, hairCol: '#f4f4f4', barba: '#f4f4f4' }, 1300, 1000, 1.0, { mood: 'feliz', boca: 'sonrisa', manoD: [120, -60], sostieneD: (c) => { rr(c, -10, -20, 20, 300, 8); volumen(c, '#6b4a2e', -10, -20, 20, 300, 2); } });
     pop(ctx, F(a, 0.3, 0.5), 1300, 330, () => texto(ctx, '1,000 YEARS?', 0, 0, 90, '#ffd93d')); etiqueta(ctx, t, 0.2, 'NEXT VIDEO', 560, 160, 70); }, '#1a2240', '#2a3460'),
 });
+
+// ---------- portada (miniatura) ----------
+const PT = (ctx, s, x, y, size, col, rot = -0.04) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.font = `${size}px Anton`; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic'; ctx.lineJoin = 'round'; ctx.lineWidth = size * 0.2; ctx.strokeStyle = '#0d0a14'; ctx.strokeText(s, 0, 0); ctx.fillStyle = col; ctx.fillText(s, 0, 0); ctx.restore(); };
+const PTAG = (ctx, s, x, y, size = 96) => { ctx.save(); ctx.translate(x, y); ctx.rotate(-0.04); ctx.font = `${size}px Anton`; const w = ctx.measureText(s).width + 80; rr(ctx, 0, 0, w, size * 1.4, size * 0.7); ctx.fillStyle = '#e8132b'; ctx.fill(); ctx.lineWidth = 10; ctx.strokeStyle = '#0d0a14'; ctx.stroke(); ctx.fillStyle = '#fff'; ctx.textBaseline = 'middle'; ctx.fillText(s, 40, size * 0.72); ctx.restore(); };
+const PGLOW = (ctx, fn, col = 'rgba(255,255,255,0.95)', blur = 45) => { ctx.save(); ctx.shadowColor = col; ctx.shadowBlur = blur; fn(); ctx.restore(); fn(); };
+const PIZQ = (ctx, w = 980, col = '12,8,24') => { const g = ctx.createLinearGradient(0, 0, w, 0); g.addColorStop(0, `rgba(${col},0.9)`); g.addColorStop(0.7, `rgba(${col},0.5)`); g.addColorStop(1, `rgba(${col},0)`); ctx.fillStyle = g; ctx.fillRect(0, 0, w, AH); };
+function cascoCuernos(ctx, x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  for (const k of [-1, 1]) { ctx.beginPath(); ctx.moveTo(k * 90, -40); ctx.quadraticCurveTo(k * 210, -60, k * 220, -230); ctx.quadraticCurveTo(k * 170, -110, k * 70, -90); ctx.closePath(); volumen(ctx, '#f4ead2', k > 0 ? 70 : -220, -230, 150, 190, 4); }
+  ctx.beginPath(); ctx.moveTo(-130, 0); ctx.quadraticCurveTo(-130, -150, 0, -156); ctx.quadraticCurveTo(130, -150, 130, 0); ctx.closePath(); volumen(ctx, '#b8bec8', -130, -156, 260, 156, 5);
+  rr(ctx, -136, -16, 272, 30, 10); volumen(ctx, '#c9a24a', -136, -16, 272, 30, 4); ctx.restore(); }
+export function portada(ctx) { const a = { t: 1.2, d: 4, params: {} }; const c = cam(a, 1, 1);
+  fiordo(ctx, a, c, { hora: 'atardecer', barco: [560, 0.9, 0], casas: [[1700, 0.55]] });
+  tinte(ctx, '#ff7a30', 0.08); PIZQ(ctx, 1000);
+  // el vikingo de verdad: casco de hierro SIN cuernos, escudo y hacha
+  const VK = { ...ADU, casco: 'hierro', trenzas: true, ropa: '#8a3a2e' };
+  PGLOW(ctx, () => P(ctx, 1.2, VK, 1500, 1500, 2.3, { mood: 'sorpresa', manoI: [-190, -320], manoD: [150, -330], mira: [-0.6, 0] }));
+  escudo(ctx, 1790, 920, 180);
+  // el casco con cuernos del mito, tachado
+  PGLOW(ctx, () => cascoCuernos(ctx, 1000, 640, 0.95, -0.12), 'rgba(255,240,200,0.9)', 35);
+  ctx.save(); ctx.strokeStyle = '#e8132b'; ctx.lineCap = 'round'; ctx.lineWidth = 46; ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 12; ctx.beginPath(); ctx.moveTo(830, 420); ctx.lineTo(1170, 720); ctx.moveTo(1170, 420); ctx.lineTo(830, 720); ctx.stroke(); ctx.restore();
+  PT(ctx, 'REAL', 60, 380, 270, '#ffffff'); PT(ctx, 'VIKINGS', 60, 660, 250, '#ffd93d');
+  PTAG(ctx, 'MYTH vs FACT', 80, 760, 100);
+  vineta(ctx, 0.45); }
