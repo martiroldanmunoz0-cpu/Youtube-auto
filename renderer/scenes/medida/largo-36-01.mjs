@@ -3,7 +3,7 @@
 // Sin personajes reales ni ópera concreta (cantante y diseñador genéricos). Casco vikingo SIN cuernos.
 import {
   AW, AH, P, cam, capa, U, F, cieloG, montes, bosque, sueloG, nevada, rachas, luzFuego, vineta, tinte, vaho, humo, chispas, mareo,
-  papelFondo, tarjeta, etiqueta, flecha, rodea, tachon, sello, lanza, fardo, fuego, mapa, bombilla, corazon, relojArena, lupa, cerebro, barra,
+  papelFondo, tarjeta, etiqueta, flecha, rodea, tachon, sello, lanza, fardo, fardoF, fuego, mapa, bombilla, corazon, relojArena, lupa, cerebro, barra,
   rr, volumen, texto, lerp, ease, back, ph, clamp, hash, tono, pino,
 } from '../../lib/papel_ancho.mjs';
 import { bocadillo } from '../../lib/papel2.mjs';
@@ -154,8 +154,8 @@ const ojos = (ctx, t, x, y, n = 3) => { for (let i = 0; i < n; i++) { const pr =
 const cartel = (ctx, x, y, txt, col, rot = 0) => { ctx.save(); ctx.translate(x, y); rr(ctx, -10, -260, 20, 260, 6); volumen(ctx, '#8a5a32', -10, -260, 20, 260, 3); ctx.rotate(rot); rr(ctx, -170, -300, 340, 90, 14); volumen(ctx, col, -170, -300, 340, 90, 4); plano(ctx, txt, 0, -254, 54, '#2a2230'); ctx.restore(); };
 const icono = (ctx, t, x, y, k, fn, txt, col = '#fbf6ea', rot = 0) => pop(ctx, k, x, y, () => { tarjeta(ctx, 0, 0, 300, 300, col, rot); fn(); if (txt) plano(ctx, txt, 0, 115, 36, '#6a4a2a'); });
 
-export const ancho = {};
-const A = ancho;
+const VIEJO = {};
+const A = VIEJO;
 
 // ===================== INTRO =====================
 Object.assign(A, {
@@ -514,3 +514,366 @@ export function portada(ctx) { const a = { t: 1.2, d: 4, params: {} }; const c =
   PT(ctx, 'BORN A', 60, 280, 220, '#ffffff'); PT(ctx, 'VIKING?', 60, 520, 250, '#ffd93d');
   NEON(ctx, 'AGE 16', 1600, 200, 100, '#ff2a4a', -40);
   vineta(ctx, 0.45); }
+
+// ---------- planos nuevos (rehecho: el doble de escenas, más interacción con el entorno) ----------
+// N[i] = plano nuevo que acompaña al plano viejo i (el texto del beat i se parte en dos).
+export const N = {};
+const gotas = (ctx, t, x, y, n = 5, col = '#7ab8e8', alto = 120) => { for (let i = 0; i < n; i++) { const k = (t * 1.6 + i / n) % 1; ctx.save(); ctx.globalAlpha = 1 - k * 0.6; ctx.beginPath(); ctx.ellipse(x + (hash(i + 3) - 0.5) * 80, y + k * alto, 9, 13, 0, 0, 7); ctx.fillStyle = col; ctx.fill(); ctx.restore(); } };
+const salpC = (ctx, t, x, y, col = '#e4f2ff', n = 9, r = 160, vel = 1.5) => salpica(ctx, x, y, (t * vel) % 1 * 0.9 + 0.05, col, n, r);
+const lomaY = (x) => { const u = clamp((x + 100) / 2120); return (1 - u) * (1 - u) * 1040 + 2 * u * (1 - u) * 820 + u * u * 560; };
+const loma = (ctx, c1 = '#8fbf6a') => { ctx.beginPath(); ctx.moveTo(-100, 1300); ctx.lineTo(-100, 1040); ctx.quadraticCurveTo(960, 820, 2020, 560); ctx.lineTo(2020, 1300); ctx.closePath(); volumen(ctx, c1, -100, 560, 2120, 740, 5); };
+const cuchillo = (rot = 0) => (c) => { c.save(); c.rotate(rot); rr(c, -8, -10, 16, 60, 6); volumen(c, '#6b4a2e', -8, -10, 16, 60, 2); c.beginPath(); c.moveTo(-8, -10); c.lineTo(8, -10); c.lineTo(2, -90); c.closePath(); volumen(c, '#d0d4dc', -8, -90, 16, 80, 2); c.restore(); };
+const rastrillo = (rot = 0, s = 1) => (c) => { c.save(); c.rotate(rot); c.scale(s, s); rr(c, -7, -260, 14, 320, 7); volumen(c, '#8a5a32', -7, -260, 14, 320, 2); rr(c, -70, -284, 140, 22, 8); volumen(c, '#6b4a2e', -70, -284, 140, 22, 2); c.fillStyle = '#6b4a2e'; for (let i = 0; i < 6; i++) c.fillRect(-64 + i * 25, -266, 8, 36); c.restore(); };
+const remo = (rot = 0, s = 1) => (c) => { c.save(); c.rotate(rot); c.scale(s, s); rr(c, -8, -300, 16, 420, 8); volumen(c, '#8a5a32', -8, -300, 16, 420, 2); c.beginPath(); c.ellipse(0, 150, 26, 70, 0, 0, 7); volumen(c, '#a06a3a', -26, 80, 52, 140, 2); c.restore(); };
+function lobo(ctx, t, x, y, s = 1, k = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); piedra(ctx, 0, 60, 420, 120, '#5a5560'); ctx.fillStyle = '#2a2633';
+  ctx.beginPath(); ctx.moveTo(-150, 0); ctx.quadraticCurveTo(-160, -120, -40, -130); ctx.lineTo(60, -150); ctx.lineTo(90, -260); ctx.lineTo(110, -200); ctx.lineTo(150, -300); ctx.lineTo(160, -210); ctx.quadraticCurveTo(190, -150, 120, -80); ctx.lineTo(110, 0); ctx.lineTo(80, 0); ctx.lineTo(70, -70); ctx.lineTo(-90, -70); ctx.lineTo(-100, 0); ctx.lineTo(-130, 0); ctx.closePath(); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(-150, -60); ctx.quadraticCurveTo(-260, -40, -240, -140); ctx.quadraticCurveTo(-200, -80, -150, -100); ctx.fill();
+  if (k > 0) for (let i = 0; i < 3; i++) { const kk = (t * 0.8 + i / 3) % 1; ctx.save(); ctx.globalAlpha = (1 - kk) * k; ctx.strokeStyle = '#f4ece0'; ctx.lineWidth = 8; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(170, -300, 40 + kk * 120, -1.6, -0.6); ctx.stroke(); ctx.restore(); }
+  ctx.restore(); }
+// cubierta del barco vista de cerca (tablas + borda con escudos)
+const cubierta = (ctx, t, y = 900, esc = true) => { rr(ctx, -200, y, 2320, 400, 20); volumen(ctx, '#8a5a32', -200, y, 2320, 400, 6); ctx.strokeStyle = 'rgba(40,20,10,0.35)'; ctx.lineWidth = 4; for (let i = 1; i < 5; i++) { ctx.beginPath(); ctx.moveTo(-200, y + i * 40); ctx.lineTo(2120, y + i * 40); ctx.stroke(); }
+  if (esc) for (let i = 0; i < 11; i++) escudo(ctx, -40 + i * 200, y + 20, 70, ['#c8423a', '#e8c040', '#3a6fd6', '#f4ece0'][i % 4], '#2a2230'); };
+
+N[2] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const sh = Math.sin(t * 18) * 0.05 * (U(a) > 0.4 ? 1 : 0.3); const tapa = -ease(F(a, 0.72, 0.86)) * 90;
+  pop(ctx, F(a, 0.05, 0.3), 1060, 660, () => { ctx.rotate(sh); rr(ctx, -260, -200, 520, 340, 24); volumen(ctx, '#c8423a', -260, -200, 520, 340, 6); rr(ctx, -40, -200, 80, 340, 8); volumen(ctx, '#ffd93d', -40, -200, 80, 340, 3); rr(ctx, -290, -270 + tapa, 580, 90, 20); volumen(ctx, '#d8524a', -290, -270 + tapa, 580, 90, 5); texto(ctx, '?', 0, -20, 200, '#ffffff'); });
+  P(ctx, t, ADU, 420, 1090, 1.0, { mood: U(a) > 0.72 ? 'sorpresa' : 'feliz', mira: [0.7, -0.1], manoD: [220, -300], manoI: [-60, -200] });
+  etiqueta(ctx, t, 0.3, 'THE FINAL TWIST', 1060, 170, 84); if (U(a) > 0.75) brillos(ctx, t, 1060, 380, 220); });
+N[3] = (ctx, a) => escena(ctx, a, { hora: 'alba', casas: [[1500, 0.55]], barco: [200, 0.2, 40], z0: 1.0, z1: 1.08 }, () => { const t = a.t; const k = ease(F(a, 0.05, 0.65)); const yr = Math.round(lerp(2026, 850, k));
+  oveja(ctx, t, 1200, 980, 0.32, -1); P(ctx, t, PADRE, lerp(500, 820, U(a)), 1030, 0.7, { mood: 'esfuerzo', anda: t * 7, lado: 1, sostieneD: fardoF(0.5), manoD: [60, -300], manoI: [-60, -300] });
+  ctx.save(); ctx.translate(960, 380); tarjeta(ctx, 0, 0, 640, 300, '#fbf6ea', -0.02); texto(ctx, String(yr), 0, 0, 190, '#2a2230'); plano(ctx, 'AD', 250, 105, 50, '#a85a2a'); ctx.restore();
+  etiqueta(ctx, t, 0.9, 'NORWAY', 960, 600, 64); });
+N[4] = (ctx, a) => interior(ctx, a, {}, () => { const t = a.t; const k = F(a, 0.3, 0.6);
+  ctx.save(); ctx.translate(960, lerp(250, 560, ease(k))); ctx.rotate(k * 0.4); ctx.strokeStyle = '#8a5a32'; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(-300, 0); ctx.quadraticCurveTo(0, 80, 300, 0); ctx.stroke(); for (let i = 0; i < 7; i++) { const x = -270 + i * 90, y = 38 * Math.sin(i / 6 * Math.PI); ctx.beginPath(); ctx.moveTo(x - 30, y); ctx.lineTo(x + 30, y); ctx.lineTo(x, y + 70); ctx.closePath(); ctx.fillStyle = ['#e8503a', '#ffd93d', '#3a6fd6'][i % 3]; ctx.fill(); } ctx.restore();
+  P(ctx, t, PADRE, 520, 1070, 1.0, { mood: 'aburrido', mira: [0.6, 0], sostieneD: hacha(-0.3, 0.8), manoD: [150, -230], manoI: [-120, -200] });
+  P(ctx, t, MADRE, 1400, 1070, 1.0, { mood: 'neutral', mira: [-0.6, 0.3], sostieneI: bebe(0.8), manoI: [-40, -260], manoD: [60, -250] });
+  tachon(ctx, 960, 470, 600, F(a, 0.6, 0.8)); etiqueta(ctx, t, 0.3, 'NO PARTY', 960, 160, 84); });
+N[5] = (ctx, a) => escena(ctx, a, { z0: 1.06, z1: 1.14, fx: 900, fy: 700, sinOrilla: true }, () => { const t = a.t, u = U(a);
+  loma(ctx); for (const [x, s] of [[1450, 0.42], [1720, 0.38]]) oveja(ctx, t, x, lomaY(x), s, 1);
+  const x = lerp(560, 880, u), y = lomaY(x); const pat = Math.sin(t * 14);
+  P(ctx, t, KID, x, y, 0.8, { mood: 'esfuerzo', anda: t * 8, incl: 0.14, mira: [0.3, 0.3], sostieneD: (c) => { c.save(); c.rotate(pat * 0.18); oveja(c, t, 40, 90, 0.42, 1, t * 22); c.restore(); }, manoD: [90, -230], manoI: [-60, -190] });
+  etiqueta(ctx, t, 0.4, 'STUBBORN LAMB', 1150, 230, 72); bocadillo(ctx, t, 0.8, x + 300, y - 500, 'BAA!', 54); });
+N[6] = (ctx, a) => escena(ctx, a, { z0: 1.15, z1: 1.25, fx: 960, fy: 820, casas: [[1650, 0.5]] }, () => { const t = a.t; const tb = Math.sin(t * 40) * 4; const k = F(a, 0.1, 1);
+  ctx.beginPath(); ctx.ellipse(960, 1040, 120 + k * 180, 22 + k * 20, 0, 0, 7); ctx.fillStyle = 'rgba(90,150,210,0.75)'; ctx.fill();
+  P(ctx, t, KID, 960 + tb, 1035, 0.95, { mood: 'esfuerzo', mira: [0, 0.5], manoI: [-80, -180], manoD: [80, -180], sostieneD: (c) => { c.save(); c.translate(-80, 20); cubo(1, Math.sin(t * 7) * 0.14)(c); c.restore(); } });
+  gotas(ctx, t, 950, 940, 6, '#7ab8e8', 100); salpC(ctx, t, 960, 1040, '#cfe6ff', 8, 120, 2);
+  etiqueta(ctx, t, 0.3, 'TRIP #14', 420, 200, 80); bocadillo(ctx, t, 0.9, 1400, 420, 'SPLOSH!', 60); });
+N[7] = (ctx, a) => { const u = U(a); escena(ctx, a, { casas: [[1650, 0.55]], z0: 1.0, z1: 1.05 }, () => { const t = a.t;
+  const an = Math.PI * (0.95 - u * 0.9); ctx.beginPath(); ctx.arc(960 + Math.cos(an) * 820, 860 - Math.sin(an) * 640, 64, 0, 7); ctx.fillStyle = '#ffd93d'; ctx.fill();
+  vaca(ctx, t, 1250, 960, 0.42, -1); P(ctx, t, PADRE, 1430, 985, 0.6, { mood: 'esfuerzo', anda: t * 4, lado: -1, manoI: [-160, -200], manoD: [-140, -180] });
+  const hp = 0.4 + u * 0.8; ctx.save(); ctx.translate(480, 1050); ctx.scale(hp, hp); ctx.beginPath(); ctx.moveTo(-200, 0); ctx.quadraticCurveTo(0, -260, 200, 0); ctx.closePath(); volumen(ctx, '#e8c060', -200, -260, 400, 260, 5); ctx.restore();
+  const sw = Math.sin(t * 5); P(ctx, t, KID, 820, 1045, 0.85, { mood: 'esfuerzo', incl: sw * 0.06, mira: [-0.6, 0.3], manoI: [-110 + sw * 40, -170], manoD: [-30 + sw * 40, -260], sostieneD: rastrillo(-2.4 + sw * 0.2, 0.9) });
+  etiqueta(ctx, t, 0.3, 'CHORES: DAWN TO DUSK', 960, 160, 76); }); tinte(ctx, '#ff8a40', 0.22 * (1 - Math.sin(Math.PI * u))); };
+N[8] = (ctx, a) => escena(ctx, a, { casas: [[1550, 0.7]], z0: 1.08, z1: 1.16, fx: 900, fy: 760 }, () => { const t = a.t; const k = F(a, 0.1, 0.8); const cut = Math.sin(t * 9);
+  rr(ctx, 560, 960, 170, 90, 20); volumen(ctx, '#8a5a32', 560, 960, 170, 90, 4);
+  P(ctx, t, PADRE, 645, 1010, 0.95, { sentado: 1, mood: 'feliz', mira: [0.3, 0.5], manoI: [90, -200], manoD: [170 + cut * 20, -180 + cut * 15], sostieneI: espadaJ(-1.3, 0.3 + 0.25 * k), sostieneD: cuchillo(0.7) });
+  for (let i = 0; i < 6; i++) { const kk = (t * 1.2 + i / 6) % 1; ctx.save(); ctx.globalAlpha = 1 - kk; ctx.translate(780 + kk * 140 * (hash(i) - 0.3), 820 + kk * 200); ctx.rotate(kk * 6 + i); rr(ctx, -12, -4, 24, 8, 4); ctx.fillStyle = '#e0b878'; ctx.fill(); ctx.restore(); }
+  P(ctx, t, KID, 1080, 1045, 0.75, { mood: 'feliz', salto: Math.abs(Math.sin(t * 6)) * 20, mira: [-0.7, 0.1], manoI: [-140, -300], manoD: [-60, -320] });
+  etiqueta(ctx, t, 0.4, 'MADE BY DAD', 960, 160, 80); });
+N[9] = (ctx, a) => escena(ctx, a, { casas: [[400, 0.6]], z0: 1.1, z1: 1.18, fx: 1000, fy: 700 }, () => { const t = a.t; const k = ease(F(a, 0.05, 0.5));
+  rr(ctx, 1150, 900, 420, 40, 10); volumen(ctx, '#8a5a32', 1150, 900, 420, 40, 4); for (const lx of [1180, 1520]) { rr(ctx, lx, 930, 26, 110, 6); volumen(ctx, '#6b4a2e', lx, 930, 26, 110, 2); }
+  barquito(ctx, t, 1380, 880, 0.45, 0.2);
+  P(ctx, t, PADRE, 1650, 1040, 0.9, { mood: 'feliz', mira: [-0.7, -0.2], manoI: [-160, -260], sostieneI: cuchillo(0.3) });
+  P(ctx, t, KID, 860, 1040, 0.85, { mood: 'feliz', mira: [0.2, -0.6], manoD: [60, lerp(-250, -470, k)], manoI: [-40, lerp(-240, -460, k)], sostieneD: (c) => barquito(c, t, -50, -20, 0.6, Math.sin(t * 2) * 0.1) });
+  if (k > 0.9) brillos(ctx, t, 820, 540, 150); etiqueta(ctx, t, 0.5, 'TOY BOATS', 960, 160, 80); });
+N[10] = (ctx, a) => escena(ctx, a, { casas: [[1700, 0.5]], nubes: [[400, 180, 0.5]] }, () => { const t = a.t;
+  const x1 = 620 + Math.sin(t * 1.5) * 220, x2 = x1 + 280; oveja(ctx, t, x2 + 320, 1010, 0.42, 1, t * 12);
+  P(ctx, t, KID, x1, 1040, 0.75, { mood: 'feliz', anda: t * 10, lado: 1, sostieneD: espadaJ(-0.9, 0.5), manoD: [160, -300] });
+  P(ctx, t, PRIMO, x2, 1040, 0.72, { mood: 'feliz', anda: t * 10 + 1, salto: Math.abs(Math.sin(t * 5)) * 30, manoI: [-120, -330], manoD: [120, -330] });
+  pop(ctx, F(a, 0.15, 0.4), 1500, 330, () => { tarjeta(ctx, 0, 0, 520, 220, '#fbf6ea', 0.04); plano(ctx, 'CONSTANT WAR?', 0, 0, 64, '#2a2230'); }); tachon(ctx, 1500, 330, 460, F(a, 0.45, 0.65));
+  sello(ctx, t, a.d * 0.7, 'BUSTED', 1500, 560, 100); });
+N[11] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', barco: [1500, 0.18, -20], bosque: true, z0: 1.0, z1: 1.1, fx: 960, fy: 760 }, () => { const t = a.t;
+  lobo(ctx, t, 360, 900, 0.6, F(a, 0.2, 0.4));
+  P(ctx, t, KID, 960, 1045, 0.85, { mood: 'miedo', mira: [Math.sin(t * 2.5) * 0.8, -0.1], sostieneD: hacha(-0.3, 0.6), manoD: [140, -220] });
+  signo(ctx, t, 0.3, 380, 560, '!', '#ff5a4a'); signo(ctx, t, 0.8, 1500, 560, '!', '#ff5a4a');
+  etiqueta(ctx, t, 0.4, 'A DANGEROUS WORLD', 960, 160, 80); });
+N[12] = (ctx, a) => escena(ctx, a, { sinOrilla: true, z0: 1.0, z1: 1.06 }, () => { const t = a.t;
+  piedra(ctx, 1500, 880, 560, 200, '#7a7a84'); P(ctx, t, PRIMO, 1500, 700, 0.75, { mood: 'enfado', habla: true, mira: [-0.7, 0.4], manoI: [-200, -300 + Math.sin(t * 9) * 30], manoD: [100, -200] });
+  tumbado(ctx, t, KID, 900, 840, 0.7, { mood: 'esfuerzo', anda: t * 18, manoI: [-180, -380], manoD: [180, -380] });
+  olas(ctx, t, 820, 'rgba(40,96,146,0.72)', 10, 1.6); salpC(ctx, t, 920, 830, '#e4f2ff', 8, 120, 3);
+  for (let i = 0; i < 6; i++) { const k = (t * 0.7 + i / 6) % 1; ctx.save(); ctx.globalAlpha = 1 - k; ctx.beginPath(); ctx.arc(700 + hash(i) * 200, 1000 - k * 160, 10 + hash(i + 2) * 10, 0, 7); ctx.strokeStyle = '#e4f2ff'; ctx.lineWidth = 4; ctx.stroke(); ctx.restore(); }
+  bocadillo(ctx, t, 0.3, 1300, 330, 'KICK HARDER!', 56); vaho(ctx, t, 820, 760, 1, 0.8); });
+N[13] = (ctx, a) => escena(ctx, a, { hora: 'invierno', sinOrilla: true, nieve: 0.4, bosque: true }, () => { const t = a.t;
+  ctx.beginPath(); ctx.moveTo(-100, 1300); ctx.lineTo(-100, 600); ctx.quadraticCurveTo(960, 780, 2020, 1040); ctx.lineTo(2020, 1300); ctx.closePath(); volumen(ctx, '#f6f9fc', -100, 600, 2120, 700, 5);
+  const yS = (x) => { const v = clamp((x + 100) / 2120); return (1 - v) * (1 - v) * 600 + 2 * v * (1 - v) * 780 + v * v * 1040; };
+  const kk = ease(F(a, 0.45, 1)); const x = lerp(420, 1500, kk), y = yS(x); const ang = Math.atan2(yS(x + 10) - yS(x - 10), 20);
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang); rr(ctx, -170, -8, 340, 16, 8); volumen(ctx, '#a86a30', -170, -8, 340, 16, 2); ctx.restore();
+  P(ctx, t, KID, x, y - 8, 0.8, kk > 0 ? { mood: 'feliz', incl: ang * 0.6 - 0.15, manoI: [-180, -200], manoD: [160, -220], sentado: 0.4, pieles: true } : { mood: 'esfuerzo', sentado: 1, mira: [0.2, 0.8], manoI: [-40, -60 + Math.sin(t * 8) * 10], manoD: [40, -60] });
+  if (kk > 0) salpC(ctx, t, x - 140, y, '#ffffff', 10, 160, 3);
+  etiqueta(ctx, t, 0.3, 'STRAP ON THE SKIS', 960, 160, 78); });
+N[14] = (ctx, a) => escena(ctx, a, { casas: [[1700, 0.5]], hora: 'atardecer', z0: 1.1, z1: 1.18, fx: 800, fy: 760 }, () => { const t = a.t;
+  diana(ctx, 1350, 1010, 1.0); for (let i = 0; i < 5; i++) { ctx.save(); ctx.translate(1140 + (hash(i) - 0.5) * 60, 800 + (hash(i + 9) - 0.5) * 150); lanza(0.1 + (hash(i + 3) - 0.5) * 0.3, 300)(ctx); ctx.restore(); }
+  P(ctx, t, KID, 700, 1045, 0.9, { mood: 'esfuerzo', mira: [0.2, 0.2], manoD: [-30, -330], manoI: [100, -250], incl: -0.05 });
+  const p = 0.5 + 0.5 * Math.sin(t * 6); ctx.save(); ctx.globalAlpha = 0.3 + 0.4 * p; const g = ctx.createRadialGradient(760, 820, 10, 760, 820, 110); g.addColorStop(0, '#ff5a2a'); g.addColorStop(1, 'rgba(255,90,40,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(760, 820, 110, 0, 7); ctx.fill(); ctx.restore();
+  etiqueta(ctx, t, 0.3, 'THROW #87', 400, 180, 80); etiqueta(ctx, t, 0.9, 'SHOULDERS BURNING', 1250, 300, 64, '#ff7a4a', '#ffffff'); });
+N[15] = (ctx, a) => escena(ctx, a, { casas: [[300, 0.55]], z0: 1.1, z1: 1.2, fx: 1000, fy: 760 }, () => { const t = a.t; const k = F(a, 0.05, 0.85);
+  rr(ctx, 1130, 900, 40, 140, 10); volumen(ctx, '#6b4a2e', 1130, 900, 40, 140, 2);
+  ctx.save(); ctx.translate(1150, 720); ctx.beginPath(); ctx.arc(0, 0, 230, 0, 7); volumen(ctx, '#c8a070', -230, -230, 460, 460, 6);
+  const cols = ['#c8423a', '#f4ece0', '#e8c040', '#3a6fd6']; for (let i = 0; i < 4; i++) { const a0 = -Math.PI / 2 + i * Math.PI / 2, a1 = Math.min(a0 + Math.PI / 2, -Math.PI / 2 + k * Math.PI * 2); if (a1 <= a0) continue; ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, 222, a0, a1); ctx.closePath(); ctx.fillStyle = cols[i]; ctx.fill(); }
+  ctx.beginPath(); ctx.arc(0, 0, 60, 0, 7); volumen(ctx, '#b8bcc8', -60, -60, 120, 120, 4); ctx.restore();
+  const ab = -Math.PI / 2 + k * Math.PI * 2; const bx = 1150 + Math.cos(ab) * 160, by = 720 + Math.sin(ab) * 160;
+  for (const [px, col] of [[760, '#c8423a'], [880, '#3a6fd6']]) { rr(ctx, px - 40, 980, 80, 60, 14); volumen(ctx, '#8a6a4a', px - 40, 980, 80, 60, 3); ctx.beginPath(); ctx.ellipse(px, 984, 34, 10, 0, 0, 7); ctx.fillStyle = col; ctx.fill(); }
+  P(ctx, t, KID, 760, 1045, 0.85, { mood: 'feliz', mira: [0.8, -0.3], manoD: [(bx - 760) / 0.85, (by - 1045) / 0.85], sostieneD: (c) => { rr(c, -6, -10, 12, 70, 5); volumen(c, '#8a5a32', -6, -10, 12, 70, 2); c.beginPath(); c.ellipse(0, -18, 12, 18, 0, 0, 7); c.fillStyle = cols[Math.min(3, Math.floor(k * 4))]; c.fill(); } });
+  etiqueta(ctx, t, 0.3, 'PAINTED BRIGHT', 960, 160, 80); });
+N[16] = (ctx, a) => interior(ctx, a, { hogar: false }, () => { const t = a.t;
+  ctx.save(); ctx.translate(960, 420); ctx.rotate(Math.PI / 2); espada(0, 1.3)(ctx); ctx.restore(); brillos(ctx, t, 960, 420, 230, '#fff4c0');
+  P(ctx, t, KID, 720, 1045, 0.8, { mood: 'sorpresa', mira: [0.5, -0.8], manoD: [180, lerp(-300, -460, F(a, 0.1, 0.4))] });
+  P(ctx, t, PADRE, 1250, 1045, 1.0, { mood: 'enfado', habla: true, mira: [-0.7, 0], manoI: [-180, -380 + Math.sin(t * 10) * 15], manoD: [100, -200] });
+  etiqueta(ctx, t, 0.4, 'FAMILY HEIRLOOM', 960, 160, 80); bocadillo(ctx, t, 1.0, 1450, 330, 'DON’T TOUCH!', 52); });
+N[17] = (ctx, a) => escena(ctx, a, { casas: [[1750, 0.45]] }, () => { const t = a.t;
+  ctx.save(); ctx.translate(380, 640); ctx.rotate(-0.25); espada(0, 1.1)(ctx); ctx.restore(); brillos(ctx, t, 380, 560, 160, '#fff4c0'); texto(ctx, '=', 700, 640, 140, '#2a2230');
+  for (let i = 0; i < 4; i++) pop(ctx, F(a, 0.15 + i * 0.12, 0.27 + i * 0.12), 980 + i * 260, 1000 - (i % 2) * 30, () => vaca(ctx, t, 0, 0, 0.32, -1));
+  P(ctx, t, ADU, 520, 1050, 0.85, { mood: 'sorpresa', mira: [0.8, 0], manoI: [-160, -300], manoD: [140, -320] });
+  etiqueta(ctx, t, 0.3, 'A SMALL FORTUNE', 1150, 200, 80); });
+N[18] = (ctx, a) => escena(ctx, a, { hora: 'alba', z0: 1.0, z1: 1.08, fx: 1200 }, () => { const t = a.t, u = U(a);
+  drakkar(ctx, t, 1500, 930, 0.5, { vela: 0, remos: 0 });
+  P(ctx, t, MADRE, 320, 1045, 0.85, { mood: 'triste', mira: [0.7, 0], manoD: [120, -430 + Math.sin(t * 8) * 30] });
+  P(ctx, t, YOU, lerp(620, 1000, u), 1045, 0.9, { mood: 'feliz', anda: t * 8, lado: 1, sostieneD: (c) => saco(c, 0, 90, 0.5), manoD: [80, -260] });
+  etiqueta(ctx, t, 0.3, 'SETTING SAIL AT DAWN', 960, 160, 80); });
+N[19] = (ctx, a) => escena(ctx, a, { hora: 'alba', z0: 1.0, z1: 1.1, fx: 1200, fy: 500, orilla: 990 }, () => { const t = a.t;
+  drakkar(ctx, t, 260, 1090, 1.9, { vela: 0, remos: 0 });
+  P(ctx, t, YOU, 1740, 1060, 0.8, { mood: 'sorpresa', mira: [-0.6, -0.8], manoI: [-120, -280] });
+  etiqueta(ctx, t, 0.4, 'A SNARLING DRAGON', 900, 160, 80); signo(ctx, t, 0.9, 1740, 560, '!', '#ff5a4a'); });
+N[20] = (ctx, a) => escena(ctx, a, { sinOrilla: true, z0: 1.05, z1: 1.12, fx: 960, fy: 760 }, () => { const t = a.t;
+  drakkar(ctx, t, 760, 900, 0.8, { vela: 0, remos: 0 });
+  P(ctx, t, YOU, 1480, 1060, 0.9, { mood: 'sorpresa', mira: [-0.7, 0.3], manoI: [-200, -260], manoD: [150, -280] });
+  olas(ctx, t, 880, 'rgba(58,120,170,0.8)', 10, 1.4);
+  etiqueta(ctx, t, 0.3, 'ONLY ~3 FT DEEP!', 960, 160, 84); flecha(ctx, 1700, 560, 1560, 860, F(a, 0.4, 0.7), '#ffd93d', -60); });
+N[21] = (ctx, a) => escena(ctx, a, { bosque: true, z0: 1.0, z1: 1.06, orilla: 900 }, () => { const t = a.t, u = U(a); const sx = lerp(480, 720, u);
+  for (let i = 0; i < 5; i++) { const lx = sx - 420 + i * 200; rr(ctx, lx - 22, 990, 44, 44, 22); volumen(ctx, '#8a5a32', lx - 22, 990, 44, 44, 3); ctx.beginPath(); ctx.arc(lx, 1012, 10, 0, 7); ctx.strokeStyle = '#5a3a22'; ctx.lineWidth = 3; ctx.stroke(); }
+  drakkar(ctx, t, sx, 960, 0.55, { vela: 0, remos: 0 });
+  ctx.strokeStyle = '#c8a878'; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(sx + 360, 830); ctx.quadraticCurveTo(1150, 900, 1660, 860); ctx.stroke();
+  for (let i = 0; i < 3; i++) P(ctx, t, TRIP[i], 1240 + i * 200, 1050, 0.72, { mood: 'esfuerzo', anda: t * 5 + i, lado: 1, incl: 0.25, manoI: [-130, -250], manoD: [-70, -265] });
+  etiqueta(ctx, t, 0.3, 'HEAVE!', 1440, 260, 84); });
+N[22] = (ctx, a) => escena(ctx, a, { sinOrilla: true, rachas: 1, z0: 1.0, z1: 1.05 }, () => { const t = a.t, u = U(a); const v = back(F(a, 0.05, 0.3));
+  ctx.save(); ctx.translate(-u * 700, 0); ctx.beginPath(); ctx.moveTo(-400, 900); ctx.quadraticCurveTo(250, 720, 820, 900); ctx.closePath(); volumen(ctx, '#8fbf6a', -400, 760, 1220, 160, 4); casaLarga(ctx, t, 220, 830, 0.32); P(ctx, t, MADRE, 520, 850, 0.32, { manoD: [120, -430 + Math.sin(t * 8) * 30] }); ctx.restore();
+  drakkar(ctx, t, 1250, 940, 0.7, { vela: v, remos: 1 });
+  etiqueta(ctx, t, 0.3, 'SAIL UP!', 1250, 140, 84); });
+N[23] = (ctx, a) => escena(ctx, a, { hora: 'tormenta', sinOrilla: true, nubes: [[lerp(-300, 500, U(a)), 160, 1.2], [lerp(200, 1100, U(a)), 110, 1.0]], z0: 1.0, z1: 1.1, temblor: 3 }, () => { const t = a.t; const k = Math.sin(F(a, 0.1, 0.9) * Math.PI);
+  olas(ctx, t, 920 - k * 280, '#1d5a7e', 60, 2); drakkar(ctx, t, 960, 900 - k * 300, 0.5, { vela: 1, remos: 1, rot: -0.3 * k }); olas(ctx, t * 1.3, 980, 'rgba(20,64,96,0.95)', 30, 3); salpC(ctx, t, 760, 900 - k * 280, '#e4f2ff', 12, 220);
+  etiqueta(ctx, t, 0.4, 'LIFTED LIKE A TOY', 960, 160, 80); });
+N[24] = (ctx, a) => escena(ctx, a, { hora: 'tormenta', sinOrilla: true, lluvia: 1, temblor: 5, z0: 1.05, z1: 1.12 }, () => { const t = a.t; const sube = Math.sin(F(a, 0, 1) * Math.PI) * 90;
+  ctx.save(); ctx.beginPath(); ctx.moveTo(-200, 1100); for (let x = -200; x <= 2120; x += 40) ctx.lineTo(x, 300 - sube + Math.sin(x * 0.006 + t) * 60); ctx.lineTo(2120, 1100); ctx.closePath(); const g = ctx.createLinearGradient(0, 200, 0, 1000); g.addColorStop(0, '#3fa3c8'); g.addColorStop(0.5, '#1d6a8e'); g.addColorStop(1, '#0c3550'); ctx.fillStyle = g; ctx.fill();
+  ctx.strokeStyle = '#eaf6ff'; ctx.lineWidth = 14; ctx.beginPath(); for (let x = -200; x <= 2120; x += 40) { const y = 300 - sube + Math.sin(x * 0.006 + t) * 60; x === -200 ? ctx.moveTo(x, y) : ctx.lineTo(x, y); } ctx.stroke(); ctx.restore();
+  cubierta(ctx, t, 900);
+  P(ctx, t, TRIP[0], 420, 980, 0.9, { mood: 'miedo', incl: -0.12, mira: [0.3, -0.8], manoI: [-120, -140], manoD: [120, -150] });
+  P(ctx, t, { ...YOU, pieles: true }, 960, 990, 1.0, { mood: 'miedo', mira: [0, -0.9], manoI: [-200, -300], manoD: [200, -300] });
+  P(ctx, t, TRIP[2], 1500, 980, 0.9, { mood: 'miedo', incl: 0.12, mira: [-0.3, -0.8], manoI: [-120, -150], manoD: [120, -140] });
+  etiqueta(ctx, t, 0.4, 'NO ONE TO CALL', 960, 130, 80); });
+N[25] = (ctx, a) => escena(ctx, a, { hora: 'tormenta', sinOrilla: true, lluvia: 1.4, temblor: 3 }, () => { const t = a.t;
+  P(ctx, t, { ...YOU, pieles: true }, 900, 1560, 2.1, { mood: 'miedo', mira: [0.4, 0.1], incl: Math.sin(t * 3) * 0.04 });
+  for (let i = 0; i < 18; i++) { const k = (t * 1.6 + hash(i)) % 1; ctx.save(); ctx.globalAlpha = 1 - k; ctx.beginPath(); ctx.arc(lerp(2000, 1100, k) + (hash(i + 5) - 0.5) * 200, lerp(400, 620, k) + (hash(i + 8) - 0.5) * 260, 10 + hash(i) * 12, 0, 7); ctx.fillStyle = '#e4f2ff'; ctx.fill(); ctx.restore(); }
+  etiqueta(ctx, t, 0.4, 'SALT', 1560, 220, 84, '#e4f2ff'); etiqueta(ctx, t, 1.0, 'FEAR', 330, 220, 84, '#ff5a4a', '#ffffff'); });
+N[26] = (ctx, a) => escena(ctx, a, { sinOrilla: true, z0: 1.08, z1: 1.0, nubes: [[1500, 160, 0.5]] }, () => { const t = a.t;
+  cubierta(ctx, t, 940);
+  P(ctx, t, TRIP[0], 520, 1060, 0.95, { mood: 'feliz', salto: Math.abs(Math.sin(t * 5)) * 30, manoI: [-140, -440], manoD: [140, -440], sostieneD: remo(0.2, 0.7) });
+  P(ctx, t, YOU, 960, 1060, 0.95, { mood: 'feliz', mira: [0.4, -0.2], manoI: [-140, -300] });
+  P(ctx, t, TRIP[3], 1360, 1060, 0.95, { mood: 'feliz', habla: true, mira: [-0.7, 0], manoI: [-260, -330 + Math.abs(Math.sin(t * 6)) * 40] });
+  etiqueta(ctx, t, 0.4, 'ONE OF THE CREW', 960, 160, 84); });
+
+const pala = (rot = 0, s = 1) => (c) => { c.save(); c.rotate(rot); c.scale(s, s); rr(c, -7, -260, 14, 300, 7); volumen(c, '#8a5a32', -7, -260, 14, 300, 2); c.beginPath(); c.moveTo(-50, 30); c.lineTo(50, 30); c.lineTo(40, 140); c.quadraticCurveTo(0, 170, -40, 140); c.closePath(); volumen(c, '#9aa0aa', -50, 30, 100, 140, 3); c.restore(); };
+const barril = (ctx, x, y, s = 1, lleno = 0) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(ctx, -90, -220, 180, 220, 40); volumen(ctx, '#9a6a3e', -90, -220, 180, 220, 4); ctx.fillStyle = '#5a5560'; ctx.fillRect(-90, -180, 180, 12); ctx.fillRect(-90, -50, 180, 12); ctx.beginPath(); ctx.ellipse(0, -220, 88, 22, 0, 0, 7); ctx.fillStyle = lleno ? '#c89060' : '#2a1e18'; ctx.fill(); ctx.restore(); };
+const monje = (o = {}) => ({ ...MONJE, ...o });
+N[27] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', barco: [300, 0.3, 0], z0: 1.06, z1: 1.0 }, () => { const t = a.t;
+  P(ctx, t, YOU, 960, 1045, 0.95, { mood: 'feliz', mira: [0.3, -0.3], manoD: [60, -440], manoI: [-140, -200], incl: -0.04 }); gotas(ctx, t, 1010, 640, 3, '#7ab8e8', 90);
+  etiqueta(ctx, t, 0.3, 'THE EASY PART', 960, 160, 84); bocadillo(ctx, t, 0.9, 1380, 420, 'PHEW!', 60); });
+N[28] = (ctx, a) => escena(ctx, a, { nubes: [[500, 160, 0.6]], z0: 1.0, z1: 1.12, fx: 600, fy: 760 }, () => { const t = a.t; const k = ease(F(a, 0.05, 0.8));
+  for (let i = 0; i < 3; i++) drakkar(ctx, t, lerp(-200, 300, k) + i * 260, 860 + i * 18, 0.18 + i * 0.03, { vela: 1, remos: 1 });
+  iglesia(ctx, t, 1500, 1000, 0.6, 0); P(ctx, t, monje(), 1180, 1045, 0.75, { mood: 'miedo', mira: [-0.9, -0.1], manoI: [-140, -350], manoD: [100, -200] });
+  signo(ctx, t, 0.6, 1180, 580, '!', '#ff5a4a'); etiqueta(ctx, t, 0.3, 'SAILS ON THE HORIZON', 960, 160, 76); });
+N[29] = (ctx, a) => escena(ctx, a, { z0: 1.0, z1: 1.08, nubes: [[1500, 160, 0.6]] }, () => { const t = a.t; const k = ease(F(a, 0, 0.7));
+  iglesia(ctx, t, 1450, 1000, 0.75, Math.sin(t * 6) * 0.3); drakkar(ctx, t, lerp(-300, 520, k), 930, 0.45, { vela: 1, remos: 1 });
+  pop(ctx, F(a, 0.1, 0.3), 380, 300, () => { tarjeta(ctx, 0, 0, 420, 200, '#fbf6ea', -0.03); plano(ctx, '793 AD', 0, 0, 96, '#c8423a'); });
+  etiqueta(ctx, t, 0.6, 'LINDISFARNE', 1450, 320, 72); });
+N[30] = (ctx, a) => escena(ctx, a, { temblor: 2, z0: 1.05, z1: 1.12 }, () => { const t = a.t, u = U(a);
+  iglesia(ctx, t, 1700, 1000, 0.55, Math.sin(t * 8) * 0.4);
+  for (let i = 0; i < 3; i++) P(ctx, t, monje(), lerp(700 + i * 220, 1400 + i * 220, u), 1045, 0.75, { mood: 'miedo', anda: t * 12 + i, lado: 1, incl: 0.12, mira: [-0.6, 0], manoI: [-160, -420], manoD: [160, -420] });
+  for (let i = 0; i < 4; i++) { ctx.save(); ctx.globalAlpha = 0.7; texto(ctx, 'AAH!', 860 + i * 260 + Math.sin(t * 9 + i) * 10, 420 + (i % 2) * 70, 50, '#c8423a'); ctx.restore(); }
+  etiqueta(ctx, t, 0.3, 'MONKS RUN', 960, 160, 84); });
+N[31] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const k = ease(F(a, 0.2, 0.6));
+  rr(ctx, 360, 200, 1200, 580, 20); volumen(ctx, '#1a1a22', 360, 200, 1200, 580, 6); ctx.save(); ctx.beginPath(); ctx.rect(390, 230, 1140, 520); ctx.clip(); ctx.fillStyle = '#c8423a'; ctx.fillRect(390, 230, 570 * (1 - k), 520); ctx.fillRect(960 + 570 * k, 230, 570 * (1 - k), 520); plano(ctx, 'WHAT MOVIES SKIP', 960, 490, 84, '#ffd93d'); ctx.restore();
+  P(ctx, t, ADU, 1700, 1080, 0.75, { mood: 'feliz', habla: true, mira: [-0.8, -0.2], manoI: [-240, -300] }); });
+N[32] = (ctx, a) => interior(ctx, a, { hogar: false }, () => { const t = a.t; const k = F(a, 0.05, 0.4), k2 = F(a, 0.5, 0.85);
+  rr(ctx, 560, 460, 60, 24, 6); volumen(ctx, '#6b4a2e', 560, 460, 60, 24, 2); ctx.save(); ctx.translate(lerp(820, 600, ease(k)), lerp(700, 520, ease(k))); hacha(0.4, 0.9)(ctx); ctx.restore();
+  saco(ctx, 1350, 1040, 0.9); P(ctx, t, YOU, lerp(800, 1150, ease(k2)), 1045, 0.95, { mood: 'feliz', anda: k2 > 0 && k2 < 1 ? t * 8 : null, lado: 1, mira: [k2 > 0 ? 0.6 : -0.7, -0.1], manoI: [-200, -360] });
+  etiqueta(ctx, t, 0.3, 'NOT FIGHTING...', 960, 160, 84); tachon(ctx, 620, 560, 260, F(a, 0.4, 0.55)); });
+N[33] = (ctx, a) => escena(ctx, a, { sinOrilla: false, barco: [300, 0.35, 0], z0: 1.08, z1: 1.14 }, () => { const t = a.t;
+  balanza(ctx, t, 960, 1000, 0.8, Math.sin(t * 2) * 0.5);
+  P(ctx, t, YOU, 620, 1045, 0.95, { mood: 'enfado', habla: Math.floor(t * 1.5) % 2 === 0, mira: [0.8, 0], manoD: [200, -330 + Math.sin(t * 8) * 30], manoI: [-80, -200] });
+  P(ctx, t, MERCADER, 1320, 1045, 0.95, { mood: 'esfuerzo', habla: Math.floor(t * 1.5) % 2 === 1, mira: [-0.8, 0], manoI: [-200, -330 + Math.cos(t * 8) * 30] });
+  const n = [10, 3, 8, 5, 6][Math.min(4, Math.floor(t * 1.5))]; texto(ctx, String(n), Math.floor(t * 1.5) % 2 ? 1500 : 440, 460, 120, '#c8423a');
+  etiqueta(ctx, t, 0.3, 'THE HAGGLING', 960, 160, 84); });
+N[34] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', sinOrilla: true, z0: 1.0, z1: 1.1 }, () => { const t = a.t, u = U(a);
+  rr(ctx, -100, 940, 2120, 360, 0); volumen(ctx, '#e8c890', -100, 940, 2120, 360, 3);
+  for (let i = 0; i < 4; i++) { const x = 200 + i * 470; rr(ctx, x - 160, 540, 320, 400, 10); volumen(ctx, ['#f4ece0', '#e8d8b8', '#f0e0c8', '#e0d0b0'][i], x - 160, 540, 320, 400, 4); ctx.beginPath(); ctx.arc(x, 560, 140, Math.PI, 0); volumen(ctx, ['#3a8a9a', '#e8c040', '#c8603a', '#3a6fd6'][i], x - 140, 420, 280, 140, 4); rr(ctx, x - 50, 820, 100, 120, 50); ctx.fillStyle = '#5a3a2a'; ctx.fill(); }
+  for (let i = 0; i < 5; i++) brillos(ctx, t + i, 300 + i * 340, 500, 60, '#ffe080');
+  P(ctx, t, MERCADER, 1450, 1060, 0.8, { mood: 'feliz', habla: true, mira: [-0.8, 0], manoI: [-200, -300] });
+  P(ctx, t, YOU, lerp(300, 700, u), 1060, 0.85, { mood: 'sorpresa', anda: t * 7, lado: 1, mira: [0.3, -0.6], sostieneD: (c) => saco(c, 0, 90, 0.4) });
+  etiqueta(ctx, t, 0.3, 'BAGHDAD', 960, 160, 90); });
+N[35] = (ctx, a) => escena(ctx, a, { hora: 'dia', bosque: true, z0: 1.05, z1: 1.12 }, () => { const t = a.t; const d = Math.sin(t * 6);
+  ctx.beginPath(); ctx.ellipse(1150, 1060, 300, 60, 0, 0, 7); ctx.fillStyle = '#5a3a22'; ctx.fill(); for (let i = 0; i < 6; i++) { const k = (t * 1.4 + i / 6) % 1; ctx.save(); ctx.globalAlpha = 1 - k; ctx.beginPath(); ctx.arc(1050 - k * 300, 1000 - Math.sin(k * Math.PI) * 220, 14, 0, 7); ctx.fillStyle = '#6a4a2a'; ctx.fill(); ctx.restore(); }
+  P(ctx, t, OBRERO, 900, 1045, 0.95, { mood: 'esfuerzo', incl: 0.15 + d * 0.06, mira: [0.6, 0.6], manoI: [120, -220 + d * 30], manoD: [200, -160 + d * 30], sostieneD: pala(2.6 + d * 0.15, 0.9) });
+  signo(ctx, t, 0.4, 1350, 560, '?', '#3a6fd6'); etiqueta(ctx, t, 0.3, 'HOW DO WE KNOW?', 960, 160, 84); });
+N[36] = (ctx, a) => escena(ctx, a, { casas: [[1650, 0.6]], z0: 1.1, z1: 1.18, fx: 900, fy: 720 }, () => { const t = a.t; const k = F(a, 0.35, 0.6);
+  P(ctx, t, PADRE, 620, 1045, 1.0, { mood: 'feliz', mira: [0.8, -0.1], manoD: [200, -300], sostieneD: (c) => moneda(c, t, 0, -10, 0.35, 0, 1) });
+  P(ctx, t, VECINO, 1200, 1045, 1.0, { mood: k > 0.5 ? 'sorpresa' : 'neutral', mira: [-0.8, 0], manoI: [-120, lerp(-200, -380, ease(k))], sostieneI: (c) => k > 0 ? moneda(c, t, 0, -10, 0.35, 0, 1) : null });
+  if (k > 0.6) bocadillo(ctx, t, 0, 1450, 340, 'REAL SILVER!', 52); etiqueta(ctx, t, 0.3, 'PAID IN ARAB SILVER', 960, 160, 76); });
+N[37] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const k = ease(F(a, 0.3, 0.7));
+  for (const sg of [-1, 1]) { ctx.save(); ctx.translate(960 + sg * k * 260, 520 + k * 60); ctx.rotate(sg * k * 0.3); ctx.beginPath(); ctx.rect(sg < 0 ? -400 : 0, -220, 400, 440); ctx.clip(); tarjeta(ctx, 0, 0, 800, 440, '#fbf6ea', 0); plano(ctx, 'SAVAGE?', 0, 0, 150, '#2a2230'); ctx.restore(); }
+  P(ctx, t, YOU, 960, 1080, 0.6, { mood: k > 0.5 ? 'feliz' : 'enfado', mira: [0, -0.8], manoI: [-200, -480], manoD: [200, -480] }); });
+N[38] = (ctx, a) => interior(ctx, a, { hogar: false }, () => { const t = a.t; const st = Math.abs(Math.sin(t * 7));
+  rr(ctx, 1260, 760, 360, 240, 14); volumen(ctx, '#fbf6ea', 1260, 760, 360, 240, 3); plano(ctx, 'BANK', 1440, 880, 80, '#2a2230'); tachon(ctx, 1440, 880, 320, F(a, 0.2, 0.4));
+  P(ctx, t, YOU, 760, 1045 - st * 40, 0.95, { mood: 'esfuerzo', salto: 0, mira: [0, 0.7], manoI: [-180, -300], manoD: [180, -300] }); if (st < 0.2) salpica(ctx, 760, 1050, 0.5, '#8a6a4a', 8, 120);
+  etiqueta(ctx, t, 0.3, 'STOMP IT FLAT', 760, 160, 84); });
+N[39] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', barco: [300, 0.3, 0], z0: 1.1, z1: 1.18, fx: 960, fy: 760 }, () => { const t = a.t; const k = F(a, 0.2, 0.5);
+  P(ctx, t, YOU, 960, 1045, 1.0, { mood: 'triste', mira: [0.3, 0.6], manoD: [150, -260], manoI: [-60, -260], sostieneD: (c) => { c.save(); c.rotate(Math.PI * ease(k)); saco(c, 0, 0, 0.5); c.restore(); } });
+  if (k >= 1) { for (let i = 0; i < 3; i++) { const kk = (t * 0.6 + i / 3) % 1; ctx.save(); ctx.globalAlpha = 1 - kk; ctx.beginPath(); ctx.ellipse(1110 + Math.sin(kk * 9) * 30, 760 - kk * 200, 14, 8, 0, 0, 7); ctx.fillStyle = '#8a7a6a'; ctx.fill(); ctx.restore(); } }
+  etiqueta(ctx, t, 0.3, 'NO PROFIT', 960, 160, 84); });
+N[40] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', sinOrilla: true, z0: 1.0, z1: 1.06 }, () => { const t = a.t, u = U(a);
+  ctx.save(); ctx.translate(u * 300, 0); ctx.beginPath(); ctx.moveTo(-400, 900); ctx.quadraticCurveTo(200, 760, 700, 900); ctx.closePath(); volumen(ctx, '#c8a878', -400, 780, 1100, 120, 3); ctx.restore();
+  cubierta(ctx, t, 940); P(ctx, t, { ...YOU, pieles: true }, 1200, 1060, 1.0, { mood: 'triste', lado: -1, mira: [-0.9, -0.1], manoD: [-40, -200], manoI: [-120, -220] });
+  etiqueta(ctx, t, 0.3, 'NEVER FORGET', 1200, 160, 84); });
+N[41] = (ctx, a) => escena(ctx, a, { hora: 'noche', fuego: [960, 900, 800], z0: 1.0, z1: 1.08 }, () => { const t = a.t; fuego(ctx, t, 960, 1000, 0.55); chispas(ctx, t, 960, 900, 5);
+  P(ctx, t, TRIP[0], 560, 1050, 0.85, { sentado: 1, mood: 'feliz', mira: [0.7, 0], manoD: [150, -200] });
+  P(ctx, t, { ...YOU, pieles: true }, 1360, 1050, 0.85, { sentado: 1, mood: 'feliz', mira: [-0.7, 0] });
+  P(ctx, t, TRIP[2], 760, 1060, 0.85, { sentado: 1, mood: 'feliz', habla: true, mira: [0.6, -0.2], manoD: [120, -300 + Math.sin(t * 5) * 20] });
+  etiqueta(ctx, t, 0.3, 'THAT NIGHT...', 960, 160, 84); });
+N[42] = (ctx, a) => escena(ctx, a, { hora: 'tormenta', casas: [[1500, 0.6]], nubes: [[lerp(-300, 900, U(a)), 150, 1.2]], rachas: 1, z0: 1.0, z1: 1.1 }, () => { const t = a.t;
+  ctx.save(); ctx.translate(560, 460); ctx.rotate(-0.6); espada(0, 1)(ctx); ctx.restore(); tachon(ctx, 560, 460, 380, F(a, 0.3, 0.5));
+  P(ctx, t, { ...YOU, pieles: true }, lerp(900, 1200, U(a)), 1045, 0.85, { mood: 'miedo', anda: t * 6, lado: 1, mira: [0.3, -0.6] });
+  etiqueta(ctx, t, 0.6, 'THE REAL DANGER', 1300, 160, 80); });
+N[43] = (ctx, a) => escena(ctx, a, { hora: 'invierno', casas: [[1500, 0.75]], nieve: 1.0, z0: 1.05, z1: 1.12 }, () => { const t = a.t; const d = Math.sin(t * 5);
+  const h = 60 + U(a) * 180; ctx.beginPath(); ctx.ellipse(500, 1060, 220, h, 0, Math.PI, 0); volumen(ctx, '#ffffff', 280, 1060 - h, 440, h, 4);
+  P(ctx, t, { ...KID, pieles: true }, 900, 1045, 0.9, { mood: 'esfuerzo', incl: d * 0.08, mira: [-0.5, 0.4], manoI: [-120, -220 + d * 40], manoD: [-40, -150 + d * 40], sostieneD: pala(-2.4 + d * 0.3, 0.8) });
+  for (let i = 0; i < 5; i++) { const k = (t * 1.3 + i / 5) % 1; ctx.save(); ctx.globalAlpha = 1 - k; ctx.beginPath(); ctx.arc(760 - k * 220, 900 - Math.sin(k * Math.PI) * 200, 18, 0, 7); ctx.fillStyle = '#ffffff'; ctx.fill(); ctx.restore(); }
+  vaho(ctx, t, 930, 660, 1, 0.8); etiqueta(ctx, t, 0.3, 'BURIED IN SNOW', 960, 160, 84); });
+N[44] = (ctx, a) => interior(ctx, a, { ventana: true }, () => { const t = a.t; humo(ctx, t, 960, 820, 1.4);
+  ctx.save(); ctx.globalAlpha = 0.35; ctx.beginPath(); ctx.moveTo(1500, 260); ctx.lineTo(1560, 260); ctx.lineTo(1300, 1050); ctx.lineTo(1150, 1050); ctx.closePath(); ctx.fillStyle = '#fff4c0'; ctx.fill(); ctx.restore();
+  const tos = Math.sin(t * 9) > 0.5; P(ctx, t, KID, 600, 1045 + (tos ? 6 : 0), 0.9, { mood: 'esfuerzo', boca: tos ? 'o' : undefined, incl: tos ? 0.1 : 0, mira: [0.2, 0.3], manoD: [60, -360] });
+  if (tos) texto(ctx, 'COUGH!', 820, 420, 64, '#5a4a3a'); etiqueta(ctx, t, 0.3, 'ONE TINY WINDOW', 1300, 160, 76); });
+N[45] = (ctx, a) => interior(ctx, a, { hogar: false }, () => { const t = a.t; const k = ease(F(a, 0.1, 0.8));
+  rr(ctx, 1380, 400, 380, 650, 10); ctx.fillStyle = '#e8f2fa'; ctx.fill();
+  vaca(ctx, t, lerp(1900, 1250, k), 1045, 0.9, -1);
+  P(ctx, t, KID, 560, 1045, 0.95, { mood: k > 0.3 ? 'sorpresa' : 'neutral', mira: [0.9, 0], manoI: [-150, -360], manoD: [150, -360] });
+  etiqueta(ctx, t, 0.3, 'SURPRISE GUEST', 960, 160, 84); bocadillo(ctx, t, 1.0, 1250, 520, 'MOO!', 60); });
+N[46] = (ctx, a) => interior(ctx, a, { hogar: false }, () => { const t = a.t;
+  vaca(ctx, t, 1060, 1045, 0.75, -1); P(ctx, t, { ...KID, pieles: true }, 720, 1045, 0.85, { sentado: 1, mood: 'feliz', incl: 0.15, mira: [0.6, 0], manoD: [200, -260] });
+  for (let i = 0; i < 4; i++) { const k = (t * 0.8 + i / 4) % 1; ctx.save(); ctx.globalAlpha = (1 - k) * 0.8; ctx.strokeStyle = '#ff8a40'; ctx.lineWidth = 8; ctx.beginPath(); for (let y = 0; y < 120; y += 8) ctx.lineTo(900 + i * 70 + Math.sin(y * 0.1 + t * 4) * 12, 760 - k * 200 - y); ctx.stroke(); ctx.restore(); }
+  etiqueta(ctx, t, 0.3, 'FREE HEATING', 960, 160, 84); });
+N[47] = (ctx, a) => interior(ctx, a, { ventisca: true, hogar: true, frio: true }, () => { const t = a.t;
+  rr(ctx, 420, 900, 1080, 150, 12); volumen(ctx, '#6b4a2e', 420, 900, 1080, 150, 4);
+  for (let i = 0; i < 3; i++) P(ctx, t, [KID, PRIMO, { ...KID, mujer: true, hairCol: '#e0b050' }][i], 700 + i * 260, 930, 0.75, { sentado: 1, mood: i === 1 ? 'aburrido' : 'feliz', mira: [i === 0 ? 0.6 : -0.4, 0] });
+  ctx.beginPath(); ctx.moveTo(480, 720); ctx.quadraticCurveTo(960, 640 + Math.sin(t * 2) * 10, 1440, 720); ctx.lineTo(1460, 940); ctx.lineTo(460, 940); ctx.closePath(); volumen(ctx, '#8a6a4a', 460, 640, 1000, 300, 5);
+  zzz(ctx, t, 1350, 450); etiqueta(ctx, t, 0.3, 'ONE BED, THREE KIDS', 960, 160, 80); });
+N[48] = (ctx, a) => interior(ctx, a, { hogar: false }, () => { const t = a.t;
+  for (let i = 0; i < 3; i++) barril(ctx, 1150 + i * 220, 1045, 0.9, 0);
+  P(ctx, t, KID, 760, 1045, 0.95, { mood: 'triste', incl: 0.2, mira: [0.8, 0.6], manoD: [200, -250] });
+  texto(ctx, 'ECHO...', 1370, 600, 56, '#8a7a6a'); etiqueta(ctx, t, 0.3, 'FOOD RUNS LOW', 960, 160, 84); });
+N[49] = (ctx, a) => interior(ctx, a, { hogar: false, frio: true }, () => { const t = a.t; const k = ease(F(a, 0.2, 0.6));
+  P(ctx, t, MADRE, 700, 1045, 1.0, { mood: 'triste', mira: [0.7, 0.3], manoD: [lerp(100, 300, k), -280], sostieneD: (c) => { c.beginPath(); c.ellipse(0, 0, 50, 16, 0, 0, 7); volumen(c, '#c89060', -50, -16, 100, 32, 2); } });
+  P(ctx, t, KID, 1180, 1045, 0.75, { mood: k > 0.8 ? 'feliz' : 'triste', mira: [-0.7, -0.3] });
+  pop(ctx, F(a, 0.6, 0.8), 940, 520, () => corazon(ctx, 0, 0, 0.8)); etiqueta(ctx, t, 0.3, 'HER SHARE', 960, 160, 84); });
+N[50] = (ctx, a) => dato(ctx, a, () => { const t = a.t;
+  pop(ctx, F(a, 0.05, 0.3), 960, 480, () => { tarjeta(ctx, 0, 0, 900, 420, '#fbf6ea', -0.02); plano(ctx, 'MYTH #2', 0, 0, 180, '#c8423a'); });
+  P(ctx, t, ADU, 1650, 1080, 0.7, { mood: 'feliz', habla: true, mira: [-0.8, -0.3], manoI: [-200, -300] }); });
+N[51] = (ctx, a) => escena(ctx, a, { bosque: true, z0: 1.08, z1: 1.16 }, () => { const t = a.t; const k = ease(F(a, 0.1, 0.5));
+  ctx.beginPath(); ctx.ellipse(1250, 1060, 260, 50, 0, 0, 7); ctx.fillStyle = '#5a3a22'; ctx.fill();
+  P(ctx, t, OBRERO, 900, 1045, 1.0, { mood: 'sorpresa', mira: [0.3, -0.7], manoD: [120, lerp(-200, -480, k)], sostieneD: peineF(0, 0.5) }); if (k > 0.8) brillos(ctx, t, 1020, 520, 140);
+  etiqueta(ctx, t, 0.6, 'A BONE COMB!', 1350, 300, 76); });
+N[52] = (ctx, a) => escena(ctx, a, { casas: [[1650, 0.5]], z0: 1.1, z1: 1.18, fx: 960, fy: 760 }, () => { const t = a.t;
+  ctx.save(); ctx.translate(960, 1050); cubo(1, 0)(ctx); ctx.restore();
+  P(ctx, t, ADU, 760, 1045, 0.95, { mood: 'feliz', incl: 0.25, mira: [0.6, 0.8], manoD: [120, -380], sostieneD: peineF(-0.4, 0.4) });
+  brillos(ctx, t, 760, 560, 160); etiqueta(ctx, t, 0.3, 'LOOKING GOOD', 960, 160, 84); });
+N[53] = (ctx, a) => escena(ctx, a, { bosque: true }, () => { const t = a.t;
+  piedra(ctx, 1150, 1050, 260, 520, '#8a8690'); ctx.save(); ctx.strokeStyle = '#c8423a'; ctx.lineWidth = 8; ctx.lineCap = 'round'; for (let i = 0; i < 6; i++) { const y = 650 + i * 60, x = 1120; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y + 40); ctx.lineTo(x + 30, y + 15); ctx.stroke(); } ctx.restore();
+  P(ctx, t, SABIO, 760, 1045, 0.95, { mood: 'feliz', habla: true, mira: [0.8, -0.2], manoD: [320, -400] });
+  etiqueta(ctx, t, 0.3, 'OLD NORSE', 960, 160, 84); });
+N[54] = (ctx, a) => interior(ctx, a, { hogar: false }, () => { const t = a.t; const c = Math.sin(t * 5);
+  P(ctx, t, ADU, 760, 1045, 1.0, { mood: 'feliz', mira: [0.4, -0.2], manoD: [60, -300 + c * 60], sostieneD: peineF(1.4, 0.45) });
+  P(ctx, t, MADRE, 1300, 1045, 0.95, { mood: 'feliz', mira: [-0.7, 0], manoI: [-160, -360] }); brillos(ctx, t, 760, 520, 180);
+  etiqueta(ctx, t, 0.3, 'WEEKEND READY', 960, 160, 84); });
+
+const flor = (ctx, x, y, k, col = '#ff7aa8') => { if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.strokeStyle = '#4a8a3a'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, -50); ctx.stroke(); for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.arc(Math.cos(i * 1.256) * 14, -50 + Math.sin(i * 1.256) * 14, 11, 0, 7); ctx.fillStyle = col; ctx.fill(); } ctx.beginPath(); ctx.arc(0, -50, 8, 0, 7); ctx.fillStyle = '#ffd93d'; ctx.fill(); ctx.restore(); };
+N[55] = (ctx, a) => escena(ctx, a, { casas: [[1550, 0.6]], z0: 1.0, z1: 1.08 }, () => { const t = a.t; const k = F(a, 0.05, 0.6);
+  for (let i = 0; i < 6; i++) { const r = 1 - k; if (r <= 0) continue; ctx.beginPath(); ctx.ellipse(200 + i * 320, 1060, 120 * r, 30 * r, 0, 0, 7); ctx.fillStyle = '#ffffff'; ctx.fill(); }
+  for (let i = 0; i < 12; i++) flor(ctx, 120 + i * 150 + hash(i) * 60, 1080 + hash(i + 4) * 40, back(F(a, 0.2 + i * 0.03, 0.4 + i * 0.03)), ['#ff7aa8', '#ffd93d', '#9a7aff'][i % 3]);
+  P(ctx, t, ADU, 900, 1045, 0.95, { mood: 'feliz', mira: [0, -0.5], manoI: [-240, -380], manoD: [240, -380] });
+  etiqueta(ctx, t, 0.3, 'SPRING!', 960, 160, 90); });
+N[56] = (ctx, a) => escena(ctx, a, { sinOrilla: false, nubes: [[600, 160, 0.5]], z0: 1.0, z1: 1.1 }, () => { const t = a.t;
+  ctx.beginPath(); ctx.moveTo(760, 1300); ctx.lineTo(920, 940); ctx.lineTo(1000, 940); ctx.lineTo(1160, 1300); ctx.closePath(); ctx.fillStyle = '#c8a878'; ctx.fill();
+  rr(ctx, 1280, 760, 20, 300, 6); volumen(ctx, '#6b4a2e', 1280, 760, 20, 300, 2); ctx.save(); ctx.translate(1290, 700); tarjeta(ctx, 0, 0, 380, 150, '#fbf6ea', 0.03); plano(ctx, 'POLICE', 0, 0, 72, '#3a6fd6'); ctx.restore(); tachon(ctx, 1290, 700, 340, F(a, 0.3, 0.5));
+  for (let i = 0; i < 3; i++) { const k = (t * 0.4 + i / 3) % 1; ctx.save(); ctx.globalAlpha = 1 - k; ctx.beginPath(); ctx.arc(lerp(400, 1500, k), 1000 + Math.sin(k * 20) * 10, 20, 0, 7); ctx.strokeStyle = '#a08a6a'; ctx.lineWidth = 4; ctx.stroke(); ctx.restore(); }
+  etiqueta(ctx, t, 0.6, 'NO ONE IS COMING', 960, 160, 80); });
+N[57] = (ctx, a) => escena(ctx, a, { nubes: [[400, 160, 0.5]], z0: 1.0, z1: 1.08 }, () => { const t = a.t, u = U(a);
+  for (let i = 0; i < 6; i++) { const x = lerp(-200, 1400, u) - i * 230; P(ctx, t, i === 0 ? ADU : { ...TRIP[i % 4], casco: false }, x, 1045 - (i % 2) * 15, 0.65, { mood: 'feliz', anda: t * 8 + i, lado: 1 }); }
+  flecha(ctx, 1450, 700, 1800, 700, F(a, 0.2, 0.5), '#e8503a', -40, 10); etiqueta(ctx, t, 0.3, 'TO THE THING', 960, 160, 84); });
+N[58] = (ctx, a) => escena(ctx, a, { sinOrilla: false, z0: 1.15, z1: 1.0, fx: 960, fy: 900 }, () => { const t = a.t;
+  multitud(ctx, t, 100, 1820, 1060, 16, 0.42, 3); multitud(ctx, t, 200, 1720, 1000, 14, 0.36, 7);
+  etiqueta(ctx, t, 0.3, 'HUNDREDS OF PEOPLE', 960, 160, 84); });
+N[59] = (ctx, a) => escena(ctx, a, { z0: 1.08, z1: 1.16, fx: 960, fy: 760 }, () => { const t = a.t; const turno = Math.floor(t * 1.4) % 2;
+  P(ctx, t, ADU, 640, 1045, 1.0, { mood: 'enfado', habla: turno === 0, mira: [0.8, 0], manoD: [220, -360 + (turno ? 0 : Math.sin(t * 9) * 40)], manoI: [-120, -220] });
+  P(ctx, t, VECINO, 1280, 1045, 1.0, { mood: 'enfado', habla: turno === 1, mira: [-0.8, 0], manoI: [-220, -360 + (turno ? Math.sin(t * 9) * 40 : 0)] });
+  vaca(ctx, t, 960, 1060, 0.35, 1); signo(ctx, t, 0.2, 960, 700, '?', '#3a6fd6');
+  bocadillo(ctx, t, 0.2, 420, 340, 'MY COW!', 56); bocadillo(ctx, t, 0.9, 1500, 340, 'NO, MINE!', 56); });
+N[60] = (ctx, a) => escena(ctx, a, { sinOrilla: true, z0: 1.0, z1: 1.1 }, () => { const t = a.t;
+  ctx.beginPath(); ctx.moveTo(-100, 1300); ctx.lineTo(-100, 520); ctx.lineTo(700, 560); ctx.lineTo(760, 1000); ctx.lineTo(2020, 1000); ctx.lineTo(2020, 1300); ctx.closePath(); volumen(ctx, '#5a5560', -100, 520, 2120, 780, 5); rr(ctx, 760, 990, 1300, 320, 0); volumen(ctx, '#8fbf6a', 760, 990, 1300, 320, 3);
+  rr(ctx, 400, 300, 14, 240, 6); ctx.fillStyle = '#6b4a2e'; ctx.fill(); ctx.beginPath(); ctx.moveTo(414, 300); ctx.quadraticCurveTo(520, 320 + Math.sin(t * 4) * 15, 600, 300); ctx.lineTo(600, 400); ctx.quadraticCurveTo(520, 420 + Math.sin(t * 4) * 15, 414, 400); ctx.closePath(); ctx.fillStyle = '#c8423a'; ctx.fill();
+  P(ctx, t, SABIO, 300, 540, 0.6, { mood: 'feliz', habla: true, manoD: [200, -300] }); multitud(ctx, t, 900, 1800, 1080, 9, 0.4, 2);
+  pop(ctx, F(a, 0.1, 0.3), 1350, 330, () => { tarjeta(ctx, 0, 0, 560, 200, '#fbf6ea', 0.03); plano(ctx, 'ALTHING · 930', 0, 0, 72, '#2a2230'); }); });
+N[61] = (ctx, a) => escena(ctx, a, { z0: 1.06, z1: 1.0 }, () => { const t = a.t; const k = ease(F(a, 0.15, 0.4));
+  multitud(ctx, t, 100, 1820, 1060, 12, 0.6, 5, (i) => ({ mood: 'feliz', manoD: [60, lerp(-200, -520, k)], mira: [0, -0.4] }));
+  etiqueta(ctx, t, 0.5, 'ALL IN FAVOR?', 960, 160, 84); });
+N[62] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', z0: 1.04, z1: 1.1 }, () => { const t = a.t, u = U(a);
+  P(ctx, t, VECINO, lerp(900, 1700, u), 1045, 0.95, { mood: 'enfado', anda: t * 9, lado: 1, mira: [-0.6, 0], manoI: [-140, -200] }); humo(ctx, t, lerp(900, 1700, u), 560, 0.6, '#5a5560');
+  multitud(ctx, t, 100, 700, 1060, 5, 0.55, 1, () => ({ mood: 'sorpresa', mira: [0.8, 0] }));
+  sello(ctx, t, a.d * 0.5, 'OUTLAW?', 1200, 380, 110); });
+N[63] = (ctx, a) => escena(ctx, a, { hora: 'invierno', nieve: 0.8, rachas: 1, casas: [[1300, 0.9]], z0: 1.06, z1: 1.14 }, () => { const t = a.t;
+  P(ctx, t, { ...VECINO, pieles: true }, 760, 1045, 0.9, { mood: 'triste', mira: [0.8, -0.2], manoD: [200, -300], incl: 0.05 }); vaho(ctx, t, 800, 650, 1, 0.8);
+  sello(ctx, t, 0.3, 'NO SHELTER', 1300, 300, 100); etiqueta(ctx, t, 0.8, 'OUTLAW', 760, 420, 70, '#c8423a', '#ffffff'); });
+N[64] = (ctx, a) => escena(ctx, a, { casas: [[1650, 0.5]], z0: 1.1, z1: 1.18, fx: 960, fy: 760 }, () => { const t = a.t; const sh = Math.sin(t * 10) * 14 * (U(a) > 0.3 ? 1 : 0);
+  P(ctx, t, ADU, 760, 1045, 1.0, { mood: 'feliz', mira: [0.8, 0], manoD: [200, -260 + sh] }); P(ctx, t, VECINO, 1160, 1045, 1.0, { mood: 'feliz', mira: [-0.8, 0], manoI: [-200, -260 + sh] });
+  balanza(ctx, t, 960, 600, 0.5, 0); etiqueta(ctx, t, 0.3, 'SURPRISINGLY FAIR', 960, 160, 80); });
+N[65] = (ctx, a) => escena(ctx, a, { barco: [lerp(900, 1700, U(a)), 0.28, 0], casas: [[300, 0.6]], z0: 1.0, z1: 1.06 }, () => { const t = a.t;
+  vaca(ctx, t, 1300, 1030, 0.45, -1); P(ctx, t, ESPOSA, 900, 1045, 0.95, { mood: 'feliz', anda: t * 6, lado: 1, mira: [0.6, -0.1], sostieneD: rastrillo(-0.3, 0.8), manoD: [140, -280] });
+  etiqueta(ctx, t, 0.3, 'SHE RUNS THE FARM', 960, 160, 84); });
+N[66] = (ctx, a) => interior(ctx, a, { hogar: false, z0: 1.1, z1: 1.2, fx: 960, fy: 760 }, () => { const t = a.t;
+  P(ctx, t, ESPOSA, 960, 1045, 1.1, { mood: 'feliz', mira: [-0.3, 0.5], manoD: [120, -200] }); llaves(ctx, t, 1060, 880, 0.9, 1);
+  etiqueta(ctx, t, 0.3, 'THE KEYS = THE BOSS', 960, 160, 80); bocadillo(ctx, t, 0.7, 1400, 440, 'JINGLE', 52); });
+N[67] = (ctx, a) => { const u = U(a); const dia = 0.5 + 0.5 * Math.cos(u * Math.PI * 8); escena(ctx, a, { casas: [[1300, 0.8]], z0: 1.0, z1: 1.06 }, () => { const t = a.t;
+  const an = (u * 4 % 1) * Math.PI; ctx.beginPath(); ctx.arc(960 - Math.cos(an) * 800, 860 - Math.sin(an) * 560, 56, 0, 7); ctx.fillStyle = '#ffd93d'; ctx.fill();
+  pop(ctx, 1, 540, 380, () => { tarjeta(ctx, 0, 0, 360, 180, '#fbf6ea', -0.03); plano(ctx, '+' + Math.round(u * 30) + ' YEARS', 0, 0, 64, '#2a2230'); });
+  P(ctx, t, u > 0.5 ? OLD : ADU, 760, 1045, 0.9, { mood: 'neutral', mira: [0.4, -0.3] }); }); tinte(ctx, '#1a2448', 0.45 * (1 - dia)); };
+N[68] = (ctx, a) => interior(ctx, a, { hogar: true }, () => { const t = a.t;
+  P(ctx, t, OLD, 640, 1045, 0.95, { sentado: 1, mood: 'feliz', habla: true, mira: [0.6, 0.2], manoD: [180, -320 + Math.sin(t * 4) * 20] });
+  P(ctx, t, KID, 1250, 1050, 0.6, { sentado: 1, mood: 'sorpresa', mira: [-0.8, 0] }); P(ctx, t, { ...KID, mujer: true, hairCol: '#e0b050' }, 1450, 1050, 0.6, { sentado: 1, mood: 'feliz', mira: [-0.8, 0] });
+  pop(ctx, F(a, 0.3, 0.5), 960, 380, () => { tarjeta(ctx, 0, 0, 420, 180, '#fbf6ea', 0.03); plano(ctx, 'AGE 50+?', 0, 0, 80, '#c8423a'); }); });
+N[69] = (ctx, a) => escena(ctx, a, { hora: 'atardecer', z0: 1.0, z1: 1.08 }, () => { const t = a.t, u = U(a);
+  tumulo(ctx, 1550, 1040, 0.8, 0);
+  for (let i = 0; i < 4; i++) P(ctx, t, [ESPOSA, PADRE, PRIMO, KID][i], lerp(200, 700, u) + i * 200, 1045, i === 3 ? 0.6 : 0.8, { mood: 'triste', anda: t * 4 + i, lado: 1, mira: [0.6, 0.3] });
+  etiqueta(ctx, t, 0.3, 'THE LAST JOURNEY', 960, 160, 84); });
+N[70] = (ctx, a) => escena(ctx, a, { hora: 'alba', casas: [[1100, 0.8]], z0: 1.0, z1: 1.1 }, () => { const t = a.t;
+  P(ctx, t, MADRE, 700, 1045, 0.95, { mood: 'feliz', mira: [0.4, 0.4], sostieneI: bebe(0.8), manoI: [-40, -260], manoD: [60, -250] });
+  etiqueta(ctx, t, 0.5, 'JUST LIKE THE DAY YOU WERE BORN', 960, 160, 64); });
+N[71] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const k = F(a, 0, 0.7);
+  ctx.save(); ctx.translate(960, 540); for (let i = 0; i < 14; i++) { ctx.rotate(t * 0.8 + i * 0.45); ctx.strokeStyle = i % 2 ? '#3a6fd6' : '#ffd93d'; ctx.lineWidth = 14; ctx.beginPath(); ctx.arc(0, 0, 60 + i * 38, 0, 3); ctx.stroke(); } ctx.restore();
+  pop(ctx, F(a, 0.2, 0.45), 960, 540, () => { tarjeta(ctx, 0, 0, 760, 260, '#fbf6ea', -0.02); plano(ctx, '+1000 YEARS', 0, 0, 120, '#c8423a'); });
+  texto(ctx, String(Math.round(lerp(950, 1943, ease(k)))), 960, 880, 110, '#2a2230'); });
+N[72] = (ctx, a) => dato(ctx, a, () => { const t = a.t;
+  rr(ctx, 660, 700, 600, 340, 10); volumen(ctx, '#3a2a22', 660, 700, 600, 340, 5); rr(ctx, 700, 300, 520, 420, 10); ctx.save(); ctx.globalAlpha = 0.3; ctx.fillStyle = '#cfe6ff'; ctx.fill(); ctx.restore(); ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 6; ctx.stroke();
+  cascoH(ctx, t, 960, 600, 1.1, false); brillos(ctx, t, 960, 520, 220);
+  P(ctx, t, OBRERO, 360, 1080, 0.8, { mood: 'sorpresa', mira: [0.8, -0.3], manoD: [200, -300] }); P(ctx, t, ESPOSA, 1560, 1080, 0.8, { mood: 'feliz', mira: [-0.8, -0.3] });
+  etiqueta(ctx, t, 0.4, 'NO HORNS', 960, 180, 84); });
+N[73] = (ctx, a) => dato(ctx, a, () => { const t = a.t; const by = Math.sin(t * 2) * 20;
+  cascoH(ctx, t, 1200, 520 + by, 1.2, true); signo(ctx, t, 0.3, 1500, 300, '?', '#3a6fd6');
+  P(ctx, t, ADU, 560, 1080, 0.95, { mood: 'sorpresa', mira: [0.8, -0.5], manoI: [-60, -460] });
+  etiqueta(ctx, t, 0.3, 'WHERE DID THE HORNS COME FROM?', 960, 140, 64); });
+N[74] = (ctx, a) => escena(ctx, a, { hora: 'noche', sinOrilla: true, z0: 1.12, z1: 1.0 }, () => { const t = a.t;
+  rr(ctx, -100, 300, 2120, 1000, 0); ctx.fillStyle = '#2a1a22'; ctx.fill();
+  for (let i = 0; i < 3; i++) { const x = 420 + i * 540; ctx.save(); ctx.translate(x, 560); tarjeta(ctx, 0, 0, 380, 500, '#f4e4c0', (i - 1) * 0.04); plano(ctx, 'OPERA', 0, -180, 56, '#8a2a3a'); cascoH(ctx, t, 0, 60, 0.6, true); ctx.restore(); brillos(ctx, t + i, x, 420, 100); }
+  multitud(ctx, t, 100, 1820, 1220, 9, 0.6, 4, () => ({ mood: 'feliz', mira: [0, -0.5] }));
+  etiqueta(ctx, t, 0.4, 'STUCK FOREVER', 960, 140, 84); });
+
+// ---------- orden final: cada beat de narración = 2 planos (viejo + nuevo) ----------
+export const nuevoPrimero = new Set([3, 4, 9, 10, 13, 15, 20, 24, 27, 29, 30, 32, 35, 37, 39, 41, 42, 43, 45, 48, 50, 53, 55, 56, 58, 59, 63, 64, 67, 68, 69, 71, 73]);
+export const nuevos = N;
+export const ancho = {};
+{ let k = 0; for (let i = 0; i < 78; i++) { const v = VIEJO[i], n = N[i]; if (n && nuevoPrimero.has(i)) { ancho[k++] = n; ancho[k++] = v; } else { ancho[k++] = v; if (n) ancho[k++] = n; } } }
