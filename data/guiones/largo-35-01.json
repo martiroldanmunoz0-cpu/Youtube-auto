@@ -1,0 +1,1532 @@
+{
+  "title": "What If You Spent One Day With Neanderthals?",
+  "description": "Would you have stayed or run? 👇\n\nWhat if you spent one day with Neanderthals? A science-based journey through the Ice Age, from Neanderthal brains and language to fire, medicine and the DNA they left inside you. Based on real fossils like Kebara 2 and Shanidar 1, and on the DNA work that won the 2022 Nobel Prize. Which myth surprised you most? #neanderthals #whatif #science #history #evolution",
+  "tags": [
+    "what if you met a neanderthal",
+    "neanderthals",
+    "neanderthal dna",
+    "neanderthal myths",
+    "neanderthal vs human",
+    "ice age",
+    "human evolution",
+    "svante paabo nobel prize",
+    "shanidar 1",
+    "neanderthal documentary",
+    "what if",
+    "the curio lab"
+  ],
+  "beats": [
+    {
+      "capitulo": "Chapter 1 · The Spear",
+      "text": "A Neanderthal raises a spear at your chest.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "persona": "medio",
+        "mood": "shocked",
+        "piezas": [
+          {
+            "pieza": "mono",
+            "pos": "izquierda",
+            "tamano": "gigante",
+            "anim": "acercarse"
+          },
+          {
+            "pieza": "espada",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "temblar"
+          }
+        ]
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "nieve+viento"
+    },
+    {
+      "text": "Could you survive one day with his tribe? Stay until the end, because the last minute is about your own body.",
+      "scene": "accion",
+      "params": {
+        "tipo": "dudar",
+        "lugar": "campo",
+        "hora": "dia"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "viento"
+    },
+    {
+      "text": "You're standing in a frozen valley in Europe, about forty-five thousand years ago. Snow crunches under your boots with every step.",
+      "scene": "map_pin",
+      "params": {
+        "place": "Ice Age Europe",
+        "detail": "45,000 years ago",
+        "style": "globo"
+      },
+      "camera": "pull_out",
+      "transition": "whip",
+      "ambiente": "viento"
+    },
+    {
+      "text": "Smoke curls up from a camp hidden behind the pine trees. You walked straight into it, and nobody here is smiling.",
+      "scene": "escena",
+      "params": {
+        "lugar": "montana",
+        "hora": "dia",
+        "plano": "entero",
+        "mood": "worried",
+        "arms": "cross"
+      },
+      "camera": "tilt_up",
+      "transition": "fade",
+      "ambiente": "nieve+viento"
+    },
+    {
+      "text": "He's about five foot five, shorter than you, but built like a wrestler, with a barrel chest and arms as thick as logs.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "persona": "medio",
+        "mood": "shocked",
+        "piezas": [
+          {
+            "pieza": "mono",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "crecer"
+          }
+        ],
+        "label": "5'5\" of muscle"
+      },
+      "camera": "tilt_up",
+      "transition": "cut",
+      "ambiente": "viento"
+    },
+    {
+      "text": "Your first thought is the one everybody has: this is a brute, a dumb caveman who grunts and hits things. Right?",
+      "scene": "accion",
+      "params": {
+        "tipo": "sorpresa",
+        "lugar": "campo",
+        "hora": "dia"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "viento"
+    },
+    {
+      "text": "Hold that thought, because we're going to test every myth you've ever heard, one stage of this day at a time.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "plano": "medio",
+        "mood": "worried",
+        "objeto": "none"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "viento"
+    },
+    {
+      "text": "Myth one: dumb brutes. Fossil skulls show that Neanderthal brains averaged around fifteen hundred cubic centimeters.",
+      "scene": "big_text",
+      "params": {
+        "text": "1,500 cc",
+        "label": "Neanderthal brain",
+        "lugar": "campo",
+        "color": "#ffcc00"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "That's about the same as yours, and often a little bigger. Size isn't everything, but this was no empty head.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "calavera",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "girar"
+          },
+          {
+            "pieza": "cerebro",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "latir"
+          }
+        ],
+        "label": "Same size, or bigger"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "He studies you slowly. Your thin legs, your strange clothes, your empty hands. He is sizing you up, not charging.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "plano": "medio",
+        "who": "neandertal",
+        "mood": "neutral"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "viento"
+    },
+    {
+      "text": "Behind him, children peek out from a hut made of hides and bones. Nobody here is panicking. They're just curious.",
+      "scene": "group",
+      "params": {
+        "count": 3,
+        "kids": true,
+        "lugar": "campo",
+        "hora": "dia",
+        "mood": "neutral",
+        "people": [
+          "mujer_neandertal"
+        ]
+      },
+      "camera": "pan_right",
+      "transition": "whip",
+      "ambiente": "nieve"
+    },
+    {
+      "text": "Slowly, you show him your open palms. You carry nothing. The spear drops a few inches, and you can finally breathe.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "persona": "medio",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "espada",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "caer"
+          },
+          {
+            "pieza": "mano",
+            "pos": "izquierda",
+            "tamano": "mediano",
+            "anim": "flotar"
+          }
+        ]
+      },
+      "camera": "tilt_down",
+      "transition": "fade",
+      "ambiente": "viento"
+    },
+    {
+      "text": "Now you have to talk to him. And that's where this day gets really complicated.",
+      "scene": "accion",
+      "params": {
+        "tipo": "gritar",
+        "lugar": "campo",
+        "hora": "dia"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "viento"
+    },
+    {
+      "capitulo": "Chapter 2 · Can He Talk?",
+      "text": "You try English. Hello, friend, peace. He tilts his head like a confused dog and stares at your mouth.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "plano": "medio",
+        "mood": "happy",
+        "who": "protagonista"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "viento"
+    },
+    {
+      "text": "He answers with a rolling string of sounds, low and almost musical. You have absolutely no idea what he just said.",
+      "scene": "accion",
+      "params": {
+        "tipo": "dudar",
+        "lugar": "campo",
+        "hora": "dia"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "viento"
+    },
+    {
+      "text": "So could Neanderthals talk at all? For decades scientists weren't sure, until they dug up a very special skeleton in Israel.",
+      "scene": "map_pin",
+      "params": {
+        "place": "Kebara Cave, Israel",
+        "detail": "Kebara 2 skeleton",
+        "style": "relieve"
+      },
+      "camera": "pull_out",
+      "transition": "whip",
+      "ambiente": "desierto"
+    },
+    {
+      "text": "It's called Kebara 2, about sixty thousand years old. And in its throat sat a tiny, delicate hyoid bone.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "hueso",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "girar"
+          }
+        ],
+        "label": "Hyoid bone"
+      },
+      "camera": "push_in",
+      "transition": "flash",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "The hyoid anchors your tongue and helps shape speech. His was almost identical to yours, as if it came from your own throat.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "medio",
+        "mood": "shocked",
+        "piezas": [
+          {
+            "pieza": "hueso",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "latir"
+          }
+        ],
+        "label": "Almost identical"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Then came the DNA. Neanderthals carried the same version of FOXP2, a gene linked to speech and language in humans.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "adn",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "girar"
+          },
+          {
+            "pieza": "microscopio",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "entrar_der"
+          }
+        ],
+        "label": "FOXP2 gene"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Nobody knows exactly how they talked. Maybe words, maybe songs, maybe something in between. But the hardware was there.",
+      "scene": "escena",
+      "params": {
+        "lugar": "cocina",
+        "hora": "dia",
+        "plano": "sin_persona",
+        "label": "The hardware was there"
+      },
+      "camera": "pan_left",
+      "transition": "whip",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Frustrated, you point at the fire. Then at your mouth. He stares for a second, then lifts a strip of meat.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "persona": "medio",
+        "mood": "happy",
+        "piezas": [
+          {
+            "pieza": "fuego",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "flotar"
+          },
+          {
+            "pieza": "mano",
+            "pos": "izquierda",
+            "tamano": "mediano",
+            "anim": "entrar_izq"
+          }
+        ]
+      },
+      "camera": "pan_right",
+      "transition": "cut",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "You nod hard and he grins. Gestures work in every language, even in one that died out forty thousand years ago.",
+      "scene": "accion",
+      "params": {
+        "tipo": "reir",
+        "lugar": "campo",
+        "hora": "dia"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "He grunts a name, pats his chest, and walks off. You follow, because he's hunting today and you're coming too. That's when the day gets dangerous.",
+      "scene": "accion",
+      "params": {
+        "tipo": "correr",
+        "lugar": "campo",
+        "hora": "dia"
+      },
+      "camera": "shake",
+      "transition": "whip",
+      "ambiente": "nieve+viento"
+    },
+    {
+      "capitulo": "Chapter 3 · The Hunt",
+      "text": "Six hunters wait at the edge of a frozen steppe, with spears in their hands and frost on their beards.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "plano": "entero",
+        "who": "neandertal",
+        "mood": "neutral",
+        "objeto": "none"
+      },
+      "camera": "pan_right",
+      "transition": "cut",
+      "ambiente": "nieve+viento"
+    },
+    {
+      "text": "Their spears are heavy wooden thrusting spears, not light javelins. They were made for stabbing up close, not throwing from far away.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "espada",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "entrar_izq"
+          }
+        ],
+        "label": "Thrusting spear"
+      },
+      "camera": "pan_left",
+      "transition": "whip",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Hundreds of yards away, a herd of bison grazes in the cold light. Each one weighs more than a small car.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "vaca",
+            "pos": "fondo",
+            "tamano": "grande",
+            "anim": "flotar"
+          },
+          {
+            "pieza": "vaca",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "flotar"
+          }
+        ]
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "nieve+viento"
+    },
+    {
+      "text": "The plan is simple and terrifying: sneak up, get within arm's reach of the animal, and strike with everything you have.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "plano": "medio",
+        "mood": "worried",
+        "objeto": "none"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "viento"
+    },
+    {
+      "text": "You crouch in the snow, heart pounding, watching your breath turn to fog while the herd slowly gets closer.",
+      "scene": "accion",
+      "params": {
+        "tipo": "latido",
+        "lugar": "campo",
+        "hora": "dia"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "nieve+viento"
+    },
+    {
+      "text": "Then the signal comes, and everyone runs. You sprint across frozen grass, lungs burning, trying to keep up with them.",
+      "scene": "accion",
+      "params": {
+        "tipo": "correr",
+        "lugar": "campo",
+        "hora": "dia"
+      },
+      "camera": "shake",
+      "transition": "whip",
+      "ambiente": "viento"
+    },
+    {
+      "text": "Up ahead, a hunter leaps at the bison's flank and drives his spear deep into the animal's shoulder.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "vaca",
+            "pos": "derecha",
+            "tamano": "gigante",
+            "anim": "temblar"
+          },
+          {
+            "pieza": "mono",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "acercarse"
+          },
+          {
+            "pieza": "espada",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "entrar_izq"
+          }
+        ]
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "viento"
+    },
+    {
+      "text": "The bison spins around, furious, and suddenly you are right in its path with nowhere to go.",
+      "scene": "accion",
+      "params": {
+        "tipo": "sorpresa",
+        "lugar": "campo",
+        "hora": "dia"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "viento"
+    },
+    {
+      "text": "It slams into you and knocks you flat on your back. Stars everywhere. You can't breathe, and you can't move.",
+      "scene": "accion",
+      "params": {
+        "tipo": "desmayarse",
+        "lugar": "campo",
+        "hora": "dia",
+        "label": "Knocked flat"
+      },
+      "camera": "slam",
+      "transition": "red",
+      "ambiente": "viento"
+    },
+    {
+      "text": "The Neanderthal next to you takes the same hit. He barely flinches, shakes it off, and finishes the job.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "plano": "entero",
+        "who": "neandertal",
+        "mood": "angry",
+        "arms": "up"
+      },
+      "camera": "tilt_up",
+      "transition": "fade",
+      "ambiente": "viento"
+    },
+    {
+      "text": "Their skeletons explain why. Researchers found injury patterns in Neanderthal bones that look like those of modern rodeo riders.",
+      "scene": "document",
+      "params": {
+        "title": "Fossil injury report",
+        "lines": [
+          "Broken ribs",
+          "Head injuries",
+          "Crushed arms",
+          "Healed fractures"
+        ],
+        "highlight": 0,
+        "stamp": "RODEO RIDER"
+      },
+      "camera": "push_in",
+      "transition": "flash",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Broken ribs, battered skulls, crushed arms. Hunting meant fighting giant animals face to face, over and over again.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "calavera",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "temblar"
+          },
+          {
+            "pieza": "hueso",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "girar"
+          }
+        ],
+        "label": "Scars of the hunt"
+      },
+      "camera": "pan_left",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "They hunted red deer too, and they were good at it. By sunset, the whole camp will eat.",
+      "scene": "escena",
+      "params": {
+        "lugar": "montana",
+        "hora": "atardecer",
+        "plano": "entero",
+        "mood": "happy",
+        "arms": "normal",
+        "who": "protagonista"
+      },
+      "camera": "pan_right",
+      "transition": "whip",
+      "ambiente": "viento"
+    },
+    {
+      "capitulo": "Chapter 4 · Brains vs Brawn",
+      "text": "Back at camp, the meat is carried in, and you realize something humiliating. You are the weakest person here.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "atardecer",
+        "plano": "medio",
+        "mood": "sad",
+        "objeto": "none"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "Neanderthals had thicker bones and massive muscles. Even their grip was enormous. A teenager here might beat you at arm wrestling.",
+      "scene": "person",
+      "params": {
+        "lugar": "campo",
+        "hora": "atardecer",
+        "highlight": "arms",
+        "mood": "shocked",
+        "label": "Massive grip strength"
+      },
+      "camera": "tilt_up",
+      "transition": "cut",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "You try lifting a heavy bundle of hides. A teenage girl takes it from your hands, laughing, and carries it away.",
+      "scene": "accion",
+      "params": {
+        "tipo": "reir",
+        "lugar": "campo",
+        "hora": "atardecer",
+        "who": "mujer_neandertal"
+      },
+      "camera": "pan_right",
+      "transition": "cut",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "Fine, they win on strength. But brains versus brawn? You're about to be surprised all over again.",
+      "scene": "accion",
+      "params": {
+        "tipo": "dudar",
+        "lugar": "campo",
+        "hora": "atardecer"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "A woman kneels beside the fire, holding a chunk of birch bark. She is slowly heating it in the flames.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "atardecer",
+        "persona": "medio",
+        "who": "mujer_neandertal",
+        "mood": "neutral",
+        "piezas": [
+          {
+            "pieza": "arbol",
+            "pos": "centro",
+            "tamano": "mediano",
+            "anim": "temblar"
+          },
+          {
+            "pieza": "fuego",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "latir"
+          }
+        ]
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "The bark releases a thick, black, sticky tar. She smears it onto a stone point and binds it to the end of a spear.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "espada",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "entrar_izq"
+          },
+          {
+            "pieza": "arbol",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "flotar"
+          }
+        ],
+        "label": "Birch tar glue"
+      },
+      "camera": "pan_right",
+      "transition": "cut",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "That's real chemistry. You have to heat the bark with little air and never let it burn. It's harder than it looks.",
+      "scene": "accion",
+      "params": {
+        "tipo": "quemarse",
+        "lugar": "campo",
+        "hora": "noche",
+        "who": "mujer_neandertal"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "Archaeologists have found tar-covered Neanderthal tools that are around two hundred thousand years old. No pottery, no instructions, just fire and patience.",
+      "scene": "newspaper",
+      "params": {
+        "headline": "Neanderthals Made Glue",
+        "kicker": "The Ice Age Times",
+        "date": "200,000 years ago",
+        "style": "papel"
+      },
+      "camera": "push_in",
+      "transition": "flash",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "A lightbulb goes off in your head. Your own ancestors never had a monopoly on being clever, not even close.",
+      "scene": "accion",
+      "params": {
+        "tipo": "idea",
+        "lugar": "campo",
+        "hora": "noche"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "You also notice bone tools, shaped to soften leather. Their clothing and gear were carefully crafted, never an afterthought.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "noche",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "hueso",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "girar"
+          },
+          {
+            "pieza": "piel",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "flotar"
+          }
+        ],
+        "label": "Bone leather tools"
+      },
+      "camera": "pan_left",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "Myth number two, broken. These people were strong and smart at the same time, and that combination kept them alive for ages.",
+      "scene": "quote",
+      "params": {
+        "author": "The evidence",
+        "text": "Strong and clever, not one or the other."
+      },
+      "camera": "static",
+      "transition": "cut",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "The sun sinks, the wind rises, and the whole camp gathers around the fire for the night.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "noche",
+        "plano": "sin_persona",
+        "label": "Night falls"
+      },
+      "camera": "tilt_up",
+      "transition": "fade",
+      "ambiente": "hoguera+viento"
+    },
+    {
+      "capitulo": "Chapter 5 · Fire and Night",
+      "text": "Fire was central to their lives. Evidence of controlled hearths shows up in Neanderthal caves across Europe and beyond.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "fuego",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "latir"
+          }
+        ],
+        "label": "Controlled fire"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "Faces glow orange. Someone passes you a strip of roasted meat. It's smoky, fatty, and warm, and it's the best meal you've ever had.",
+      "scene": "accion",
+      "params": {
+        "tipo": "comer",
+        "objeto": "hamburguesa",
+        "lugar": "campo",
+        "hora": "noche"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "Then you notice an old man sitting close to the flames. One eye is nearly blind, and his right arm hangs thin and withered.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "noche",
+        "plano": "medio",
+        "who": "anciano",
+        "mood": "sad",
+        "objeto": "none"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "He can't hunt anymore. Yet the others bring him food and make sure he gets the warmest spot by the fire.",
+      "scene": "group",
+      "params": {
+        "count": 3,
+        "lugar": "campo",
+        "hora": "noche",
+        "mood": "happy",
+        "people": [
+          "anciano",
+          "mujer_neandertal"
+        ]
+      },
+      "camera": "pan_right",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "A real Neanderthal like him exists. Shanidar 1, found in a cave in Iraq, lived with terrible injuries.",
+      "scene": "map_pin",
+      "params": {
+        "place": "Shanidar Cave, Iraq",
+        "detail": "Shanidar 1",
+        "style": "relieve"
+      },
+      "camera": "pull_out",
+      "transition": "whip",
+      "ambiente": "desierto"
+    },
+    {
+      "text": "Shanidar 1 had a head injury, a withered arm, and probably hearing loss. And yet he lived for years afterward.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "calavera",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "temblar"
+          },
+          {
+            "pieza": "hueso",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "flotar"
+          }
+        ],
+        "label": "Shanidar 1"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "That only works if someone fed him, protected him, and cared for him, year after year. That's not a pack of brutes.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "noche",
+        "plano": "entero",
+        "who": "mujer_neandertal",
+        "mood": "happy",
+        "arms": "normal"
+      },
+      "camera": "pan_left",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "Myth number three: Neanderthals didn't care about the weak. The bones say otherwise, and that is a surprisingly tender thought.",
+      "scene": "quote",
+      "params": {
+        "author": "What the fossils show",
+        "text": "Someone took care of him for years."
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "A little girl curls up beside you under a fur. Stars burn above the snow, and the camp falls quiet.",
+      "scene": "accion",
+      "params": {
+        "tipo": "quemarse",
+        "lugar": "montana",
+        "hora": "noche",
+        "who": "protagonista"
+      },
+      "camera": "tilt_up",
+      "transition": "fade",
+      "ambiente": "noche+viento"
+    },
+    {
+      "text": "For the first time today, you aren't afraid. But then a sharp pain starts to throb in your tooth.",
+      "scene": "accion",
+      "params": {
+        "tipo": "sorpresa",
+        "lugar": "campo",
+        "hora": "noche"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "hoguera"
+    },
+    {
+      "capitulo": "Chapter 6 · The Exchange",
+      "text": "The pain stabs your jaw. You press a hand to your cheek and groan so loudly that half the camp wakes up.",
+      "scene": "accion",
+      "params": {
+        "tipo": "llorar",
+        "lugar": "campo",
+        "hora": "noche"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "The old man watches you for a moment, then shuffles over and quietly hands you a strip of bark.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "noche",
+        "persona": "medio",
+        "who": "anciano",
+        "mood": "happy",
+        "piezas": [
+          {
+            "pieza": "arbol",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "entrar_der"
+          }
+        ]
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "It's poplar bark. You chew it, and it tastes bitter, like medicine, but you keep chewing anyway.",
+      "scene": "accion",
+      "params": {
+        "tipo": "comer",
+        "objeto": "manzana",
+        "lugar": "campo",
+        "hora": "noche"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "Poplar contains salicylic acid, the natural painkiller that inspired aspirin. Your ancestors had a pharmacy in a tree.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "arbol",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "girar"
+          },
+          {
+            "pieza": "pastilla",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "crecer"
+          }
+        ],
+        "label": "Natural aspirin"
+      },
+      "camera": "pan_right",
+      "transition": "flash",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "And this isn't a guess. At El Sidrón in Spain, a Neanderthal suffered from a painful tooth abscess.",
+      "scene": "map_pin",
+      "params": {
+        "place": "El Sidrón, Spain",
+        "detail": "Neanderthal with an abscess",
+        "style": "islas"
+      },
+      "camera": "pull_out",
+      "transition": "whip",
+      "ambiente": "bosque"
+    },
+    {
+      "text": "Scientists analyzed the tartar on his teeth and found poplar DNA. He may have been treating his own pain.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "diente",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "temblar"
+          },
+          {
+            "pieza": "adn",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "girar"
+          },
+          {
+            "pieza": "lupa",
+            "pos": "arriba",
+            "tamano": "mediano",
+            "anim": "flotar"
+          }
+        ],
+        "label": "Poplar DNA in tartar"
+      },
+      "camera": "push_in",
+      "transition": "flash",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "The ache fades. You owe these people more than a thank you, so you dig through your pockets for a gift.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "noche",
+        "plano": "medio",
+        "mood": "happy",
+        "objeto": "llaves"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "You pull out a bone needle with a tiny hole at one end, an eye, and hold it up to the firelight.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "noche",
+        "persona": "medio",
+        "mood": "happy",
+        "piezas": [
+          {
+            "pieza": "hueso",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "crecer"
+          },
+          {
+            "pieza": "fuego",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "latir"
+          }
+        ],
+        "label": "A needle with an eye"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "They pass it around, stunned. No needle with an eye has ever been found at a Neanderthal site.",
+      "scene": "group",
+      "params": {
+        "count": 4,
+        "lugar": "campo",
+        "hora": "noche",
+        "mood": "neutral",
+        "people": [
+          "neandertal",
+          "mujer_neandertal",
+          "anciano"
+        ],
+        "label": "Never found at their sites"
+      },
+      "camera": "pan_right",
+      "transition": "cut",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "Fitted clothes could have meant surviving the coldest winters. Some researchers think that gave modern humans a real edge.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "montana",
+        "hora": "dia",
+        "persona": "entero",
+        "mood": "happy",
+        "piezas": [
+          {
+            "pieza": "hielo",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "flotar"
+          },
+          {
+            "pieza": "piel",
+            "pos": "izquierda",
+            "tamano": "mediano",
+            "anim": "temblar"
+          }
+        ],
+        "label": "Warm clothes, longer winters"
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "nieve+viento"
+    },
+    {
+      "text": "The woman smiles and holds the needle against the firelight. Every gift you trade makes the two groups a little closer.",
+      "scene": "accion",
+      "params": {
+        "tipo": "idea",
+        "lugar": "campo",
+        "hora": "noche",
+        "who": "mujer_neandertal"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "hoguera"
+    },
+    {
+      "text": "So how close did they actually get? The answer isn't in the fossils. It's inside you, and you're about to see it.",
+      "scene": "calendar",
+      "params": {
+        "style": "marcas",
+        "label": "One night together",
+        "day": 1
+      },
+      "camera": "slam",
+      "transition": "black",
+      "ambiente": "reloj"
+    },
+    {
+      "text": "Dawn breaks and the snow glows pink. You look at the faces around you and realize you're not really a visitor.",
+      "scene": "escena",
+      "params": {
+        "lugar": "montana",
+        "hora": "atardecer",
+        "plano": "medio",
+        "mood": "shocked",
+        "objeto": "none"
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "nieve+pajaros"
+    },
+    {
+      "text": "Modern humans and Neanderthals did more than meet. They had children together, and those children grew up in both worlds.",
+      "scene": "group",
+      "params": {
+        "count": 4,
+        "kids": true,
+        "lugar": "campo",
+        "hora": "atardecer",
+        "mood": "happy",
+        "people": [
+          "neandertal",
+          "mujer_neandertal"
+        ]
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "viento"
+    },
+    {
+      "text": "In 2010, a team led by Svante Pääbo sequenced Neanderthal DNA and found pieces of it inside living people.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "adn",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "girar"
+          },
+          {
+            "pieza": "microscopio",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "entrar_der"
+          }
+        ],
+        "label": "Neanderthal genome"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "If your ancestry is from outside Africa, about one to two percent of your DNA is Neanderthal. It's already in your body.",
+      "scene": "big_text",
+      "params": {
+        "text": "1-2%",
+        "label": "Neanderthal DNA in you",
+        "lugar": "fondo",
+        "color": "#ff5555"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Pääbo won the 2022 Nobel Prize for this discovery. Some of those genes still shape your immune system and your skin.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "medalla",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "girar"
+          },
+          {
+            "pieza": "globulo_blanco",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "latir"
+          },
+          {
+            "pieza": "piel",
+            "pos": "arriba",
+            "tamano": "mediano",
+            "anim": "flotar"
+          }
+        ],
+        "label": "Nobel Prize 2022"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "They didn't simply vanish. Part of them walked into our camp, and stayed, and it's still passing from parent to child today.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "atardecer",
+        "persona": "entero",
+        "mood": "happy",
+        "piezas": [
+          {
+            "pieza": "mono",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "entrar_der"
+          },
+          {
+            "pieza": "adn",
+            "pos": "arriba",
+            "tamano": "mediano",
+            "anim": "girar"
+          }
+        ],
+        "label": "Still here"
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "viento+pajaros"
+    },
+    {
+      "text": "The hunter steps up beside you, lowers his spear, and nods. Somehow, after one day, you feel like family.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "atardecer",
+        "persona": "medio",
+        "mood": "happy",
+        "piezas": [
+          {
+            "pieza": "mono",
+            "pos": "izquierda",
+            "tamano": "gigante",
+            "anim": "acercarse"
+          },
+          {
+            "pieza": "espada",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "caer"
+          }
+        ]
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "viento+pajaros"
+    },
+    {
+      "text": "Would you have stayed with the tribe, or run back into the snow? Tell me in the comments.",
+      "scene": "accion",
+      "params": {
+        "tipo": "dudar",
+        "lugar": "montana",
+        "hora": "atardecer"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "viento"
+    },
+    {
+      "text": "If you liked this, watch our next video, where we find out what really happens inside your body when you stop sleeping.",
+      "scene": "accion",
+      "params": {
+        "tipo": "dormir",
+        "lugar": "dormitorio",
+        "hora": "noche"
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "noche"
+    }
+  ],
+  "looks": {
+    "protagonista": {
+      "genero": "hombre",
+      "edad": "joven",
+      "piel": "media",
+      "pelo": "corto",
+      "color_pelo": "castaño",
+      "barba": "no",
+      "gafas": false,
+      "ropa": "azul"
+    },
+    "neandertal": {
+      "genero": "hombre",
+      "edad": "adulto",
+      "piel": "muy_clara",
+      "pelo": "largo",
+      "color_pelo": "castaño",
+      "barba": "corta",
+      "gafas": false,
+      "ropa": "marrón"
+    },
+    "mujer_neandertal": {
+      "genero": "mujer",
+      "edad": "adulto",
+      "piel": "muy_clara",
+      "pelo": "largo",
+      "color_pelo": "castaño_oscuro",
+      "barba": "no",
+      "gafas": false,
+      "ropa": "verde"
+    },
+    "anciano": {
+      "genero": "hombre",
+      "edad": "mayor",
+      "piel": "muy_clara",
+      "pelo": "largo",
+      "color_pelo": "canoso",
+      "barba": "larga",
+      "gafas": false,
+      "ropa": "gris"
+    }
+  },
+  "cover_text": "STILL IN YOU",
+  "comment_q": "Would you have stayed or run?",
+  "lista": "What If...?",
+  "formato": "horizontal",
+  "question": "Could you survive one day with a Neanderthal tribe, and what would you really find?",
+  "piezas_pendientes": [
+    "neandertal",
+    "lanza",
+    "craneo_neandertal",
+    "bisonte",
+    "corteza_abedul",
+    "corteza_alamo",
+    "aguja_hueso"
+  ],
+  "id": "largo-35-01",
+  "idea": {
+    "tipo": "pedido",
+    "premisa": "Second-person journey, about 45,000 years ago, somewhere in Ice Age Europe. You stumble into a Neanderthal camp and must survive one full day. Each stage escalates the danger and smashes one 'caveman' myth with real evidence. (1) ARRIVAL: a stocky hunter, about 5'5\" but built like a wrestler, blocks your path. Myth: dumb brutes. Reality: their brains were as big as yours or bigger, around 1,500 cc on average. (2) COMMUNICATION: you try words and he answers with sounds. The Kebara 2 skeleton from Israel had a hyoid (throat) bone almost identical to yours, and they carried the same version of the FOXP2 language gene. Nobody knows exactly how they talked, but the hardware was there. You end up pointing at fire and meat, and it works. (3) HUNTING: they take you after bison and red deer with heavy thrusting spears, up close. Their skeletons show injury patterns that researchers have compared to rodeo riders. You get knocked flat; he barely flinches. (4) STRENGTH VS INGENUITY: back at camp you feel useless. They were far stronger than you, with massive grip strength. Then you watch a woman heat birch bark into tar glue to fix a spear point, a chemistry trick they mastered more than 200,000 years ago. Myth broken again. (5) FIRE AND NIGHT: around the fire you notice an old man who is half-blind, with a withered arm. Shanidar 1, a real Neanderthal from Iraq, survived years with injuries like that, which means someone fed and protected him. (6) THE EXCHANGE: you get a toothache, and they hand you poplar bark to chew. It contains salicylic acid, the natural painkiller behind aspirin. A Neanderthal from El Sidrón, Spain, had an abscess, and his tooth tartar contained poplar DNA. You show them something back: a bone needle with an eye. No eyed needles have ever been found at Neanderthal sites. Fitted clothes could mean surviving the coldest winters. Escalation: every gift you trade makes the two groups closer, until the narrator reveals what 'closer' actually meant.",
+    "gancho": "Six feet away, a Neanderthal raises a spear at your chest. Could you survive one day with his tribe?",
+    "giro_final": "By dawn you realize you're not really a visitor. Modern humans and Neanderthals did more than meet. They had children together. If your ancestry is from outside Africa, about 1 to 2 percent of your DNA is Neanderthal, a discovery that won Svante Pääbo the 2022 Nobel Prize. Some of those genes still shape your immune system and your skin. They didn't simply vanish; part of them walked into our camp and stayed. Final line (loop): 'And somewhere inside you, he's still standing six feet away…', which leads straight back into the opening spear shot.",
+    "estilo_visual": "Dominan 'escena' y 'composicion' en tonos luminosos de Edad de Hielo (estepa nevada, cueva con hoguera; hora: amanecer → tarde → noche → amanecer). Gancho: 'composicion' con el neandertal en primer plano alzando la lanza y la persona asustada (pieza 'neandertal', 'lanza'). Llegada: 'big_text' con '1,500 cc' sobre la cueva y la persona sorprendida. Comunicación: 'accion' tipo 'dudar' (interrogaciones) y luego 'composicion' con 'fuego' y 'mano' señalando. Caza: 'accion' tipo 'correr' por la estepa con polvo y 'accion' tipo 'caer_romper' cuando el bisonte te tumba. Fuerza vs ingenio: 'composicion' con la mujer neandertal calentando corteza ('corteza_abedul', 'fuego', 'lanza') y 'accion' tipo 'idea' (bombilla) en la persona. Noche: 'escena' junto a la hoguera con el anciano herido, cálida y emotiva (no estilo oscuro). Intercambio: 'accion' tipo 'cortarse' sustituido por dolor de muelas → 'composicion' con 'corteza_alamo' y la persona masticando; luego 'composicion' con la 'aguja_hueso' en primer plano y los neandertales reaccionando con sorpresa. Giro: 'composicion' con una hélice 'adn' girando, en la que el 2% se ilumina, y 'big_text' con '1-2%'. Cierre en bucle con el mismo encuadre de la lanza del gancho, pero ahora el neandertal baja el arma.",
+    "por_que_funcionara": "Encaja con lo que el dueño aprueba (What If inmersivo en segunda persona, mito contra realidad y giro final sorprendente) y evita lo que falla según los datos: no abre con 'What if' hablado, sino con un peligro concreto en imagen y una pregunta que deja claro el tema en 2 segundos. No hay ficha biográfica al inicio y el cierre no es reflexivo tipo 'next time you...': el final vuelve en bucle a la lanza. Cada etapa sube la tensión (amenaza, malentendido, caza, humillación física, ternura, intercambio) y se cierra con un dato seco y verificable (Kebara 2, FOXP2, pegamento de abedul, Shanidar 1, álamo de El Sidrón, Nobel de Pääbo). El giro del ADN conecta el tema con el cuerpo del espectador, que es el ángulo que más suscriptores convierte en el canal.",
+    "inspirado_en": [],
+    "piezas_nuevas": [
+      "neandertal",
+      "lanza",
+      "bisonte",
+      "corteza_abedul",
+      "corteza_alamo",
+      "aguja_hueso",
+      "adn",
+      "craneo_neandertal"
+    ]
+  },
+  "ganchos": [
+    {
+      "texto": "A Neanderthal raises a spear at your chest.",
+      "tipo": "d",
+      "puntuacion": 9,
+      "motivo": "Peligro inmediato en segunda persona, imagen clara, tema (neandertales) evidente y sin pregunta hablada en el segundo 0."
+    },
+    {
+      "texto": "Could you survive one day with Neanderthals?",
+      "tipo": "b",
+      "puntuacion": 6,
+      "motivo": "Tema muy claro pero es una pregunta en el segundo 0, que en el canal pierde retención."
+    },
+    {
+      "texto": "Neanderthals were not the brutes you were taught.",
+      "tipo": "e",
+      "puntuacion": 7,
+      "motivo": "Contradicción que deja claro el tema, pero menos visual y menos personal."
+    },
+    {
+      "texto": "Their brains were bigger than yours. Meet the tribe.",
+      "tipo": "c",
+      "puntuacion": 7,
+      "motivo": "Dato que choca, pero es menos urgente que una amenaza física."
+    },
+    {
+      "texto": "You walk into a camp of Neanderthals. Don't run.",
+      "tipo": "d",
+      "puntuacion": 8,
+      "motivo": "Segunda persona con tema claro, aunque la lanza visual es más fuerte."
+    }
+  ],
+  "analisis_gancho": {
+    "parecidos": [
+      "[House In Crisis] What If You Built A Bull That Walks On Two Legs (25.6x)",
+      "[ConChaser] What If You Could See Who Finds You Attractive? (10.4x)",
+      "[Uncharted Mysteries] The 12,000 Year Old Megaliths Nobody Can Explain (3.1x)",
+      "[OutwardAnimates] What if the biggest bunker buster got 10x bigger every drop? (2.3x)",
+      "Nuestro Short: What If You Fell Into the Grand Canyon? (133% visto, pero abre con What if)"
+    ],
+    "que_gancho_usan": "Los que mejor funcionan abren con una imagen o una premisa concreta y absurda que se entiende al instante: un toro que camina en dos patas, ver quién te encuentra atractivo, megalitos que nadie explica. Los flojos (la Tierra con dos lunas, qué podría destruir la Tierra) son abstractos y no tienen un riesgo personal. En nuestros datos, abrir con una pregunta hablada en el segundo 0 pierde mucha gente; las afirmaciones concretas como This teenager stayed awake for 11 days retienen un 85%.",
+    "funcionaria_aqui": "Sí, si el plano 1 es una amenaza visual en segunda persona (un neandertal con una lanza apuntando a tu pecho) y NO una pregunta. Es concreto, se entiende en 2 segundos y el peligro es personal. La pregunta que aclara el tema va en el plano 2, corta, sin repetir el título. El giro del ADN conecta con el cuerpo del espectador, que es lo que más convierte en el canal. Al ser un vídeo largo, no hay bucle: el cierre es el giro más la pregunta de comentarios.",
+    "decision": "Plano 1: 'A Neanderthal raises a spear at your chest.' Peligro inmediato en segunda persona con imagen potente. Plano 2 plantea la pregunta central y la promesa de un secreto sobre tu cuerpo al final.}"
+  },
+  "medida_estado": "esperando",
+  "tanda": "largo-35"
+}
