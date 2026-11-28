@@ -1,0 +1,1 @@
+{ "name": "aviso-chat", "version": "0.1.0", "description": "Avisa cuando el chat está muy lleno y conviene abrir uno nuevo", "types": "./types/index.d.ts" }
