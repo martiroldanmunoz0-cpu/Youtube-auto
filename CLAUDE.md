@@ -1,3 +1,57 @@
+# PROCESO COMPLETO (léelo entero antes de hacer nada)
+
+Canal: The Curio Lab (@thecuriolabfac), en inglés para EE. UU. Repo: martiroldanmunoz0-cpu/Youtube-auto.
+Todo se lanza con `gh api -X POST repos/martiroldanmunoz0-cpu/Youtube-auto/actions/workflows/<wf>.yml/dispatches -f ref=main -f "inputs[x]=y"`.
+Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs/PIEZAS_LUNES.md`.
+
+## A. Short por encargo (el dueño pide un vídeo)
+1. Explica en 2-3 líneas cómo será (tema, enfoque, gancho, momentos clave) y pide permiso UNA vez.
+2. Con su sí, lanza `pedido.yml` con `inputs[pedido]=…`, `inputs[cantidad]=1`, `inputs[a_medida]=true`
+   (historias reales: `historia.yml`). Solo escribe el guion (~5 min).
+3. `git pull`; `python pipeline/medida.py pendientes` → ids. Lee `data/guiones/<id>.json`.
+4. Repasa el guion: gancho (reglas abajo), bucle final, 40-60 s, frases claras, campo `ambiente` en cada plano.
+5. Dibuja TODOS los planos en `renderer/scenes/medida/<id>.mjs` (vertical 1080×1920): escena propia por plano,
+   personajes dentro del decorado interactuando, movimiento de principio a fin, la frase se ve literalmente.
+6. `python pipeline/aplicar_medida.py <id> --lista` (marca los planos como medida y `medida_estado: lista`).
+7. Comprueba: `python pipeline/borrador.py data/guiones/<id>.json /tmp/<id>.mp4` + hoja de fotogramas con ffmpeg.
+   Nada vacío, quieto ni cortado. Corrige antes de seguir.
+8. Commit + push a main. Monta con `rehacer.yml` (`inputs[id]`, `inputs[tanda]`). Sin volver a preguntar.
+9. Cierra el issue «🎨 Escenas a medida» de ese vídeo con un comentario.
+10. Al terminar sale su issue de revisión (etiqueta `revision`). Con `auto_publicar: true` se programa solo;
+    si tiene ⚠️ menores, publícalo igual (cierra el issue con la casilla marcada, sin lanzar publicar.yml).
+
+## B. Vídeo largo (8-10 min, horizontal)
+1. Explica cómo será y pide permiso una vez. Lanza `largo.yml` con `inputs[tema]` y `inputs[a_medida]=true`.
+   Escribe `data/guiones/largo-N-01.json` (70-100 planos, `capitulo` en el primero de cada capítulo).
+2. Historia = un viaje. Estructura variada, nada de «día 1, hora 1».
+3. Dibuja TODOS los planos en `renderer/scenes/medida/<id>.mjs` con `export const ancho = { n: (ctx,a,K)=>… }`
+   (1920×1080, estilo cine: `renderer/lib/cine.mjs`, decorados `SET`, `papel_ancho.mjs`). Cada plano distinto;
+   mezcla planos generales/primeros/hombro/detalle/dato; nunca dos seguidos iguales. Pantalla completa, nada cortado.
+4. Portada OBLIGATORIA: `export function portada(ctx, K)` con nuestros personajes, 2-3 palabras enormes,
+   un solo foco, mucho contraste. Prueba: `node renderer/tools/portada_medida.mjs <id> /tmp/p.jpg`.
+5. Prueba: `node tools/hoja_ancho.mjs <id> <out.png>` desde renderer/ y MIRA la hoja.
+6. `python pipeline/aplicar_medida.py <id> --lista`, commit, push.
+7. Monta SIEMPRE con `largo.yml` + `inputs[id]=<id>` + `inputs[a_medida]=true` (voz en 8 máquinas, ~1 h).
+   NUNCA rehacer.yml (se corta a las 2 h 30).
+8. Si el dueño pidió ver la miniatura: enséñasela y NO publiques hasta su ok.
+
+## C. Semana automática
+- Lunes 04:01 (España) `semanal.yml`: plan en `data/planes/` + 2 guiones largos a medida.
+- La sesión del lunes (tarea programada) dibuja piezas (`docs/PIEZAS_LUNES.md`) y los largos enteros, y los monta.
+- Respaldo: martes 08:41 UTC `semanal_respaldo.yml` monta lo que falte.
+- Shorts solo por encargo.
+
+## D. Publicación y calendario
+- `publicar.yml` sube de uno en uno (nunca dos a la vez). Horas en config.yaml (`publicacion.horas`, hora de Nueva York).
+- Máx. 2 Shorts + 1 largo al día; llena el día antes de pasar al siguiente.
+- Cambiar hora: `reprogramar.yml` (`id`, `fecha`, `hora` en hora de España). Cambiar portada: `portada.yml`.
+- Borrar: `eliminar.yml` (`id`, `aunque_publico`), UNO A UNO, esperando a que acabe cada uno. Duplicados: se borran
+  tras subir y salen del calendario.
+
+## E. Aprender de los datos
+- `retencion.yml` (diario): dónde se va la gente → `lecciones.json` → entra en los guiones nuevos.
+- `rendimiento.yml` (lunes y día 3): revisión semanal/mensual. Solo mejoras futuras; nunca rehacer vídeos subidos.
+
 # Reglas para escribir Shorts (también a mano)
 
 - Gancho (plano 1): máximo 9 palabras. Quien SOLO oye esa frase sabe de qué va el vídeo y quiere seguir.
