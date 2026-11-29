@@ -186,7 +186,7 @@ function escenaGancho(ctx, t, k, cuenta) { // k 0..1 dentro del tramo
   if (cuenta) { const n = cuenta; ctx.save(); const pul = 1 + 0.12 * (1 - ((t * 1.6) % 1)); ctx.translate(540, 760); ctx.scale(pul, pul); texto(ctx, String(n), 0, 0, 230, '#ff3b30'); ctx.restore(); }
 }
 
-export default {
+const PLANOS = {
   // 0 — "Five seconds until 9 Gs knock you out."
   0: (ctx, a) => { const t = a.t, u = U(a);
     if (u < 0.55) { const k = u / 0.55; escenaGancho(ctx, t, k, 5 - Math.min(2, Math.floor(k * 3))); }
@@ -358,3 +358,7 @@ export default {
     else { const k = (u - 0.45) / 0.55; escenaGancho(ctx, t, k * 0.0 + 0, k > 0.7 ? 5 : 0);
       const pre = 1 - ease(ph(k, 0, 0.6)); if (pre > 0) { ctx.fillStyle = `rgba(255,255,255,${pre * 0.5})`; ctx.fillRect(0, 0, W, H); } } },
 };
+// el plano del bucle (params.bucle) reutiliza el plano 0: debe acabar igual que empieza el plano 0
+const _p0 = PLANOS[0];
+PLANOS[0] = (ctx, a, K) => (a.params && a.params.bucle ? PLANOS[13](ctx, a, K) : _p0(ctx, a, K));
+export default PLANOS;
