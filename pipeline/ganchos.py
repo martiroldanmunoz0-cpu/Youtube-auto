@@ -18,43 +18,55 @@ from pathlib import Path
 
 REGLAS_GANCHO = """\
 REGLAS DEL GANCHO (plano 1 de un Short; más de la mitad de la gente desliza en el primer segundo y ve el vídeo SIN título)
+Sacadas de los Shorts más vistos de nuestro nicho (29-nov: Zack D. Films, One Wild Story, Molli Kroni, Pastifact…,
+de 2 a 33 M de vistas). Ninguno abre con un teaser corto ni con una pregunta seguida de pausa: TODOS dicen la premisa
+entera Y su primera consecuencia rara en la primera frase, de un tirón, y siguen sin frenar.
+
+FÓRMULA: PREMISA + PRIMERA CONSECUENCIA, en UNA frase de 12-22 palabras (4-6 s), sin pausa.
+  "If your skeleton disappeared for 5 seconds, you'd drop like a wet towel." (2,8 M)
+  "If every atom in your body lost its heat for 10 seconds, your skin would freeze solid." (17,9 M)
+  "If every strand of your hair moved on its own, it could braid itself." (23 M)
+  "If a whale swallowed you, you'd think you could light a fire inside. But most whales couldn't even fit you." (10 M)
+  "The bear was tied to a tree, and the president was brought over so he could shoot it." (20 M)
+  "A baby was born with skin so blue that doctors rushed him off for a blood transfusion." (5,5 M)
+  "When the Nazis marched into Copenhagen, a chemist dropped two gold Nobel medals into a jar of acid." (6,4 M)
+  "In old England, every window you had was taxed. So you bricked up your own sunlight." (8,3 M)
+Comparado con los nuestros (1.000-1.400 vistas): "This man survived two atomic bombs." / "What if you fell into the
+Grand Canyon?" + "Forget the movies. Here's the truth." → teaser que se queda en el aire, luego un plano vacío o una ficha.
+
 Tres capas que apuntan a la MISMA idea en el primer segundo:
-- VOZ: 5-9 palabras, se dice en menos de 2 s. Una sola afirmación o amenaza, sin calentamiento.
-- IMAGEN: el primer fotograma ya muestra el conflicto o el momento más fuerte, en plena acción (como un vídeo pausado
-  a mitad de algo). Nada de personajes quietos esperando ni fondos vacíos. Tiene que entenderse sin sonido.
-- TEXTO EN PANTALLA: 3-7 palabras que AFILAN la frase (comprimen, suben la apuesta o dicen lo que está en juego), no la
-  repiten palabra por palabra. La palabra más llamativa, primero.
+- VOZ: la frase de la fórmula. Empieza ya en la condición o en la escena ("If your…", "The bear was…", "A baby was…").
+- IMAGEN: el primer fotograma ya muestra la consecuencia en plena acción (el cuerpo cayendo como una toalla, el oso
+  atado, el bebé azul). Nada de personajes quietos ni fondos vacíos. Se entiende sin sonido.
+- TEXTO EN PANTALLA: 3-7 palabras que AFILAN la frase (la cifra o lo que está en juego), no la repiten.
 
 Lista de comprobación (si falla una de las 4 primeras, máximo 4 puntos):
-1. Prueba del desconocido: quien SOLO oye la frase sabe de qué va el vídeo y quiere la respuesta.
-2. Lleva sustantivo concreto, cifra o algo que se pueda imaginar (objeto, parte del cuerpo, lugar). Nada de jerga que el
-   público general no entiende sin explicación (p. ej. «9 Gs», «Auto-GCAS», siglas): tradúcela a algo que se ve o se siente
-   («tu cabeza pesa como una bola de bolos»).
-3. Abre una duda con forma definida o dice una consecuencia que el espectador necesita resolver. La duda dice QUÉ TIPO
-   de respuesta viene, sin darla (MAL: «No vas a creer lo que pasa». BIEN: «Tu sangre se va a los pies… y no vuelve»).
-4. El vídeo cumple la promesa (nada de cebo) y no destripa el final.
-5. Verbo fuerte y con movimiento («aplasta», «arranca», «se derrite»), no verbos de reunión («ocurre», «es», «tiene»).
-6. Ritmo seco: sin «y», «entonces», «básicamente»; mejor dos golpes cortos que una frase larga.
-7. Va directo a quien mira («tú», «tu cuerpo») cuando el tema lo permite.
+1. Prueba del desconocido: quien SOLO oye la frase sabe de qué va el vídeo y quiere seguir.
+2. Dice la premisa ENTERA y ya da la primera consecuencia: algo físico, raro y que se puede imaginar (toalla mojada,
+   bola de bolos, piel que se congela). Nada de jerga ni siglas sin traducir a algo que se ve o se siente.
+3. Deja claro que viene algo peor o más raro, sin decirlo (la consecuencia 1 es solo el principio).
+4. El vídeo cumple la promesa (nada de cebo) y no destripa el final ni el giro.
+5. Verbos con movimiento («se desploma», «se congela», «aplasta»), no «ocurre», «es», «tiene».
+6. Va directo a quien mira («you», «your body») si el tema lo permite; en historias reales, empieza dentro de la escena.
+7. Se dice de un tirón (12-22 palabras). Si son dos frases, la segunda empieza por "But"/"So" y es un golpe.
 
-Errores típicos que hunden la retención (si el gancho cae en uno, máximo 3 puntos):
-- Introducción o ficha: fechas, lugares, «Imagina…», «Esta es la historia de…», presentar al personaje con nombre y edad.
-- Provocación vaga («Esto lo cambió todo», «Lo que pasó después es increíble»).
-- Pregunta que repite el título o la premisa (nuestros datos: pierde 16-35 % en el segundo 2-3).
-- Ingenio que necesita explicación, fragmento de diálogo que necesita contexto, juego de palabras.
-- Orden directa al espectador sin motivo («Mira esto», «Para»).
-- Gancho de tres actos: si la idea necesita más de una frase para entenderse, empieza por la segunda.
+Errores que hunden la retención (si cae en uno, máximo 3 puntos):
+- Teaser corto que se queda en el aire («This man survived two atomic bombs.», «The ocean made a sound no animal could.»).
+- Pregunta sola seguida de pausa («What if you fell into the Grand Canyon?») o pregunta que repite el título.
+- Introducción o ficha: fechas sueltas, «Imagine…», «This is the story of…», nombre y edad del personaje.
+- Frase vacía en el plano 2 («Forget the movies. Here's the truth.», «Here's what really happens.»).
+- Provocación vaga («Esto lo cambió todo»), juego de palabras, diálogo que necesita contexto.
 
-Arquetipos para variar (cada candidato de uno distinto; no es variedad cambiar dos palabras):
-- Amenaza a ti: lo que le pasaría a TU cuerpo / a ti, con un detalle físico («Tu cabeza pesaría como una bola de bolos»).
-- Dato que choca: una cifra o comparación imposible de ignorar («Tu sangre pesaría como plomo»).
-- Contradicción / mito: lo que todos creen, desmentido («Desmayarse no es lo peor de pilotar un caza»).
-- En plena acción: empieza en el clímax («Tiras de la palanca y se te apaga la vista»).
-- Cuenta atrás o apuesta: tiempo o límite concreto («Tienes cinco segundos antes de desmayarte»).
-- Investigador: algo oculto en algo conocido («Tu cuerpo tiene un interruptor que apaga tus ojos»).
-- Comparación absurda con algo cotidiano («Una montaña rusa es un juguete al lado de esto»).
-- Mago: la imagen hace el trabajo y la voz señala la sorpresa («Mira su cara. Lleva 3 segundos inconsciente»).
-Contradicción es el que más alto llega y el más arriesgado; Amenaza a ti y En plena acción son los más fiables en nuestro canal.
+Arquetipos para variar (cada candidato de uno distinto; todos con la fórmula):
+- Si…, tu cuerpo…: condición + lo primero que le pasa a TU cuerpo («If your skeleton vanished, you'd drop like a wet towel»).
+- Lo que creerías vs la realidad: la idea de película y el «But» que la rompe en la misma respiración.
+- En plena escena (historias reales): empieza en el momento más visual y raro, en tercera persona.
+- Hecho absurdo + consecuencia: una regla o situación real increíble y lo que provocó («…So you bricked up your own sunlight»).
+- Comparación física con algo cotidiano: «a haircut would feel like chopping off fingers».
+- Cuenta atrás: tiempo concreto + lo que pasa en él («For 5 seconds… in the first second you…»).
+- Investigador: algo escondido en algo conocido, con la primera pista dicha.
+- Mago: la imagen hace el trabajo; la voz dice la premisa y señala el detalle increíble.
+"Si…, tu cuerpo…", "En plena escena" y "Lo que creerías vs la realidad" son los que más vistas tienen en el nicho.
 """
 
 ESQUEMA_TORNEO = {
@@ -89,7 +101,7 @@ def prompt_torneo(story: dict, lengua: str, retencion: str = "") -> str:
         f"Lo que se ve en el plano 1 ahora: {json.dumps(escena, ensure_ascii=False)[:600]}\n"
         f"Guion (plano 1 = gancho actual):\n{guion}\n\n"
         "1) 'actual': puntúa el gancho actual de 1 a 10 con la lista de comprobación y di sus fallos.\n"
-        f"2) 'candidatos': escribe 8 ganchos NUEVOS en {lengua}, cada uno de un arquetipo distinto, máximo 9 palabras, "
+        f"2) 'candidatos': escribe 8 ganchos NUEVOS en {lengua}, cada uno de un arquetipo distinto, 12-22 palabras con la FÓRMULA (premisa + primera consecuencia), "
         "que cuenten algo que de verdad pasa en ESTE guion y dejen que el plano 2 siga encajando justo después. "
         "Si el plano 1 es una escena «medida» (ya dibujada a mano), el gancho tiene que encajar con lo que dice el "
         "gancho actual sobre esa imagen: mismo momento, mejor dicho. "
@@ -135,7 +147,7 @@ def ganador(out: dict, actual: str) -> tuple[str, int, int]:
     """(texto ganador, su puntuación, puntuación del actual). El actual se mantiene salvo que el mejor candidato
     lo supere: si el actual ya tiene 8 o más, hace falta +2 para cambiarlo (evita cambios a peor por ruido)."""
     p_actual = puntos((out.get("actual") or {}).get("puntuacion"))
-    cands = [c for c in out.get("candidatos") or [] if (c.get("texto") or "").strip() and len(c["texto"].split()) <= 10]
+    cands = [c for c in out.get("candidatos") or [] if (c.get("texto") or "").strip() and len(c["texto"].split()) <= 26]
     if not cands:
         return actual, p_actual, p_actual
     mejor = max(cands, key=lambda c: puntos(c.get("puntuacion")))
