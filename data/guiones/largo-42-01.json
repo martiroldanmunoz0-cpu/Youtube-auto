@@ -1,1486 +1,3984 @@
 {
-  "title": "Infinite IQ: What It Does to Your Brain | Body Limits",
-  "description": "Infinite IQ alone, or normal brain with friends? A or B? 👇\n\nWhat happens to your brain and body if you wake up with infinite IQ? Exams, the stock market, cures, hunger and loneliness.\nYour brain is only 2% of your body weight but burns about 20% of your energy, around 20 watts.\n#infiniteiq #whatif #humanbrain #bodylimits #curiosity",
-  "tags": [
-    "infinite iq",
-    "what if you had infinite iq",
-    "genius brain",
-    "human brain energy",
-    "brain 20 percent energy",
-    "body limits",
-    "what if",
-    "how much energy does the brain use",
-    "perfect SAT score",
-    "smartest person ever",
-    "brain facts",
-    "curiosities"
-  ],
-  "beats": [
-    {
-      "capitulo": "Chapter 1 · The Wake-Up",
-      "text": "You woke up with infinite IQ. And by Friday, it will ruin your life.",
-      "scene": "accion",
-      "params": {
-        "tipo": "idea",
-        "lugar": "dormitorio",
-        "hora": "dia"
-      },
-      "camera": "slam",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "The alarm buzzes. Before the second beep, you've already calculated the exact second its battery will die.",
-      "scene": "escena",
-      "params": {
-        "lugar": "dormitorio",
-        "hora": "dia",
-        "objeto": "movil",
-        "mood": "shocked"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Stay with me, because the strangest thing your new brain figures out comes at the very end.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "fondo",
-        "piezas": [
-          {
-            "pieza": "cerebro",
-            "pos": "centro",
-            "tamano": "grande",
-            "anim": "latir"
-          }
-        ],
-        "persona": "no"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Here's the deal. Every win this gift gives you unlocks a bigger problem, and one of them is hiding inside your own body.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "dormitorio",
-        "hora": "dia",
-        "piezas": [
-          {
-            "pieza": "cerebro",
-            "pos": "arriba_derecha",
-            "tamano": "mediano",
-            "anim": "flotar"
-          }
-        ],
-        "persona": "medio",
-        "mood": "worried"
-      },
-      "camera": "pull_out",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "First, the good part. You sit up in bed, and the ceiling stops being a ceiling.",
-      "scene": "escena",
-      "params": {
-        "lugar": "dormitorio",
-        "hora": "dia",
-        "plano": "entero",
-        "mood": "happy",
-        "arms": "up"
-      },
-      "camera": "tilt_up",
-      "transition": "cut",
-      "ambiente": "pajaros"
-    },
-    {
-      "text": "Every tiny crack in the paint looks like an equation, and you can already see exactly how each one ends.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "dormitorio",
-        "hora": "dia",
-        "piezas": [
-          {
-            "pieza": "lupa",
-            "pos": "arriba",
-            "tamano": "grande",
-            "anim": "flotar"
-          }
-        ],
-        "label": "x² + 7 = ?",
-        "persona": "medio",
-        "mood": "shocked"
-      },
-      "camera": "tilt_up",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You aren't guessing. You simply know. Answers arrive before the questions even finish forming in your head.",
-      "scene": "accion",
-      "params": {
-        "tipo": "idea",
-        "lugar": "dormitorio",
-        "hora": "dia"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You stumble into the kitchen and pour coffee. You can predict every swirl of the steam for the next ten minutes.",
-      "scene": "escena",
-      "params": {
-        "lugar": "cocina",
-        "hora": "dia",
-        "objeto": "taza",
-        "mood": "neutral"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Your phone buzzes. It's your friend Jake: 'Dude, the SAT is today. Did you even study?'",
-      "scene": "phone",
-      "params": {
-        "screen": "chat",
-        "chat": {
-          "contact": "Jake",
-          "status": "online",
-          "messages": [
-            {
-              "from": "them",
-              "text": "Dude, SAT today. Did you study?"
-            }
-          ]
-        }
-      },
-      "camera": "static",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You haven't opened a single prep book. You shrug, grab your keys, and drive to the testing center.",
-      "scene": "escena",
-      "params": {
-        "lugar": "coche",
-        "hora": "dia",
-        "objeto": "llaves",
-        "mood": "happy"
-      },
-      "camera": "pan_right",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "Quick reminder of the stakes. The SAT is the big college exam, scored from four hundred up to sixteen hundred.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "aula",
-        "hora": "dia",
-        "piezas": [
-          {
-            "pieza": "trofeo",
-            "pos": "derecha",
-            "tamano": "mediano",
-            "anim": "flotar"
-          }
-        ],
-        "label": "400 to 1600",
-        "persona": "no"
-      },
-      "camera": "pull_out",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Most students need three hours and months of grinding. Even the best ones almost never touch a perfect score.",
-      "scene": "escena",
-      "params": {
-        "lugar": "aula",
-        "hora": "dia",
-        "plano": "sin_persona",
-        "label": "3 hours"
-      },
-      "camera": "static",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "The proctor says 'begin,' and you flip open the booklet. Your pencil starts moving before you finish reading the first line.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "aula",
-        "hora": "dia",
-        "piezas": [
-          {
-            "pieza": "carta",
-            "pos": "centro",
-            "tamano": "grande",
-            "anim": "temblar"
-          }
-        ],
-        "persona": "medio",
-        "mood": "neutral"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Page after page flies by. Around you, students stare at you, sweating, as your pencil starts to smoke.",
-      "scene": "accion",
-      "params": {
-        "tipo": "correr",
-        "lugar": "aula",
-        "hora": "dia",
-        "label": "smoking pencil"
-      },
-      "camera": "shake",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "capitulo": "Chapter 2 · The Gift",
-      "text": "Forty seconds. That's all it takes you to finish the whole test, and you hand it in with a calm smile.",
-      "scene": "escena",
-      "params": {
-        "lugar": "aula",
-        "hora": "dia",
-        "objeto": "papel",
-        "mood": "happy",
-        "label": "40 seconds"
-      },
-      "camera": "push_in",
-      "transition": "flash",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Perfect score. Sixteen hundred out of sixteen hundred, and the proctor checks the machine twice, just to be sure.",
-      "scene": "big_text",
-      "params": {
-        "text": "1600",
-        "label": "perfect SAT",
-        "color": "#22c55e",
-        "lugar": "aula"
-      },
-      "camera": "slam",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Exams are boring now, so you try something with real stakes. You open a trading app and look at the market.",
-      "scene": "phone",
-      "params": {
-        "screen": "search",
-        "search": {
-          "query": "stock market today",
-          "results": [
-            "Dow up 1.2%",
-            "Tech rally",
-            "Oil dips"
-          ]
-        }
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "To you, the market reads like a weather forecast. Rain here, sunshine there, and a storm coming at two o'clock.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "oficina",
-        "hora": "dia",
-        "piezas": [
-          {
-            "pieza": "nube",
-            "pos": "arriba_izquierda",
-            "tamano": "mediano",
-            "anim": "flotar"
-          },
-          {
-            "pieza": "sol",
-            "pos": "arriba_derecha",
-            "tamano": "mediano",
-            "anim": "girar"
-          }
-        ],
-        "label": "stock chart",
-        "persona": "medio",
-        "mood": "happy"
-      },
-      "camera": "pan_right",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You put in a thousand dollars. By lunch, it's ten thousand. By dinner, it's a hundred thousand dollars.",
-      "scene": "money",
-      "params": {
-        "amount": "$100,000",
-        "label": "in one afternoon",
-        "rain": true,
-        "stack": true
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Not one trade goes wrong. Not even a little. And in the real world, that is exactly what looks suspicious.",
-      "scene": "escena",
-      "params": {
-        "lugar": "oficina",
-        "hora": "atardecer",
-        "objeto": "movil",
-        "mood": "worried"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "The SEC, the agency that polices Wall Street, notices a perfect streak that no human has ever pulled off.",
-      "scene": "phone",
-      "params": {
-        "screen": "notification",
-        "notification": {
-          "time": "6:02",
-          "date": "Tuesday",
-          "notifications": [
-            {
-              "app": "Broker",
-              "title": "SEC ALERT",
-              "text": "Account under review",
-              "alert": true
-            }
-          ]
-        }
-      },
-      "camera": "slam",
-      "transition": "red",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You sigh, close the app, and decide to use your brain for something nobler. Something that actually helps people.",
-      "scene": "escena",
-      "params": {
-        "lugar": "salon",
-        "hora": "noche",
-        "objeto": "libro",
-        "mood": "neutral"
-      },
-      "camera": "static",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "So you open a blank notebook and start writing. Within one night, you've solved a disease doctors have fought for decades.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "salon",
-        "hora": "noche",
-        "piezas": [
-          {
-            "pieza": "virus",
-            "pos": "derecha",
-            "tamano": "mediano",
-            "anim": "temblar"
-          },
-          {
-            "pieza": "pastilla",
-            "pos": "izquierda",
-            "tamano": "mediano",
-            "anim": "girar"
-          }
-        ],
-        "persona": "medio",
-        "objeto": "papel",
-        "mood": "happy"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "noche"
-    },
-    {
-      "text": "The math fills three hundred pages. Every line is clean, and every step leads straight to a working cure.",
-      "scene": "document",
-      "params": {
-        "title": "The Cure",
-        "lines": [
-          "Step 1: proof",
-          "Step 2: protein",
-          "Step 3: dosage",
-          "Step 4: trials",
-          "Step 5: cured"
-        ],
-        "highlight": 4
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You email it to the biggest medical journals in the country, then lie back, sure that tomorrow the whole world will know.",
-      "scene": "escena",
-      "params": {
-        "lugar": "dormitorio",
-        "hora": "noche",
-        "objeto": "movil",
-        "mood": "happy"
-      },
-      "camera": "pull_out",
-      "transition": "cut",
-      "ambiente": "noche"
-    },
-    {
-      "text": "The replies come fast. Rejected. Rejected. Rejected. Not because you're wrong, but because nobody can prove you're right.",
-      "scene": "document",
-      "params": {
-        "title": "Journal Review",
-        "lines": [
-          "Paper received",
-          "Math: unverifiable",
-          "Reviewers tried: 40",
-          "Result: unable",
-          "Decision: reject"
-        ],
-        "highlight": 1,
-        "stamp": "NO REVIEWER QUALIFIED"
-      },
-      "camera": "slam",
-      "transition": "red",
-      "ambiente": "interior"
-    },
-    {
-      "text": "A real expert would need decades just to read your proof. And a cure nobody can check is a cure nobody will use.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "hospital",
-        "hora": "dia",
-        "piezas": [
-          {
-            "pieza": "calavera",
-            "pos": "derecha",
-            "tamano": "pequeno",
-            "anim": "temblar"
-          },
-          {
-            "pieza": "reloj_arena",
-            "pos": "izquierda",
-            "tamano": "mediano",
-            "anim": "girar"
-          }
-        ],
-        "persona": "medio",
-        "mood": "sad"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "hospital"
-    },
-    {
-      "text": "You slump onto the couch, and a strange sensation hits your stomach. Not sadness. Something hollow. Something hungry.",
-      "scene": "accion",
-      "params": {
-        "tipo": "dudar",
-        "lugar": "salon",
-        "hora": "noche"
-      },
-      "camera": "push_in",
-      "transition": "fade",
-      "ambiente": "interior"
-    },
-    {
-      "capitulo": "Chapter 3 · Body Limits",
-      "text": "That hunger is the first hint of the real cost, and it comes straight from the three pounds inside your skull.",
-      "scene": "escena",
-      "params": {
-        "lugar": "salon",
-        "hora": "noche",
-        "plano": "entero",
-        "highlight": "stomach",
-        "mood": "worried"
-      },
-      "camera": "tilt_down",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Your brain is only about two percent of your body weight. Small enough to hold in two hands.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "fondo",
-        "piezas": [
-          {
-            "pieza": "cerebro",
-            "pos": "centro",
-            "tamano": "mediano",
-            "anim": "latir"
-          },
-          {
-            "pieza": "mano",
-            "pos": "derecha",
-            "tamano": "mediano",
-            "anim": "acercarse"
-          }
-        ],
-        "persona": "no"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "ninguno"
-    },
-    {
-      "text": "But it burns roughly twenty percent of all the energy your body uses. One fifth of your fuel, for one small organ.",
-      "scene": "big_text",
-      "params": {
-        "text": "20% energy",
-        "label": "from a 2% organ",
-        "color": "#f97316",
-        "lugar": "salon"
-      },
-      "camera": "slam",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "That works out to around twenty watts. About as much power as a dim light bulb glowing in your head.",
-      "scene": "big_text",
-      "params": {
-        "text": "20 WATTS",
-        "label": "a dim light bulb",
-        "color": "#eab308",
-        "lugar": "salon"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "And that's a normal brain, doing normal things, like remembering your locker combination and wondering what's for lunch.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "fondo",
-        "piezas": [
-          {
-            "pieza": "bombilla",
-            "pos": "arriba",
-            "tamano": "grande",
-            "anim": "latir"
-          }
-        ],
-        "label": "dim glow",
-        "persona": "no"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "ninguno"
-    },
-    {
-      "text": "Your new brain is nothing like that. It never stops running at full speed, calculating every sound, every shadow, every flicker.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "salon",
-        "hora": "noche",
-        "piezas": [
-          {
-            "pieza": "cerebro",
-            "pos": "arriba",
-            "tamano": "grande",
-            "anim": "latir"
-          },
-          {
-            "pieza": "rayo",
-            "pos": "arriba_derecha",
-            "tamano": "mediano",
-            "anim": "temblar"
-          }
-        ],
-        "persona": "medio",
-        "mood": "worried",
-        "label": "glowing circuits"
-      },
-      "camera": "shake",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "An infinite brain would be starving all the time. Not hungry like after a workout. Hungry like a furnace running out of coal.",
-      "scene": "accion",
-      "params": {
-        "tipo": "latido",
-        "lugar": "salon",
-        "hora": "noche"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Your hands shake. Your head spins. Your body is begging for sugar, and your genius brain knows it.",
-      "scene": "accion",
-      "params": {
-        "tipo": "marearse",
-        "lugar": "salon",
-        "hora": "noche"
-      },
-      "camera": "shake",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "So you race to the kitchen at midnight and make a sandwich. Then another. Then you stop counting.",
-      "scene": "accion",
-      "params": {
-        "tipo": "comer",
-        "objeto": "hamburguesa",
-        "lugar": "cocina",
-        "hora": "noche"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You eat like a linebacker. Whole pizzas, a pot of pasta, an entire tray of chicken, and still your stomach growls.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "cocina",
-        "hora": "noche",
-        "piezas": [
-          {
-            "pieza": "pizza",
-            "pos": "izquierda",
-            "tamano": "grande",
-            "anim": "crecer"
-          },
-          {
-            "pieza": "hamburguesa",
-            "pos": "derecha",
-            "tamano": "grande",
-            "anim": "crecer"
-          }
-        ],
-        "persona": "medio",
-        "mood": "shocked"
-      },
-      "camera": "pull_out",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Next to your plate, a glowing brain sits beside a lonely sandwich, as if your thoughts were literally eating you alive.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "cocina",
-        "hora": "noche",
-        "piezas": [
-          {
-            "pieza": "cerebro",
-            "pos": "izquierda",
-            "tamano": "grande",
-            "anim": "latir"
-          },
-          {
-            "pieza": "hamburguesa",
-            "pos": "derecha",
-            "tamano": "mediano",
-            "anim": "temblar"
-          }
-        ],
-        "persona": "no",
-        "label": "brain fuel"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You wake up the next morning, still chewing in your dreams. And that's when you realize the real problem isn't hunger.",
-      "scene": "accion",
-      "params": {
-        "tipo": "dormir",
-        "lugar": "dormitorio",
-        "hora": "dia"
-      },
-      "camera": "static",
-      "transition": "fade",
-      "ambiente": "pajaros"
-    },
-    {
-      "capitulo": "Chapter 4 · The Cost",
-      "text": "The real problem is that nothing surprises you anymore. And a brain that's never surprised is a brain that's never entertained.",
-      "scene": "accion",
-      "params": {
-        "tipo": "dudar",
-        "lugar": "dormitorio",
-        "hora": "dia"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You put on your favorite movie. Within the very first frame, you already know the ending, the twist, and the last line.",
-      "scene": "tv",
-      "params": {
-        "hora": "dia",
-        "text": "MOVIE\nFrame 1\nYou know the end"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Spoilers aren't something other people do to you anymore. Your own mind does it, for every show, every book, every song.",
-      "scene": "escena",
-      "params": {
-        "lugar": "salon",
-        "hora": "atardecer",
-        "objeto": "libro",
-        "mood": "sad"
-      },
-      "camera": "static",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You try chess, the ultimate thinking game. But every game is over before the first piece moves, because you see all the moves.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "salon",
-        "hora": "dia",
-        "piezas": [
-          {
-            "pieza": "trofeo",
-            "pos": "derecha",
-            "tamano": "mediano",
-            "anim": "flotar"
-          }
-        ],
-        "label": "Checkmate in 0 moves",
-        "persona": "medio",
-        "mood": "sad"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "Next, you go to a comedy club. The comedian takes a breath, and you already know the punchline.",
-      "scene": "escena",
-      "params": {
-        "lugar": "ciudad",
-        "hora": "noche",
-        "mood": "neutral",
-        "label": "Comedy Night"
-      },
-      "camera": "pan_left",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "The whole crowd bursts out laughing. You sit there with a blank face, because jokes aren't funny when you saw them coming.",
-      "scene": "accion",
-      "params": {
-        "tipo": "reir",
-        "lugar": "ciudad",
-        "hora": "noche",
-        "label": "everyone but you"
-      },
-      "camera": "shake",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "That night, you meet Jake and your friends at a pizza place. You're excited, because you've missed them all week.",
-      "scene": "group",
-      "params": {
-        "count": 3,
-        "hora": "noche",
-        "lugar": "ciudad",
-        "mood": "happy",
-        "people": [
-          "amigo"
-        ]
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "But their conversation moves like slow motion. By the time Jake finishes a sentence, you finished it three minutes ago.",
-      "scene": "escena",
-      "params": {
-        "lugar": "ciudad",
-        "hora": "noche",
-        "who": "amigo",
-        "mood": "neutral",
-        "label": "slow motion"
-      },
-      "camera": "static",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "You start finishing their sentences. At first it's a little funny. Then it's annoying. Then it's a little creepy.",
-      "scene": "accion",
-      "params": {
-        "tipo": "sorpresa",
-        "lugar": "ciudad",
-        "hora": "noche",
-        "who": "amigo"
-      },
-      "camera": "slam",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "The invites slow down. A birthday you didn't hear about. A road trip they planned without you. A group chat gone silent.",
-      "scene": "phone",
-      "params": {
-        "screen": "chat",
-        "chat": {
-          "contact": "The Squad",
-          "status": "last seen 3 weeks ago",
-          "messages": [
-            {
-              "from": "them",
-              "text": "Road trip Friday!"
-            },
-            {
-              "from": "them",
-              "text": "Don't tell him",
-              "alert": true
-            }
-          ]
-        }
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You watch your friends walk away down the street, laughing together at something you'll never find funny again.",
-      "scene": "accion",
-      "params": {
-        "tipo": "reir",
-        "lugar": "calle",
-        "hora": "atardecer",
-        "who": "protagonista"
-      },
-      "camera": "pull_out",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "You sit alone on a curb, and your perfect brain does the math. Every possible friendship, every possible outcome. All of them lonely.",
-      "scene": "accion",
-      "params": {
-        "tipo": "llorar",
-        "lugar": "calle",
-        "hora": "atardecer"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "But loneliness isn't your biggest problem. Because somewhere in a quiet office, a very serious person just read your name on a report.",
-      "scene": "document",
-      "params": {
-        "title": "CLASSIFIED",
-        "lines": [
-          "Subject: You",
-          "1600 SAT in 40 sec",
-          "Perfect trades",
-          "Cure: unverifiable",
-          "Threat level: high"
-        ],
-        "highlight": 4,
-        "stamp": "URGENT"
-      },
-      "camera": "push_in",
-      "transition": "red",
-      "ambiente": "interior"
-    },
-    {
-      "text": "The report is simple. One person who can beat every market, break every code, and outthink every expert in the building.",
-      "scene": "newspaper",
-      "params": {
-        "style": "web",
-        "headline": "Teen genius flags federal alarms",
-        "kicker": "Daily Wire",
-        "date": "Thursday"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "capitulo": "Chapter 5 · The Hunt",
-      "text": "That night, the first black SUV rolls up your street and parks under a flickering streetlight. Then a second one. Then a third.",
-      "scene": "city_street",
-      "params": {
-        "car": true,
-        "fog": true,
-        "rain": false
-      },
-      "camera": "push_in",
-      "transition": "red",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "You see them through the window. Black SUVs, tinted glass, engines running. And you already know how many people are inside each one.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "calle",
-        "hora": "noche",
-        "piezas": [
-          {
-            "pieza": "coche_rojo",
-            "pos": "derecha",
-            "tamano": "grande",
-            "anim": "entrar_der"
-          }
-        ],
-        "label": "black SUV",
-        "persona": "medio",
-        "mood": "shocked"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "Then comes a knock. Slow. Polite. Three taps. You walk to the door and look at the light seeping beneath it.",
-      "scene": "front_door",
-      "params": {
-        "knock_at": [
-          1,
-          2,
-          3
-        ],
-        "shadow": true,
-        "peephole_glow": true
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "A man in a suit stands on your porch. He smiles, and he says he has an offer you cannot refuse.",
-      "scene": "silhouette",
-      "params": {
-        "color": "#1e293b",
-        "eyes": false,
-        "hood": false
-      },
-      "camera": "slam",
-      "transition": "cut",
-      "ambiente": "noche"
-    },
-    {
-      "text": "Work for us, he says. Stay in a secure building with a lab, a bed, and guards. Never see another sunrise on your own.",
-      "scene": "doctor",
-      "params": {
-        "who": "agente",
-        "say": "Work for us. Forever.",
-        "mood": "neutral",
-        "hora": "noche",
-        "label": "The offer"
-      },
-      "camera": "static",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "You do the math in half a second. In every version, the offer isn't a job. It's a cage with excellent Wi-Fi.",
-      "scene": "accion",
-      "params": {
-        "tipo": "dudar",
-        "lugar": "salon",
-        "hora": "noche"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "So you slip out the back window, hop the fence, and run, knowing that every second counts.",
-      "scene": "accion",
-      "params": {
-        "tipo": "correr",
-        "lugar": "calle",
-        "hora": "noche"
-      },
-      "camera": "shake",
-      "transition": "whip",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "You predict every camera on every street corner. Left at the pharmacy, hat down at the bank, under the bridge by the river.",
-      "scene": "city_street",
-      "params": {
-        "car": false,
-        "figure": true,
-        "fog": true,
-        "hood": true
-      },
-      "camera": "pan_right",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "For one night, you're a ghost. Not because you're fast, but because you know where every pair of eyes will look.",
-      "scene": "escena",
-      "params": {
-        "lugar": "calle",
-        "hora": "noche",
-        "plano": "entero",
-        "mood": "worried",
-        "arms": "cross"
-      },
-      "camera": "static",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "But a ghost still has to eat. Your brain is starving again, and every step makes the hunger louder.",
-      "scene": "accion",
-      "params": {
-        "tipo": "desmayarse",
-        "lugar": "calle",
-        "hora": "noche"
-      },
-      "camera": "shake",
-      "transition": "cut",
-      "ambiente": "ciudad"
-    },
-    {
-      "text": "You stagger into an empty alley, lean against the wall, and realize something awful. Your body can't keep up with your mind.",
-      "scene": "escena",
-      "params": {
-        "lugar": "calle",
-        "hora": "noche",
-        "plano": "entero",
-        "highlight": "stomach",
-        "mood": "sad"
-      },
-      "camera": "tilt_down",
-      "transition": "cut",
-      "ambiente": "noche"
-    },
-    {
-      "text": "A thinking machine with no limits is trapped inside a body that has plenty. And that gap is where this whole gift breaks.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "fondo",
-        "piezas": [
-          {
-            "pieza": "cerebro",
-            "pos": "arriba",
-            "tamano": "grande",
-            "anim": "latir"
-          },
-          {
-            "pieza": "corazon",
-            "pos": "centro",
-            "tamano": "mediano",
-            "anim": "temblar"
-          }
-        ],
-        "persona": "no",
-        "label": "mind vs body"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "ninguno"
-    },
-    {
-      "text": "You climb a fire escape, higher and higher, until the sirens turn into tiny dots of light far below.",
-      "scene": "escena",
-      "params": {
-        "lugar": "ciudad",
-        "hora": "noche",
-        "plano": "entero",
-        "mood": "worried",
-        "arms": "up"
-      },
-      "camera": "tilt_up",
-      "transition": "cut",
-      "ambiente": "viento"
-    },
-    {
-      "capitulo": "Chapter 6 · Everything",
-      "text": "At the top, the city spreads out like a circuit board. Alone on a rooftop at night, you finally stop running.",
-      "scene": "accion",
-      "params": {
-        "tipo": "correr",
-        "lugar": "ciudad",
-        "hora": "noche",
-        "who": "protagonista"
-      },
-      "camera": "pull_out",
-      "transition": "fade",
-      "ambiente": "viento"
-    },
-    {
-      "text": "You look up at the stars, and for the first time all week, your brain doesn't calculate anything. It just opens.",
-      "scene": "space",
-      "params": {
-        "object": "planet",
-        "color": "#6366f1",
-        "ring": true
-      },
-      "camera": "tilt_up",
-      "transition": "fade",
-      "ambiente": "espacio"
-    },
-    {
-      "text": "Why the universe exists. How it began. Why anything is here at all instead of nothing. The answers pour in like light.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "espacio",
-        "piezas": [
-          {
-            "pieza": "estrella",
-            "pos": "arriba_izquierda",
-            "tamano": "mediano",
-            "anim": "girar"
-          },
-          {
-            "pieza": "planeta",
-            "pos": "derecha",
-            "tamano": "grande",
-            "anim": "flotar"
-          }
-        ],
-        "persona": "medio",
-        "mood": "shocked"
-      },
-      "camera": "pull_out",
-      "transition": "flash",
-      "ambiente": "espacio"
-    },
-    {
-      "text": "You see how galaxies are born, how stars die, and how the whole universe will quietly come to an end.",
-      "scene": "space",
-      "params": {
-        "object": "blackhole",
-        "color": "#0ea5e9",
-        "ring": false
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "espacio"
-    },
-    {
-      "text": "And you see something else. The reason it all matters, the one thing the numbers never told you before tonight.",
-      "scene": "accion",
-      "params": {
-        "tipo": "flotar_espacio",
-        "lugar": "espacio",
-        "hora": "noche"
-      },
-      "camera": "slam",
-      "transition": "flash",
-      "ambiente": "espacio"
-    },
-    {
-      "text": "You understand everything. And with all that knowledge, the very next thing your perfect brain decides is to make itself forget.",
-      "scene": "accion",
-      "params": {
-        "tipo": "idea",
-        "lugar": "espacio",
-        "hora": "noche",
-        "label": "forget"
-      },
-      "camera": "slam",
-      "transition": "flash",
-      "ambiente": "espacio"
-    },
-    {
-      "text": "Because a mind that knows everything has nothing left to want, and a mind with nothing to want has nothing left to love.",
-      "scene": "escena",
-      "params": {
-        "lugar": "ciudad",
-        "hora": "noche",
-        "mood": "sad",
-        "plano": "medio"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "viento"
-    },
-    {
-      "text": "The universe goes quiet. The equations fade. The city lights blur and slide away like a dream ending.",
-      "scene": "accion",
-      "params": {
-        "tipo": "vista_nublada",
-        "lugar": "ciudad",
-        "hora": "noche"
-      },
-      "camera": "static",
-      "transition": "black",
-      "ambiente": "viento"
-    },
-    {
-      "text": "Cut to the next morning. You wake up normal, confused, with a tired brain and a heart that feels strangely light.",
-      "scene": "accion",
-      "params": {
-        "tipo": "latido",
-        "lugar": "dormitorio",
-        "hora": "dia",
-        "who": "protagonista"
-      },
-      "camera": "static",
-      "transition": "flash",
-      "ambiente": "pajaros"
-    },
-    {
-      "text": "On your nightstand sits a yellow sticky note, written in your own handwriting. It has exactly one word on it.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "dormitorio",
-        "hora": "dia",
-        "piezas": [
-          {
-            "pieza": "carta",
-            "pos": "centro",
-            "tamano": "grande",
-            "anim": "crecer"
-          }
-        ],
-        "label": "Don't",
-        "persona": "no"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "'Don't.' Don't what? You'll never know. And that might be the smartest thing your perfect brain ever did for you.",
-      "scene": "quote",
-      "params": {
-        "author": "You, in your own handwriting",
-        "text": "Don't."
-      },
-      "camera": "slam",
-      "transition": "cut",
-      "ambiente": "interior"
-    },
-    {
-      "text": "So here's the bonus fact from our Body Limits series. Your brain uses about twenty watts, and it's already the most expensive organ you own.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "fondo",
-        "piezas": [
-          {
-            "pieza": "cerebro",
-            "pos": "izquierda",
-            "tamano": "grande",
-            "anim": "latir"
-          },
-          {
-            "pieza": "bombilla",
-            "pos": "derecha",
-            "tamano": "grande",
-            "anim": "latir"
-          }
-        ],
-        "label": "20 watts",
-        "persona": "no"
-      },
-      "camera": "pull_out",
-      "transition": "cut",
-      "ambiente": "ninguno"
-    },
-    {
-      "text": "Every thought you have right now is quietly paid for with sugar, oxygen, and sleep. Enough sleep and you stay sharp. Skip it and you pay.",
-      "scene": "accion",
-      "params": {
-        "tipo": "dormir",
-        "lugar": "dormitorio",
-        "hora": "noche"
-      },
-      "camera": "static",
-      "transition": "cut",
-      "ambiente": "noche"
-    },
-    {
-      "text": "So now it's your turn. Infinite IQ but completely alone, or a normal brain with your friends? A or B, tell me below.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "fondo",
-        "piezas": [
-          {
-            "pieza": "senal_trafico",
-            "pos": "izquierda",
-            "tamano": "grande",
-            "anim": "entrar_izq"
-          },
-          {
-            "pieza": "senal_trafico",
-            "pos": "derecha",
-            "tamano": "grande",
-            "anim": "entrar_der"
-          }
-        ],
-        "label": "A or B?",
-        "persona": "no"
-      },
-      "camera": "push_in",
-      "transition": "cut",
-      "ambiente": "ninguno"
-    },
-    {
-      "text": "If you liked this episode of Body Limits, watch the next one, where we find out what happens when your body refuses to sleep.",
-      "scene": "composicion",
-      "params": {
-        "lugar": "fondo",
-        "piezas": [
-          {
-            "pieza": "cama",
-            "pos": "centro",
-            "tamano": "grande",
-            "anim": "temblar"
-          }
-        ],
-        "label": "BODY LIMITS",
-        "persona": "no"
-      },
-      "camera": "slam",
-      "transition": "cut",
-      "ambiente": "ninguno"
+ "title": "What If You Had Infinite IQ?",
+ "description": "Infinite IQ alone, or normal brain with friends? A or B? 👇\n\nWhat happens to your brain and body if you wake up with infinite IQ? Exams, the stock market, cures, hunger and loneliness.\nYour brain is only 2% of your body weight but burns about 20% of your energy, around 20 watts.\n#infiniteiq #whatif #humanbrain #bodylimits #curiosity",
+ "tags": [
+  "infinite iq",
+  "what if you had infinite iq",
+  "genius brain",
+  "human brain energy",
+  "brain 20 percent energy",
+  "body limits",
+  "what if",
+  "how much energy does the brain use",
+  "perfect SAT score",
+  "smartest person ever",
+  "brain facts",
+  "curiosities"
+ ],
+ "beats": [
+  {
+   "capitulo": "Chapter 1 · The Wake-Up",
+   "text": "You woke up with infinite IQ.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 0,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "idea",
+      "lugar": "dormitorio",
+      "hora": "dia"
+     }
     }
-  ],
-  "looks": {
-    "protagonista": {
-      "genero": "hombre",
-      "edad": "joven",
-      "piel": "clara",
-      "pelo": "corto",
-      "color_pelo": "castaño",
-      "barba": "no",
-      "gafas": false,
-      "ropa": "azul"
-    },
-    "agente": {
-      "genero": "hombre",
-      "edad": "adulto",
-      "piel": "clara",
-      "pelo": "corto",
-      "color_pelo": "negro",
-      "barba": "no",
-      "gafas": true,
-      "ropa": "negro"
-    },
-    "amigo": {
-      "genero": "hombre",
-      "edad": "joven",
-      "piel": "media",
-      "pelo": "corto",
-      "color_pelo": "castaño_oscuro",
-      "barba": "no",
-      "gafas": false,
-      "ropa": "verde"
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "And by Friday, it will ruin your life.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 1,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "idea",
+      "lugar": "dormitorio",
+      "hora": "dia"
+     }
     }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "interior"
   },
-  "cover_text": "IT STARVES YOU",
-  "comment_q": "Infinite IQ alone, or normal brain with friends? A or B?",
-  "lista": "Human Body",
-  "formato": "horizontal",
-  "question": "What would infinite intelligence really do to your brain and your life?",
-  "piezas_pendientes": [
-    "papel"
-  ],
-  "id": "largo-42-01",
-  "idea": {
-    "tipo": "pedido",
-    "premisa": "Suggested title: 'Infinite IQ: What It Does to Your Brain | Body Limits'. Second-person narration, about 80-100 seconds, built as an escalating chain where each success triggers the next problem. You wake up and the ceiling cracks look like equations you can already solve. You finish the SAT in 40 seconds with a perfect 1600. You read the stock market like a weather forecast, and your 'perfect' trades trigger an SEC alert. You write a cure for a disease, and medical journals reject it because no living scientist can check the math. A real fact for the middle beat: your brain is about 2% of your body weight but burns roughly 20% of your energy, around 20 watts, about as much as a dim light bulb. An infinite brain would be starving all the time, so you eat like a linebacker. Then the cost kicks in: movies spoil themselves after the first frame. Every chess game is over before it starts. Jokes are not funny because you see the punchline coming. Friends feel like they are talking in slow motion, and you stop getting invited. Black SUVs park outside, and a man in a suit knocks with an offer you cannot refuse. You run, predicting every camera on every street corner. Alone on a rooftop at night, you finally understand the whole universe: why it exists, how it ends, everything. Final narration closes the 'Body Limits' episode with the binary choice.",
-    "gancho": "(Second 0, stated) 'You just woke up with infinite IQ, and it's going to ruin your life by Friday.' (Seconds 2-5, sensory action) 'The alarm buzzes. Before it hits the second beep, you've already calculated the exact second the battery dies.'",
-    "giro_final": "You understand everything, and the very next thing your perfect brain decides is to make itself forget. Cut to the next morning: you wake up normal, confused, with a sticky note on your nightstand in your own handwriting. It says one word: 'Don't.' Closing line: 'Body Limits, episode next week. Infinite IQ but completely alone, or a normal brain with your friends? A or B, tell me below.' Pinned comment: 'Infinite IQ but totally alone, or normal brain with your friends? A or B?'",
-    "estilo_visual": "Bright, cheerful look for the first half, then darker visuals as the story turns. 'accion' idea (a lightbulb) on waking, with 'escena' bedroom in morning light and floating equations on the ceiling. 'composicion' showing an exam room with a smoking pencil, then a glowing brain beside a sandwich for the energy beat. 'big_text' for '1600' and '20 WATTS', with the character reacting underneath. 'money' with the counter skyrocketing, then 'phone' showing an 'SEC ALERT' notification. 'document' as a journal rejection letter with the highlighted line 'NO REVIEWER QUALIFIED' and a red stamp. 'accion' dudar and llorar during the boredom and loneliness beats, plus 'group' of friends walking away. The pursuit switches to the dark style: 'front_door' with shadows under the door, 'silhouette' of the agent, 'city_street' at night, and 'accion' correr. Climax uses 'space' with the universe unfolding around the character, then a hard cut to a bright 'escena' bedroom with a sticky note close-up. Last shot: 'composicion' with 'A' and 'B' signs and the 'BODY LIMITS' logo.",
-    "por_que_funcionara": "It mixes the two formats that are growing in the niche: an extreme what-if with a physical consequence, plus a premise that escalates shot by shot with the character living it. It also opens with a stated twist and a sensory action, which fixes the drop-off at seconds 2-10. The real energy fact (20% of your energy, 20 watts) gives the video an exclusive, shareable detail. The 'Don't' twist surprises without falling into a reflective recap. The binary choice, pinned comment, and 'Body Limits' series name are built to convert viewers into subscribers. 'Infinite IQ' in front of the title is a high-search phrase.",
-    "inspirado_en": [],
-    "piezas_nuevas": [
-      "cerebro brillante con circuitos de luz",
-      "hoja de examen SAT con lápiz humeante",
-      "gráfica de bolsa subiendo en pantalla",
-      "carta de rechazo de revista médica con sello rojo",
-      "todoterreno negro con agente de traje",
-      "nota adhesiva amarilla en la mesilla con la palabra 'Don't'",
-      "carteles A y B con logo 'BODY LIMITS'"
-    ]
-  },
-  "ganchos": [
-    {
-      "texto": "You woke up with infinite IQ.",
-      "tipo": "afirmacion_giro",
-      "puntuacion": 9,
-      "motivo": "Names the topic instantly, stated, no repeated question."
-    },
-    {
-      "texto": "Infinite IQ will ruin your life by Friday.",
-      "tipo": "amenaza",
-      "puntuacion": 8,
-      "motivo": "Threat plus topic in one line."
-    },
-    {
-      "texto": "Your brain burns twenty watts. Infinite IQ would burn more.",
-      "tipo": "dato_choque",
-      "puntuacion": 7,
-      "motivo": "Odd fact, but it's less visual."
-    },
-    {
-      "texto": "You just solved the SAT in forty seconds.",
-      "tipo": "segunda_persona",
-      "puntuacion": 8,
-      "motivo": "Concrete win, topic implied."
-    },
-    {
-      "texto": "Everyone wants a genius brain. Nobody mentions the bill.",
-      "tipo": "contradiccion",
-      "puntuacion": 7,
-      "motivo": "Contradiction hook, but it's vaguer."
-    },
-    {
-      "texto": "What if your brain never stopped getting smarter?",
-      "tipo": "que_pasaria_si",
-      "puntuacion": 5,
-      "motivo": "Question that repeats the title."
-    },
-    {
-      "texto": "Could a perfect brain survive one single week?",
-      "tipo": "reto",
-      "puntuacion": 6,
-      "motivo": "Challenge, but not very concrete."
-    },
-    {
-      "texto": "A brain that never loses wins everything. Then it loses everything.",
-      "tipo": "paradoja",
-      "puntuacion": 6,
-      "motivo": "Intriguing but too long."
+  {
+   "text": "The alarm buzzes. Before the second beep,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 2,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "objeto": "movil",
+      "mood": "shocked"
+     }
     }
-  ],
-  "analisis_gancho": {
-    "parecidos": [
-      "ConChaser: What If You Could See Everyone's Future Height?",
-      "House In Crisis: What If You Built A Horse With A Human Body!?",
-      "Our Grand Canyon Short (133.98% viewed)",
-      "Our sleep video (3.06 subs per 1,000)"
-    ],
-    "que_gancho_usan": "The winners open with an absurd, visual 'what if' that names its topic in the first second and shows the consequence. Our Grand Canyon Short held 134% with a plain stated premise. Our weaker openers were fact cards or abstract mysteries (Tunguska, Yamaguchi) that gave the viewer no sensation to feel.",
-    "funcionaria_aqui": "Yes, if the premise is stated as a finished fact ('You woke up with infinite IQ') and not repeated as a question. The topic is clear in two seconds, and the alarm clock calculation at seconds 2-5 gives a sensory action. The 'ruin your life' promise opens a loop that stays open until the 'Don't' note.",
-    "decision": "Plano 1: 'You woke up with infinite IQ.' It's a stated twist that names the topic. The sensory alarm action follows right away, and the cost is promised in plano 4.."
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
   },
-  "medida_estado": "esperando",
-  "tanda": "largo-42"
+  {
+   "text": "you've already calculated the exact second its battery will die.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 3,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "objeto": "movil",
+      "mood": "shocked"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Stay with me,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 4,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "latir"
+       }
+      ],
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "because the strangest thing your new brain figures out comes at the very end.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 5,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "latir"
+       }
+      ],
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Here's the deal. Every win this gift gives you unlocks a bigger problem,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 6,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "arriba_derecha",
+        "tamano": "mediano",
+        "anim": "flotar"
+       }
+      ],
+      "persona": "medio",
+      "mood": "worried"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "and one of them is hiding inside your own body.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 7,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "arriba_derecha",
+        "tamano": "mediano",
+        "anim": "flotar"
+       }
+      ],
+      "persona": "medio",
+      "mood": "worried"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "First, the good part. You sit up in bed,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 8,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "plano": "entero",
+      "mood": "happy",
+      "arms": "up"
+     }
+    }
+   },
+   "camera": "tilt_up",
+   "transition": "cut",
+   "ambiente": "pajaros"
+  },
+  {
+   "text": "and the ceiling stops being a ceiling.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 9,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "plano": "entero",
+      "mood": "happy",
+      "arms": "up"
+     }
+    }
+   },
+   "camera": "tilt_up",
+   "transition": "cut",
+   "ambiente": "pajaros"
+  },
+  {
+   "text": "Every tiny crack in the paint looks like an equation,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 10,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "lupa",
+        "pos": "arriba",
+        "tamano": "grande",
+        "anim": "flotar"
+       }
+      ],
+      "label": "x² + 7 = ?",
+      "persona": "medio",
+      "mood": "shocked"
+     }
+    }
+   },
+   "camera": "tilt_up",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "and you can already see exactly how each one ends.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 11,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "lupa",
+        "pos": "arriba",
+        "tamano": "grande",
+        "anim": "flotar"
+       }
+      ],
+      "label": "x² + 7 = ?",
+      "persona": "medio",
+      "mood": "shocked"
+     }
+    }
+   },
+   "camera": "tilt_up",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You aren't guessing. You simply know.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 12,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "idea",
+      "lugar": "dormitorio",
+      "hora": "dia"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Answers arrive before the questions even finish forming in your head.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 13,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "idea",
+      "lugar": "dormitorio",
+      "hora": "dia"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You stumble into the kitchen and pour coffee.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 14,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "cocina",
+      "hora": "dia",
+      "objeto": "taza",
+      "mood": "neutral"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You can predict every swirl of the steam for the next ten minutes.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 15,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "cocina",
+      "hora": "dia",
+      "objeto": "taza",
+      "mood": "neutral"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Your phone buzzes. It's your friend Jake:",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 16,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "chat",
+      "chat": {
+       "contact": "Jake",
+       "status": "online",
+       "messages": [
+        {
+         "from": "them",
+         "text": "Dude, SAT today. Did you study?"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "'Dude, the SAT is today. Did you even study?'",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 17,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "chat",
+      "chat": {
+       "contact": "Jake",
+       "status": "online",
+       "messages": [
+        {
+         "from": "them",
+         "text": "Dude, SAT today. Did you study?"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You haven't opened a single prep book. You shrug,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 18,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "coche",
+      "hora": "dia",
+      "objeto": "llaves",
+      "mood": "happy"
+     }
+    }
+   },
+   "camera": "pan_right",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "grab your keys, and drive to the testing center.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 19,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "coche",
+      "hora": "dia",
+      "objeto": "llaves",
+      "mood": "happy"
+     }
+    }
+   },
+   "camera": "pan_right",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "Quick reminder of the stakes. The SAT is the big college exam,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 20,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "aula",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "trofeo",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "flotar"
+       }
+      ],
+      "label": "400 to 1600",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "scored from four hundred up to sixteen hundred.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 21,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "aula",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "trofeo",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "flotar"
+       }
+      ],
+      "label": "400 to 1600",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Most students need three hours and months of grinding.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 22,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "aula",
+      "hora": "dia",
+      "plano": "sin_persona",
+      "label": "3 hours"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Even the best ones almost never touch a perfect score.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 23,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "aula",
+      "hora": "dia",
+      "plano": "sin_persona",
+      "label": "3 hours"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "The proctor says 'begin,' and you flip open the booklet.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 24,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "aula",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "carta",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "temblar"
+       }
+      ],
+      "persona": "medio",
+      "mood": "neutral"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Your pencil starts moving before you finish reading the first line.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 25,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "aula",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "carta",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "temblar"
+       }
+      ],
+      "persona": "medio",
+      "mood": "neutral"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Page after page flies by. Around you, students stare at you,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 26,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "correr",
+      "lugar": "aula",
+      "hora": "dia",
+      "label": "smoking pencil"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "sweating, as your pencil starts to smoke.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 27,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "correr",
+      "lugar": "aula",
+      "hora": "dia",
+      "label": "smoking pencil"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "capitulo": "Chapter 2 · The Gift",
+   "text": "Forty seconds. That's all it takes you to finish the whole test,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 28,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "aula",
+      "hora": "dia",
+      "objeto": "papel",
+      "mood": "happy",
+      "label": "40 seconds"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "flash",
+   "ambiente": "interior"
+  },
+  {
+   "text": "and you hand it in with a calm smile.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 29,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "aula",
+      "hora": "dia",
+      "objeto": "papel",
+      "mood": "happy",
+      "label": "40 seconds"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "flash",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Perfect score. Sixteen hundred out of sixteen hundred,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 30,
+    "respaldo": {
+     "scene": "big_text",
+     "params": {
+      "text": "1600",
+      "label": "perfect SAT",
+      "color": "#22c55e",
+      "lugar": "aula"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "and the proctor checks the machine twice, just to be sure.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 31,
+    "respaldo": {
+     "scene": "big_text",
+     "params": {
+      "text": "1600",
+      "label": "perfect SAT",
+      "color": "#22c55e",
+      "lugar": "aula"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Exams are boring now, so you try something with real stakes.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 32,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "search",
+      "search": {
+       "query": "stock market today",
+       "results": [
+        "Dow up 1.2%",
+        "Tech rally",
+        "Oil dips"
+       ]
+      }
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You open a trading app and look at the market.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 33,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "search",
+      "search": {
+       "query": "stock market today",
+       "results": [
+        "Dow up 1.2%",
+        "Tech rally",
+        "Oil dips"
+       ]
+      }
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "To you, the market reads like a weather forecast. Rain here,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 34,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "oficina",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "nube",
+        "pos": "arriba_izquierda",
+        "tamano": "mediano",
+        "anim": "flotar"
+       },
+       {
+        "pieza": "sol",
+        "pos": "arriba_derecha",
+        "tamano": "mediano",
+        "anim": "girar"
+       }
+      ],
+      "label": "stock chart",
+      "persona": "medio",
+      "mood": "happy"
+     }
+    }
+   },
+   "camera": "pan_right",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "sunshine there, and a storm coming at two o'clock.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 35,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "oficina",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "nube",
+        "pos": "arriba_izquierda",
+        "tamano": "mediano",
+        "anim": "flotar"
+       },
+       {
+        "pieza": "sol",
+        "pos": "arriba_derecha",
+        "tamano": "mediano",
+        "anim": "girar"
+       }
+      ],
+      "label": "stock chart",
+      "persona": "medio",
+      "mood": "happy"
+     }
+    }
+   },
+   "camera": "pan_right",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You put in a thousand dollars. By lunch, it's ten thousand.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 36,
+    "respaldo": {
+     "scene": "money",
+     "params": {
+      "amount": "$100,000",
+      "label": "in one afternoon",
+      "rain": true,
+      "stack": true
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "By dinner, it's a hundred thousand dollars.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 37,
+    "respaldo": {
+     "scene": "money",
+     "params": {
+      "amount": "$100,000",
+      "label": "in one afternoon",
+      "rain": true,
+      "stack": true
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Not one trade goes wrong. Not even a little.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 38,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "oficina",
+      "hora": "atardecer",
+      "objeto": "movil",
+      "mood": "worried"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "And in the real world, that is exactly what looks suspicious.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 39,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "oficina",
+      "hora": "atardecer",
+      "objeto": "movil",
+      "mood": "worried"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "The SEC, the agency that polices Wall Street,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 40,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "notification",
+      "notification": {
+       "time": "6:02",
+       "date": "Tuesday",
+       "notifications": [
+        {
+         "app": "Broker",
+         "title": "SEC ALERT",
+         "text": "Account under review",
+         "alert": true
+        }
+       ]
+      }
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "red",
+   "ambiente": "interior"
+  },
+  {
+   "text": "notices a perfect streak that no human has ever pulled off.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 41,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "notification",
+      "notification": {
+       "time": "6:02",
+       "date": "Tuesday",
+       "notifications": [
+        {
+         "app": "Broker",
+         "title": "SEC ALERT",
+         "text": "Account under review",
+         "alert": true
+        }
+       ]
+      }
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "red",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You sigh, close the app, and decide to use your brain for something nobler.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 42,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "salon",
+      "hora": "noche",
+      "objeto": "libro",
+      "mood": "neutral"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Something that actually helps people.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 43,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "salon",
+      "hora": "noche",
+      "objeto": "libro",
+      "mood": "neutral"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "So you open a blank notebook and start writing. Within one night,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 44,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "salon",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "virus",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "temblar"
+       },
+       {
+        "pieza": "pastilla",
+        "pos": "izquierda",
+        "tamano": "mediano",
+        "anim": "girar"
+       }
+      ],
+      "persona": "medio",
+      "objeto": "papel",
+      "mood": "happy"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "noche"
+  },
+  {
+   "text": "you've solved a disease doctors have fought for decades.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 45,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "salon",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "virus",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "temblar"
+       },
+       {
+        "pieza": "pastilla",
+        "pos": "izquierda",
+        "tamano": "mediano",
+        "anim": "girar"
+       }
+      ],
+      "persona": "medio",
+      "objeto": "papel",
+      "mood": "happy"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "noche"
+  },
+  {
+   "text": "The math fills three hundred pages. Every line is clean,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 46,
+    "respaldo": {
+     "scene": "document",
+     "params": {
+      "title": "The Cure",
+      "lines": [
+       "Step 1: proof",
+       "Step 2: protein",
+       "Step 3: dosage",
+       "Step 4: trials",
+       "Step 5: cured"
+      ],
+      "highlight": 4
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "and every step leads straight to a working cure.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 47,
+    "respaldo": {
+     "scene": "document",
+     "params": {
+      "title": "The Cure",
+      "lines": [
+       "Step 1: proof",
+       "Step 2: protein",
+       "Step 3: dosage",
+       "Step 4: trials",
+       "Step 5: cured"
+      ],
+      "highlight": 4
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You email it to the biggest medical journals in the country,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 48,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "noche",
+      "objeto": "movil",
+      "mood": "happy"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "noche"
+  },
+  {
+   "text": "then lie back, sure that tomorrow the whole world will know.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 49,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "noche",
+      "objeto": "movil",
+      "mood": "happy"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "noche"
+  },
+  {
+   "text": "The replies come fast. Rejected. Rejected. Rejected.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 50,
+    "respaldo": {
+     "scene": "document",
+     "params": {
+      "title": "Journal Review",
+      "lines": [
+       "Paper received",
+       "Math: unverifiable",
+       "Reviewers tried: 40",
+       "Result: unable",
+       "Decision: reject"
+      ],
+      "highlight": 1,
+      "stamp": "NO REVIEWER QUALIFIED"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "red",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Not because you're wrong, but because nobody can prove you're right.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 51,
+    "respaldo": {
+     "scene": "document",
+     "params": {
+      "title": "Journal Review",
+      "lines": [
+       "Paper received",
+       "Math: unverifiable",
+       "Reviewers tried: 40",
+       "Result: unable",
+       "Decision: reject"
+      ],
+      "highlight": 1,
+      "stamp": "NO REVIEWER QUALIFIED"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "red",
+   "ambiente": "interior"
+  },
+  {
+   "text": "A real expert would need decades just to read your proof.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 52,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "hospital",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "calavera",
+        "pos": "derecha",
+        "tamano": "pequeno",
+        "anim": "temblar"
+       },
+       {
+        "pieza": "reloj_arena",
+        "pos": "izquierda",
+        "tamano": "mediano",
+        "anim": "girar"
+       }
+      ],
+      "persona": "medio",
+      "mood": "sad"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "hospital"
+  },
+  {
+   "text": "And a cure nobody can check is a cure nobody will use.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 53,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "hospital",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "calavera",
+        "pos": "derecha",
+        "tamano": "pequeno",
+        "anim": "temblar"
+       },
+       {
+        "pieza": "reloj_arena",
+        "pos": "izquierda",
+        "tamano": "mediano",
+        "anim": "girar"
+       }
+      ],
+      "persona": "medio",
+      "mood": "sad"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "hospital"
+  },
+  {
+   "text": "You slump onto the couch, and a strange sensation hits your stomach.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 54,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dudar",
+      "lugar": "salon",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "fade",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Not sadness. Something hollow. Something hungry.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 55,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dudar",
+      "lugar": "salon",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "fade",
+   "ambiente": "interior"
+  },
+  {
+   "capitulo": "Chapter 3 · Body Limits",
+   "text": "That hunger is the first hint of the real cost,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 56,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "salon",
+      "hora": "noche",
+      "plano": "entero",
+      "highlight": "stomach",
+      "mood": "worried"
+     }
+    }
+   },
+   "camera": "tilt_down",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "and it comes straight from the three pounds inside your skull.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 57,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "salon",
+      "hora": "noche",
+      "plano": "entero",
+      "highlight": "stomach",
+      "mood": "worried"
+     }
+    }
+   },
+   "camera": "tilt_down",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Your brain is only about two percent of your body weight.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 58,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "centro",
+        "tamano": "mediano",
+        "anim": "latir"
+       },
+       {
+        "pieza": "mano",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "acercarse"
+       }
+      ],
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "Small enough to hold in two hands.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 59,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "centro",
+        "tamano": "mediano",
+        "anim": "latir"
+       },
+       {
+        "pieza": "mano",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "acercarse"
+       }
+      ],
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "But it burns roughly twenty percent of all the energy your body uses.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 60,
+    "respaldo": {
+     "scene": "big_text",
+     "params": {
+      "text": "20% energy",
+      "label": "from a 2% organ",
+      "color": "#f97316",
+      "lugar": "salon"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "One fifth of your fuel, for one small organ.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 61,
+    "respaldo": {
+     "scene": "big_text",
+     "params": {
+      "text": "20% energy",
+      "label": "from a 2% organ",
+      "color": "#f97316",
+      "lugar": "salon"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "That works out to around twenty watts.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 62,
+    "respaldo": {
+     "scene": "big_text",
+     "params": {
+      "text": "20 WATTS",
+      "label": "a dim light bulb",
+      "color": "#eab308",
+      "lugar": "salon"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "About as much power as a dim light bulb glowing in your head.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 63,
+    "respaldo": {
+     "scene": "big_text",
+     "params": {
+      "text": "20 WATTS",
+      "label": "a dim light bulb",
+      "color": "#eab308",
+      "lugar": "salon"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "And that's a normal brain, doing normal things,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 64,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "bombilla",
+        "pos": "arriba",
+        "tamano": "grande",
+        "anim": "latir"
+       }
+      ],
+      "label": "dim glow",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "like remembering your locker combination and wondering what's for lunch.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 65,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "bombilla",
+        "pos": "arriba",
+        "tamano": "grande",
+        "anim": "latir"
+       }
+      ],
+      "label": "dim glow",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "Your new brain is nothing like that. It never stops running at full speed,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 66,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "salon",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "arriba",
+        "tamano": "grande",
+        "anim": "latir"
+       },
+       {
+        "pieza": "rayo",
+        "pos": "arriba_derecha",
+        "tamano": "mediano",
+        "anim": "temblar"
+       }
+      ],
+      "persona": "medio",
+      "mood": "worried",
+      "label": "glowing circuits"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "calculating every sound, every shadow, every flicker.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 67,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "salon",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "arriba",
+        "tamano": "grande",
+        "anim": "latir"
+       },
+       {
+        "pieza": "rayo",
+        "pos": "arriba_derecha",
+        "tamano": "mediano",
+        "anim": "temblar"
+       }
+      ],
+      "persona": "medio",
+      "mood": "worried",
+      "label": "glowing circuits"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "An infinite brain would be starving all the time.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 68,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "latido",
+      "lugar": "salon",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Not hungry like after a workout. Hungry like a furnace running out of coal.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 69,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "latido",
+      "lugar": "salon",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Your hands shake. Your head spins.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 70,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "marearse",
+      "lugar": "salon",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Your body is begging for sugar, and your genius brain knows it.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 71,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "marearse",
+      "lugar": "salon",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "So you race to the kitchen at midnight and make a sandwich.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 72,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "comer",
+      "objeto": "hamburguesa",
+      "lugar": "cocina",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Then another. Then you stop counting.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 73,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "comer",
+      "objeto": "hamburguesa",
+      "lugar": "cocina",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You eat like a linebacker. Whole pizzas, a pot of pasta,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 74,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "cocina",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "pizza",
+        "pos": "izquierda",
+        "tamano": "grande",
+        "anim": "crecer"
+       },
+       {
+        "pieza": "hamburguesa",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "crecer"
+       }
+      ],
+      "persona": "medio",
+      "mood": "shocked"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "an entire tray of chicken, and still your stomach growls.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 75,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "cocina",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "pizza",
+        "pos": "izquierda",
+        "tamano": "grande",
+        "anim": "crecer"
+       },
+       {
+        "pieza": "hamburguesa",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "crecer"
+       }
+      ],
+      "persona": "medio",
+      "mood": "shocked"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Next to your plate, a glowing brain sits beside a lonely sandwich,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 76,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "cocina",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "izquierda",
+        "tamano": "grande",
+        "anim": "latir"
+       },
+       {
+        "pieza": "hamburguesa",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "temblar"
+       }
+      ],
+      "persona": "no",
+      "label": "brain fuel"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "as if your thoughts were literally eating you alive.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 77,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "cocina",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "izquierda",
+        "tamano": "grande",
+        "anim": "latir"
+       },
+       {
+        "pieza": "hamburguesa",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "temblar"
+       }
+      ],
+      "persona": "no",
+      "label": "brain fuel"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You wake up the next morning, still chewing in your dreams.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 78,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dormir",
+      "lugar": "dormitorio",
+      "hora": "dia"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "fade",
+   "ambiente": "pajaros"
+  },
+  {
+   "text": "And that's when you realize the real problem isn't hunger.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 79,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dormir",
+      "lugar": "dormitorio",
+      "hora": "dia"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "fade",
+   "ambiente": "pajaros"
+  },
+  {
+   "capitulo": "Chapter 4 · The Cost",
+   "text": "The real problem is that nothing surprises you anymore.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 80,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dudar",
+      "lugar": "dormitorio",
+      "hora": "dia"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "And a brain that's never surprised is a brain that's never entertained.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 81,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dudar",
+      "lugar": "dormitorio",
+      "hora": "dia"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You put on your favorite movie. Within the very first frame,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 82,
+    "respaldo": {
+     "scene": "tv",
+     "params": {
+      "hora": "dia",
+      "text": "MOVIE\nFrame 1\nYou know the end"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "you already know the ending, the twist, and the last line.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 83,
+    "respaldo": {
+     "scene": "tv",
+     "params": {
+      "hora": "dia",
+      "text": "MOVIE\nFrame 1\nYou know the end"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Spoilers aren't something other people do to you anymore.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 84,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "salon",
+      "hora": "atardecer",
+      "objeto": "libro",
+      "mood": "sad"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Your own mind does it, for every show, every book, every song.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 85,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "salon",
+      "hora": "atardecer",
+      "objeto": "libro",
+      "mood": "sad"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You try chess, the ultimate thinking game.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 86,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "salon",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "trofeo",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "flotar"
+       }
+      ],
+      "label": "Checkmate in 0 moves",
+      "persona": "medio",
+      "mood": "sad"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "But every game is over before the first piece moves, because you see all the moves.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 87,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "salon",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "trofeo",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "flotar"
+       }
+      ],
+      "label": "Checkmate in 0 moves",
+      "persona": "medio",
+      "mood": "sad"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "Next, you go to a comedy club. The comedian takes a breath,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 88,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "ciudad",
+      "hora": "noche",
+      "mood": "neutral",
+      "label": "Comedy Night"
+     }
+    }
+   },
+   "camera": "pan_left",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "and you already know the punchline.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 89,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "ciudad",
+      "hora": "noche",
+      "mood": "neutral",
+      "label": "Comedy Night"
+     }
+    }
+   },
+   "camera": "pan_left",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "The whole crowd bursts out laughing. You sit there with a blank face,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 90,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "reir",
+      "lugar": "ciudad",
+      "hora": "noche",
+      "label": "everyone but you"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "because jokes aren't funny when you saw them coming.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 91,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "reir",
+      "lugar": "ciudad",
+      "hora": "noche",
+      "label": "everyone but you"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "That night, you meet Jake and your friends at a pizza place.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 92,
+    "respaldo": {
+     "scene": "group",
+     "params": {
+      "count": 3,
+      "hora": "noche",
+      "lugar": "ciudad",
+      "mood": "happy",
+      "people": [
+       "amigo"
+      ]
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "You're excited, because you've missed them all week.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 93,
+    "respaldo": {
+     "scene": "group",
+     "params": {
+      "count": 3,
+      "hora": "noche",
+      "lugar": "ciudad",
+      "mood": "happy",
+      "people": [
+       "amigo"
+      ]
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "But their conversation moves like slow motion.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 94,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "ciudad",
+      "hora": "noche",
+      "who": "amigo",
+      "mood": "neutral",
+      "label": "slow motion"
+     }
+    },
+    "who": "amigo"
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "By the time Jake finishes a sentence, you finished it three minutes ago.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 95,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "ciudad",
+      "hora": "noche",
+      "who": "amigo",
+      "mood": "neutral",
+      "label": "slow motion"
+     }
+    },
+    "who": "amigo"
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "You start finishing their sentences. At first it's a little funny.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 96,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "sorpresa",
+      "lugar": "ciudad",
+      "hora": "noche",
+      "who": "amigo"
+     }
+    },
+    "who": "amigo"
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "Then it's annoying. Then it's a little creepy.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 97,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "sorpresa",
+      "lugar": "ciudad",
+      "hora": "noche",
+      "who": "amigo"
+     }
+    },
+    "who": "amigo"
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "The invites slow down. A birthday you didn't hear about.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 98,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "chat",
+      "chat": {
+       "contact": "The Squad",
+       "status": "last seen 3 weeks ago",
+       "messages": [
+        {
+         "from": "them",
+         "text": "Road trip Friday!"
+        },
+        {
+         "from": "them",
+         "text": "Don't tell him",
+         "alert": true
+        }
+       ]
+      }
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "A road trip they planned without you. A group chat gone silent.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 99,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "chat",
+      "chat": {
+       "contact": "The Squad",
+       "status": "last seen 3 weeks ago",
+       "messages": [
+        {
+         "from": "them",
+         "text": "Road trip Friday!"
+        },
+        {
+         "from": "them",
+         "text": "Don't tell him",
+         "alert": true
+        }
+       ]
+      }
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You watch your friends walk away down the street,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 100,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "reir",
+      "lugar": "calle",
+      "hora": "atardecer",
+      "who": "protagonista"
+     }
+    },
+    "who": "protagonista"
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "laughing together at something you'll never find funny again.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 101,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "reir",
+      "lugar": "calle",
+      "hora": "atardecer",
+      "who": "protagonista"
+     }
+    },
+    "who": "protagonista"
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "You sit alone on a curb, and your perfect brain does the math.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 102,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "llorar",
+      "lugar": "calle",
+      "hora": "atardecer"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "Every possible friendship, every possible outcome. All of them lonely.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 103,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "llorar",
+      "lugar": "calle",
+      "hora": "atardecer"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "But loneliness isn't your biggest problem. Because somewhere in a quiet office,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 104,
+    "respaldo": {
+     "scene": "document",
+     "params": {
+      "title": "CLASSIFIED",
+      "lines": [
+       "Subject: You",
+       "1600 SAT in 40 sec",
+       "Perfect trades",
+       "Cure: unverifiable",
+       "Threat level: high"
+      ],
+      "highlight": 4,
+      "stamp": "URGENT"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "red",
+   "ambiente": "interior"
+  },
+  {
+   "text": "a very serious person just read your name on a report.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 105,
+    "respaldo": {
+     "scene": "document",
+     "params": {
+      "title": "CLASSIFIED",
+      "lines": [
+       "Subject: You",
+       "1600 SAT in 40 sec",
+       "Perfect trades",
+       "Cure: unverifiable",
+       "Threat level: high"
+      ],
+      "highlight": 4,
+      "stamp": "URGENT"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "red",
+   "ambiente": "interior"
+  },
+  {
+   "text": "The report is simple. One person who can beat every market,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 106,
+    "respaldo": {
+     "scene": "newspaper",
+     "params": {
+      "style": "web",
+      "headline": "Teen genius flags federal alarms",
+      "kicker": "Daily Wire",
+      "date": "Thursday"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "break every code, and outthink every expert in the building.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 107,
+    "respaldo": {
+     "scene": "newspaper",
+     "params": {
+      "style": "web",
+      "headline": "Teen genius flags federal alarms",
+      "kicker": "Daily Wire",
+      "date": "Thursday"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "capitulo": "Chapter 5 · The Hunt",
+   "text": "That night, the first black SUV rolls up your street and parks under a flickering streetlight.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 108,
+    "respaldo": {
+     "scene": "city_street",
+     "params": {
+      "car": true,
+      "fog": true,
+      "rain": false
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "red",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "Then a second one. Then a third.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 109,
+    "respaldo": {
+     "scene": "city_street",
+     "params": {
+      "car": true,
+      "fog": true,
+      "rain": false
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "red",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "You see them through the window. Black SUVs, tinted glass,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 110,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "calle",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "coche_rojo",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "entrar_der"
+       }
+      ],
+      "label": "black SUV",
+      "persona": "medio",
+      "mood": "shocked"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "engines running. And you already know how many people are inside each one.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 111,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "calle",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "coche_rojo",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "entrar_der"
+       }
+      ],
+      "label": "black SUV",
+      "persona": "medio",
+      "mood": "shocked"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "Then comes a knock. Slow. Polite. Three taps.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 112,
+    "respaldo": {
+     "scene": "front_door",
+     "params": {
+      "knock_at": [
+       1,
+       2,
+       3
+      ],
+      "shadow": true,
+      "peephole_glow": true
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You walk to the door and look at the light seeping beneath it.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 113,
+    "respaldo": {
+     "scene": "front_door",
+     "params": {
+      "knock_at": [
+       1,
+       2,
+       3
+      ],
+      "shadow": true,
+      "peephole_glow": true
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "A man in a suit stands on your porch. He smiles,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 114,
+    "respaldo": {
+     "scene": "silhouette",
+     "params": {
+      "color": "#1e293b",
+      "eyes": false,
+      "hood": false
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "noche"
+  },
+  {
+   "text": "and he says he has an offer you cannot refuse.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 115,
+    "respaldo": {
+     "scene": "silhouette",
+     "params": {
+      "color": "#1e293b",
+      "eyes": false,
+      "hood": false
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "noche"
+  },
+  {
+   "text": "Work for us, he says. Stay in a secure building with a lab,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 116,
+    "respaldo": {
+     "scene": "doctor",
+     "params": {
+      "who": "agente",
+      "say": "Work for us. Forever.",
+      "mood": "neutral",
+      "hora": "noche",
+      "label": "The offer"
+     }
+    },
+    "who": "agente"
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "a bed, and guards. Never see another sunrise on your own.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 117,
+    "respaldo": {
+     "scene": "doctor",
+     "params": {
+      "who": "agente",
+      "say": "Work for us. Forever.",
+      "mood": "neutral",
+      "hora": "noche",
+      "label": "The offer"
+     }
+    },
+    "who": "agente"
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "You do the math in half a second. In every version,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 118,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dudar",
+      "lugar": "salon",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "the offer isn't a job. It's a cage with excellent Wi-Fi.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 119,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dudar",
+      "lugar": "salon",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "So you slip out the back window, hop the fence,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 120,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "correr",
+      "lugar": "calle",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "whip",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "and run, knowing that every second counts.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 121,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "correr",
+      "lugar": "calle",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "whip",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "You predict every camera on every street corner. Left at the pharmacy,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 122,
+    "respaldo": {
+     "scene": "city_street",
+     "params": {
+      "car": false,
+      "figure": true,
+      "fog": true,
+      "hood": true
+     }
+    }
+   },
+   "camera": "pan_right",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "hat down at the bank, under the bridge by the river.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 123,
+    "respaldo": {
+     "scene": "city_street",
+     "params": {
+      "car": false,
+      "figure": true,
+      "fog": true,
+      "hood": true
+     }
+    }
+   },
+   "camera": "pan_right",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "For one night, you're a ghost. Not because you're fast,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 124,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "calle",
+      "hora": "noche",
+      "plano": "entero",
+      "mood": "worried",
+      "arms": "cross"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "but because you know where every pair of eyes will look.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 125,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "calle",
+      "hora": "noche",
+      "plano": "entero",
+      "mood": "worried",
+      "arms": "cross"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "But a ghost still has to eat. Your brain is starving again,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 126,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "desmayarse",
+      "lugar": "calle",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "and every step makes the hunger louder.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 127,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "desmayarse",
+      "lugar": "calle",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "shake",
+   "transition": "cut",
+   "ambiente": "ciudad"
+  },
+  {
+   "text": "You stagger into an empty alley, lean against the wall,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 128,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "calle",
+      "hora": "noche",
+      "plano": "entero",
+      "highlight": "stomach",
+      "mood": "sad"
+     }
+    }
+   },
+   "camera": "tilt_down",
+   "transition": "cut",
+   "ambiente": "noche"
+  },
+  {
+   "text": "and realize something awful. Your body can't keep up with your mind.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 129,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "calle",
+      "hora": "noche",
+      "plano": "entero",
+      "highlight": "stomach",
+      "mood": "sad"
+     }
+    }
+   },
+   "camera": "tilt_down",
+   "transition": "cut",
+   "ambiente": "noche"
+  },
+  {
+   "text": "A thinking machine with no limits is trapped inside a body that has plenty.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 130,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "arriba",
+        "tamano": "grande",
+        "anim": "latir"
+       },
+       {
+        "pieza": "corazon",
+        "pos": "centro",
+        "tamano": "mediano",
+        "anim": "temblar"
+       }
+      ],
+      "persona": "no",
+      "label": "mind vs body"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "And that gap is where this whole gift breaks.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 131,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "arriba",
+        "tamano": "grande",
+        "anim": "latir"
+       },
+       {
+        "pieza": "corazon",
+        "pos": "centro",
+        "tamano": "mediano",
+        "anim": "temblar"
+       }
+      ],
+      "persona": "no",
+      "label": "mind vs body"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "You climb a fire escape, higher and higher,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 132,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "ciudad",
+      "hora": "noche",
+      "plano": "entero",
+      "mood": "worried",
+      "arms": "up"
+     }
+    }
+   },
+   "camera": "tilt_up",
+   "transition": "cut",
+   "ambiente": "viento"
+  },
+  {
+   "text": "until the sirens turn into tiny dots of light far below.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 133,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "ciudad",
+      "hora": "noche",
+      "plano": "entero",
+      "mood": "worried",
+      "arms": "up"
+     }
+    }
+   },
+   "camera": "tilt_up",
+   "transition": "cut",
+   "ambiente": "viento"
+  },
+  {
+   "capitulo": "Chapter 6 · Everything",
+   "text": "At the top, the city spreads out like a circuit board.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 134,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "correr",
+      "lugar": "ciudad",
+      "hora": "noche",
+      "who": "protagonista"
+     }
+    },
+    "who": "protagonista"
+   },
+   "camera": "pull_out",
+   "transition": "fade",
+   "ambiente": "viento"
+  },
+  {
+   "text": "Alone on a rooftop at night, you finally stop running.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 135,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "correr",
+      "lugar": "ciudad",
+      "hora": "noche",
+      "who": "protagonista"
+     }
+    },
+    "who": "protagonista"
+   },
+   "camera": "pull_out",
+   "transition": "fade",
+   "ambiente": "viento"
+  },
+  {
+   "text": "You look up at the stars, and for the first time all week,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 136,
+    "respaldo": {
+     "scene": "space",
+     "params": {
+      "object": "planet",
+      "color": "#6366f1",
+      "ring": true
+     }
+    }
+   },
+   "camera": "tilt_up",
+   "transition": "fade",
+   "ambiente": "espacio"
+  },
+  {
+   "text": "your brain doesn't calculate anything. It just opens.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 137,
+    "respaldo": {
+     "scene": "space",
+     "params": {
+      "object": "planet",
+      "color": "#6366f1",
+      "ring": true
+     }
+    }
+   },
+   "camera": "tilt_up",
+   "transition": "fade",
+   "ambiente": "espacio"
+  },
+  {
+   "text": "Why the universe exists. How it began.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 138,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "espacio",
+      "piezas": [
+       {
+        "pieza": "estrella",
+        "pos": "arriba_izquierda",
+        "tamano": "mediano",
+        "anim": "girar"
+       },
+       {
+        "pieza": "planeta",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "flotar"
+       }
+      ],
+      "persona": "medio",
+      "mood": "shocked"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "flash",
+   "ambiente": "espacio"
+  },
+  {
+   "text": "Why anything is here at all instead of nothing. The answers pour in like light.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 139,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "espacio",
+      "piezas": [
+       {
+        "pieza": "estrella",
+        "pos": "arriba_izquierda",
+        "tamano": "mediano",
+        "anim": "girar"
+       },
+       {
+        "pieza": "planeta",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "flotar"
+       }
+      ],
+      "persona": "medio",
+      "mood": "shocked"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "flash",
+   "ambiente": "espacio"
+  },
+  {
+   "text": "You see how galaxies are born, how stars die,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 140,
+    "respaldo": {
+     "scene": "space",
+     "params": {
+      "object": "blackhole",
+      "color": "#0ea5e9",
+      "ring": false
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "espacio"
+  },
+  {
+   "text": "and how the whole universe will quietly come to an end.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 141,
+    "respaldo": {
+     "scene": "space",
+     "params": {
+      "object": "blackhole",
+      "color": "#0ea5e9",
+      "ring": false
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "espacio"
+  },
+  {
+   "text": "And you see something else. The reason it all matters,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 142,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "flotar_espacio",
+      "lugar": "espacio",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "flash",
+   "ambiente": "espacio"
+  },
+  {
+   "text": "the one thing the numbers never told you before tonight.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 143,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "flotar_espacio",
+      "lugar": "espacio",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "flash",
+   "ambiente": "espacio"
+  },
+  {
+   "text": "You understand everything. And with all that knowledge,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 144,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "idea",
+      "lugar": "espacio",
+      "hora": "noche",
+      "label": "forget"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "flash",
+   "ambiente": "espacio"
+  },
+  {
+   "text": "the very next thing your perfect brain decides is to make itself forget.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 145,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "idea",
+      "lugar": "espacio",
+      "hora": "noche",
+      "label": "forget"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "flash",
+   "ambiente": "espacio"
+  },
+  {
+   "text": "Because a mind that knows everything has nothing left to want,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 146,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "ciudad",
+      "hora": "noche",
+      "mood": "sad",
+      "plano": "medio"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "viento"
+  },
+  {
+   "text": "and a mind with nothing to want has nothing left to love.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 147,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "ciudad",
+      "hora": "noche",
+      "mood": "sad",
+      "plano": "medio"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "viento"
+  },
+  {
+   "text": "The universe goes quiet. The equations fade.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 148,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "vista_nublada",
+      "lugar": "ciudad",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "black",
+   "ambiente": "viento"
+  },
+  {
+   "text": "The city lights blur and slide away like a dream ending.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 149,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "vista_nublada",
+      "lugar": "ciudad",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "black",
+   "ambiente": "viento"
+  },
+  {
+   "text": "Cut to the next morning. You wake up normal, confused,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 150,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "latido",
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "who": "protagonista"
+     }
+    },
+    "who": "protagonista"
+   },
+   "camera": "static",
+   "transition": "flash",
+   "ambiente": "pajaros"
+  },
+  {
+   "text": "with a tired brain and a heart that feels strangely light.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 151,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "latido",
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "who": "protagonista"
+     }
+    },
+    "who": "protagonista"
+   },
+   "camera": "static",
+   "transition": "flash",
+   "ambiente": "pajaros"
+  },
+  {
+   "text": "On your nightstand sits a yellow sticky note,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 152,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "carta",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "crecer"
+       }
+      ],
+      "label": "Don't",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "written in your own handwriting. It has exactly one word on it.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 153,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "dormitorio",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "carta",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "crecer"
+       }
+      ],
+      "label": "Don't",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "'Don't.' Don't what? You'll never know.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 154,
+    "respaldo": {
+     "scene": "quote",
+     "params": {
+      "author": "You, in your own handwriting",
+      "text": "Don't."
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "And that might be the smartest thing your perfect brain ever did for you.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 155,
+    "respaldo": {
+     "scene": "quote",
+     "params": {
+      "author": "You, in your own handwriting",
+      "text": "Don't."
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "interior"
+  },
+  {
+   "text": "So here's the bonus fact from our Body Limits series.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 156,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "izquierda",
+        "tamano": "grande",
+        "anim": "latir"
+       },
+       {
+        "pieza": "bombilla",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "latir"
+       }
+      ],
+      "label": "20 watts",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "Your brain uses about twenty watts, and it's already the most expensive organ you own.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 157,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "cerebro",
+        "pos": "izquierda",
+        "tamano": "grande",
+        "anim": "latir"
+       },
+       {
+        "pieza": "bombilla",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "latir"
+       }
+      ],
+      "label": "20 watts",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "pull_out",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "Every thought you have right now is quietly paid for with sugar,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 158,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dormir",
+      "lugar": "dormitorio",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "noche"
+  },
+  {
+   "text": "oxygen, and sleep. Enough sleep and you stay sharp. Skip it and you pay.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 159,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dormir",
+      "lugar": "dormitorio",
+      "hora": "noche"
+     }
+    }
+   },
+   "camera": "static",
+   "transition": "cut",
+   "ambiente": "noche"
+  },
+  {
+   "text": "So now it's your turn. Infinite IQ but completely alone,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 160,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "senal_trafico",
+        "pos": "izquierda",
+        "tamano": "grande",
+        "anim": "entrar_izq"
+       },
+       {
+        "pieza": "senal_trafico",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "entrar_der"
+       }
+      ],
+      "label": "A or B?",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "or a normal brain with your friends? A or B, tell me below.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 161,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "senal_trafico",
+        "pos": "izquierda",
+        "tamano": "grande",
+        "anim": "entrar_izq"
+       },
+       {
+        "pieza": "senal_trafico",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "entrar_der"
+       }
+      ],
+      "label": "A or B?",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "push_in",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "If you liked this episode of Body Limits, watch the next one,",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 162,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "cama",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "temblar"
+       }
+      ],
+      "label": "BODY LIMITS",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  },
+  {
+   "text": "where we find out what happens when your body refuses to sleep.",
+   "scene": "medida",
+   "params": {
+    "archivo": "largo-42-01",
+    "plano": 163,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "cama",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "temblar"
+       }
+      ],
+      "label": "BODY LIMITS",
+      "persona": "no"
+     }
+    }
+   },
+   "camera": "slam",
+   "transition": "cut",
+   "ambiente": "ninguno"
+  }
+ ],
+ "looks": {
+  "protagonista": {
+   "genero": "hombre",
+   "edad": "joven",
+   "piel": "clara",
+   "pelo": "corto",
+   "color_pelo": "castaño",
+   "barba": "no",
+   "gafas": false,
+   "ropa": "azul"
+  },
+  "agente": {
+   "genero": "hombre",
+   "edad": "adulto",
+   "piel": "clara",
+   "pelo": "corto",
+   "color_pelo": "negro",
+   "barba": "no",
+   "gafas": true,
+   "ropa": "negro"
+  },
+  "amigo": {
+   "genero": "hombre",
+   "edad": "joven",
+   "piel": "media",
+   "pelo": "corto",
+   "color_pelo": "castaño_oscuro",
+   "barba": "no",
+   "gafas": false,
+   "ropa": "verde"
+  }
+ },
+ "cover_text": "IT STARVES YOU",
+ "comment_q": "Infinite IQ alone, or normal brain with friends? A or B?",
+ "lista": "Human Body",
+ "formato": "horizontal",
+ "question": "What would infinite intelligence really do to your brain and your life?",
+ "piezas_pendientes": [
+  "papel"
+ ],
+ "id": "largo-42-01",
+ "idea": {
+  "tipo": "pedido",
+  "premisa": "Suggested title: 'Infinite IQ: What It Does to Your Brain | Body Limits'. Second-person narration, about 80-100 seconds, built as an escalating chain where each success triggers the next problem. You wake up and the ceiling cracks look like equations you can already solve. You finish the SAT in 40 seconds with a perfect 1600. You read the stock market like a weather forecast, and your 'perfect' trades trigger an SEC alert. You write a cure for a disease, and medical journals reject it because no living scientist can check the math. A real fact for the middle beat: your brain is about 2% of your body weight but burns roughly 20% of your energy, around 20 watts, about as much as a dim light bulb. An infinite brain would be starving all the time, so you eat like a linebacker. Then the cost kicks in: movies spoil themselves after the first frame. Every chess game is over before it starts. Jokes are not funny because you see the punchline coming. Friends feel like they are talking in slow motion, and you stop getting invited. Black SUVs park outside, and a man in a suit knocks with an offer you cannot refuse. You run, predicting every camera on every street corner. Alone on a rooftop at night, you finally understand the whole universe: why it exists, how it ends, everything. Final narration closes the 'Body Limits' episode with the binary choice.",
+  "gancho": "(Second 0, stated) 'You just woke up with infinite IQ, and it's going to ruin your life by Friday.' (Seconds 2-5, sensory action) 'The alarm buzzes. Before it hits the second beep, you've already calculated the exact second the battery dies.'",
+  "giro_final": "You understand everything, and the very next thing your perfect brain decides is to make itself forget. Cut to the next morning: you wake up normal, confused, with a sticky note on your nightstand in your own handwriting. It says one word: 'Don't.' Closing line: 'Body Limits, episode next week. Infinite IQ but completely alone, or a normal brain with your friends? A or B, tell me below.' Pinned comment: 'Infinite IQ but totally alone, or normal brain with your friends? A or B?'",
+  "estilo_visual": "Bright, cheerful look for the first half, then darker visuals as the story turns. 'accion' idea (a lightbulb) on waking, with 'escena' bedroom in morning light and floating equations on the ceiling. 'composicion' showing an exam room with a smoking pencil, then a glowing brain beside a sandwich for the energy beat. 'big_text' for '1600' and '20 WATTS', with the character reacting underneath. 'money' with the counter skyrocketing, then 'phone' showing an 'SEC ALERT' notification. 'document' as a journal rejection letter with the highlighted line 'NO REVIEWER QUALIFIED' and a red stamp. 'accion' dudar and llorar during the boredom and loneliness beats, plus 'group' of friends walking away. The pursuit switches to the dark style: 'front_door' with shadows under the door, 'silhouette' of the agent, 'city_street' at night, and 'accion' correr. Climax uses 'space' with the universe unfolding around the character, then a hard cut to a bright 'escena' bedroom with a sticky note close-up. Last shot: 'composicion' with 'A' and 'B' signs and the 'BODY LIMITS' logo.",
+  "por_que_funcionara": "It mixes the two formats that are growing in the niche: an extreme what-if with a physical consequence, plus a premise that escalates shot by shot with the character living it. It also opens with a stated twist and a sensory action, which fixes the drop-off at seconds 2-10. The real energy fact (20% of your energy, 20 watts) gives the video an exclusive, shareable detail. The 'Don't' twist surprises without falling into a reflective recap. The binary choice, pinned comment, and 'Body Limits' series name are built to convert viewers into subscribers. 'Infinite IQ' in front of the title is a high-search phrase.",
+  "inspirado_en": [],
+  "piezas_nuevas": [
+   "cerebro brillante con circuitos de luz",
+   "hoja de examen SAT con lápiz humeante",
+   "gráfica de bolsa subiendo en pantalla",
+   "carta de rechazo de revista médica con sello rojo",
+   "todoterreno negro con agente de traje",
+   "nota adhesiva amarilla en la mesilla con la palabra 'Don't'",
+   "carteles A y B con logo 'BODY LIMITS'"
+  ]
+ },
+ "ganchos": [
+  {
+   "texto": "You woke up with infinite IQ.",
+   "tipo": "afirmacion_giro",
+   "puntuacion": 9,
+   "motivo": "Names the topic instantly, stated, no repeated question."
+  },
+  {
+   "texto": "Infinite IQ will ruin your life by Friday.",
+   "tipo": "amenaza",
+   "puntuacion": 8,
+   "motivo": "Threat plus topic in one line."
+  },
+  {
+   "texto": "Your brain burns twenty watts. Infinite IQ would burn more.",
+   "tipo": "dato_choque",
+   "puntuacion": 7,
+   "motivo": "Odd fact, but it's less visual."
+  },
+  {
+   "texto": "You just solved the SAT in forty seconds.",
+   "tipo": "segunda_persona",
+   "puntuacion": 8,
+   "motivo": "Concrete win, topic implied."
+  },
+  {
+   "texto": "Everyone wants a genius brain. Nobody mentions the bill.",
+   "tipo": "contradiccion",
+   "puntuacion": 7,
+   "motivo": "Contradiction hook, but it's vaguer."
+  },
+  {
+   "texto": "What if your brain never stopped getting smarter?",
+   "tipo": "que_pasaria_si",
+   "puntuacion": 5,
+   "motivo": "Question that repeats the title."
+  },
+  {
+   "texto": "Could a perfect brain survive one single week?",
+   "tipo": "reto",
+   "puntuacion": 6,
+   "motivo": "Challenge, but not very concrete."
+  },
+  {
+   "texto": "A brain that never loses wins everything. Then it loses everything.",
+   "tipo": "paradoja",
+   "puntuacion": 6,
+   "motivo": "Intriguing but too long."
+  }
+ ],
+ "analisis_gancho": {
+  "parecidos": [
+   "ConChaser: What If You Could See Everyone's Future Height?",
+   "House In Crisis: What If You Built A Horse With A Human Body!?",
+   "Our Grand Canyon Short (133.98% viewed)",
+   "Our sleep video (3.06 subs per 1,000)"
+  ],
+  "que_gancho_usan": "The winners open with an absurd, visual 'what if' that names its topic in the first second and shows the consequence. Our Grand Canyon Short held 134% with a plain stated premise. Our weaker openers were fact cards or abstract mysteries (Tunguska, Yamaguchi) that gave the viewer no sensation to feel.",
+  "funcionaria_aqui": "Yes, if the premise is stated as a finished fact ('You woke up with infinite IQ') and not repeated as a question. The topic is clear in two seconds, and the alarm clock calculation at seconds 2-5 gives a sensory action. The 'ruin your life' promise opens a loop that stays open until the 'Don't' note.",
+  "decision": "Plano 1: 'You woke up with infinite IQ.' It's a stated twist that names the topic. The sensory alarm action follows right away, and the cost is promised in plano 4.."
+ },
+ "medida_estado": "lista",
+ "tanda": "largo-42"
 }
