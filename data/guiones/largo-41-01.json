@@ -1,5 +1,5 @@
 {
-  "title": "What If Your Crush Felt Your Pain? Body What-Ifs",
+  "title": "What If Your CRUSH Could Feel Everything You Do?!",
   "description": "Would you share every feeling with your crush? YES or NO? 👇\n\nWhat if your crush could feel everything you feel? A second-person story about a shared-feeling link, from a Lego to a highway swerve.\nBonus fact: about 1 in 60 people may have mirror-touch synesthesia, where watching touch makes them feel it.\n#bodywhatifs #whatif #humanbody #crush #thecurioLab",
   "tags": [
     "what if your crush felt your pain",
@@ -38,7 +38,7 @@
       "ambiente": "interior"
     },
     {
-      "text": "You step barefoot on a Lego, and across town, a girl screams in the middle of class.",
+      "text": "You step barefoot on a Lego, and across town,",
       "scene": "accion",
       "params": {
         "tipo": "sorpresa",
@@ -51,7 +51,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "Her name is Maya. She's the girl you've been too nervous to talk to for eight months.",
+      "text": "a girl screams in the middle of class.",
+      "scene": "accion",
+      "params": {
+        "tipo": "sorpresa",
+        "lugar": "dormitorio",
+        "hora": "dia",
+        "label": "Lego!"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Her name is Maya.",
       "scene": "escena",
       "params": {
         "lugar": "aula",
@@ -66,7 +79,22 @@
       "ambiente": "interior"
     },
     {
-      "text": "She jumps up, grabs her foot, and the whole classroom turns to stare at her.",
+      "text": "She's the girl you've been too nervous to talk to for eight months.",
+      "scene": "escena",
+      "params": {
+        "lugar": "aula",
+        "hora": "dia",
+        "who": "crush",
+        "mood": "shocked",
+        "plano": "entero",
+        "arms": "up"
+      },
+      "camera": "slam",
+      "transition": "whip",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She jumps up, grabs her foot,",
       "scene": "escena",
       "params": {
         "lugar": "aula",
@@ -79,7 +107,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "Nothing touched her. No Lego, no floor. Just a stabbing pain shooting up her heel from nowhere.",
+      "text": "and the whole classroom turns to stare at her.",
+      "scene": "escena",
+      "params": {
+        "lugar": "aula",
+        "hora": "dia",
+        "plano": "sin_persona",
+        "label": "Everyone stares"
+      },
+      "camera": "pan_right",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Nothing touched her. No Lego, no floor.",
       "scene": "accion",
       "params": {
         "tipo": "dudar",
@@ -92,7 +133,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "Meanwhile, you're hopping around your kitchen, thinking it's just a normal, painful Monday morning.",
+      "text": "Just a stabbing pain shooting up her heel from nowhere.",
+      "scene": "accion",
+      "params": {
+        "tipo": "dudar",
+        "who": "crush",
+        "lugar": "aula",
+        "hora": "dia"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Meanwhile, you're hopping around your kitchen,",
       "scene": "escena",
       "params": {
         "lugar": "cocina",
@@ -106,7 +160,21 @@
       "ambiente": "interior"
     },
     {
-      "text": "So what if every feeling in your body was shared live with the person you most want to impress?",
+      "text": "thinking it's just a normal, painful Monday morning.",
+      "scene": "escena",
+      "params": {
+        "lugar": "cocina",
+        "hora": "dia",
+        "mood": "worried",
+        "plano": "entero",
+        "highlight": "legs"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Every feeling in your body,",
       "scene": "composicion",
       "params": {
         "lugar": "fondo",
@@ -133,7 +201,34 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "Stay with me, because this goes from funny to dangerous fast, and the last ten seconds will make you check your pulse.",
+      "text": "shared live with the person you most want to impress.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "corazon",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "latir"
+          },
+          {
+            "pieza": "corazon",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "latir",
+            "espejo": true
+          }
+        ],
+        "label": "Shared feelings"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Stay with me, because this goes from funny to dangerous fast,",
       "scene": "composicion",
       "params": {
         "lugar": "salon",
@@ -153,7 +248,27 @@
       "ambiente": "reloj"
     },
     {
-      "text": "First, the basics. You didn't sign up for this. You just woke up connected to her, somehow.",
+      "text": "and the last ten seconds will make you check your pulse.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "salon",
+        "hora": "dia",
+        "persona": "medio",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "reloj_arena",
+            "tamano": "grande",
+            "anim": "girar"
+          }
+        ]
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "reloj"
+    },
+    {
+      "text": "First, the basics. You didn't sign up for this.",
       "scene": "accion",
       "params": {
         "tipo": "dormir",
@@ -165,7 +280,19 @@
       "ambiente": "noche"
     },
     {
-      "text": "Your nerves send signals. Hers somehow mirror them instantly, whether she's in class, at the mall, or fast asleep.",
+      "text": "You just woke up connected to her, somehow.",
+      "scene": "accion",
+      "params": {
+        "tipo": "dormir",
+        "lugar": "dormitorio",
+        "hora": "noche"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "noche"
+    },
+    {
+      "text": "Your nerves send signals. Hers somehow mirror them instantly,",
       "scene": "composicion",
       "params": {
         "lugar": "fondo",
@@ -192,7 +319,34 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "You don't know that yet. All you know is your foot still throbs, and your toast is burning.",
+      "text": "whether she's in class, at the mall, or fast asleep.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "cerebro",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "latir"
+          },
+          {
+            "pieza": "cerebro",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "latir",
+            "espejo": true
+          }
+        ],
+        "label": "Mirrored signals"
+      },
+      "camera": "pan_right",
+      "transition": "whip",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "You don't know that yet. All you know is your foot still throbs,",
       "scene": "composicion",
       "params": {
         "lugar": "cocina",
@@ -212,7 +366,27 @@
       "ambiente": "interior"
     },
     {
-      "text": "Smoke fills the kitchen. You wave a towel at it, coughing, and your eyes start watering.",
+      "text": "and your toast is burning.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "cocina",
+        "hora": "dia",
+        "persona": "medio",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "fuego",
+            "tamano": "mediano",
+            "anim": "temblar"
+          }
+        ]
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Smoke fills the kitchen. You wave a towel at it,",
       "scene": "accion",
       "params": {
         "tipo": "llorar",
@@ -225,7 +399,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "Back at school, Maya coughs too. She rubs her eyes and looks around the hallway, totally confused.",
+      "text": "coughing, and your eyes start watering.",
+      "scene": "accion",
+      "params": {
+        "tipo": "llorar",
+        "lugar": "cocina",
+        "hora": "dia",
+        "efecto": "humo"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Across campus, Maya coughs too.",
       "scene": "escena",
       "params": {
         "lugar": "calle",
@@ -239,7 +426,47 @@
       "ambiente": "ciudad"
     },
     {
-      "text": "Strange coincidence, you think. Then lunch arrives, and a friend dares you to eat one chip.",
+      "text": "She rubs her eyes and looks around the hallway, totally confused.",
+      "scene": "escena",
+      "params": {
+        "lugar": "calle",
+        "hora": "dia",
+        "who": "crush",
+        "mood": "worried",
+        "plano": "entero"
+      },
+      "camera": "push_in",
+      "transition": "whip",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Strange coincidence, you think. Then lunch arrives,",
+      "scene": "composicion",
+      "params": {
+        "lugar": "salon",
+        "hora": "dia",
+        "persona": "medio",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "fuego",
+            "tamano": "grande",
+            "anim": "crecer"
+          },
+          {
+            "pieza": "fuego",
+            "pos": "arriba",
+            "tamano": "pequeno",
+            "anim": "temblar"
+          }
+        ]
+      },
+      "camera": "slam",
+      "transition": "fade",
+      "ambiente": "interior"
+    },
+    {
+      "text": "and a friend dares you to eat one chip.",
       "scene": "composicion",
       "params": {
         "lugar": "salon",
@@ -266,7 +493,7 @@
     },
     {
       "capitulo": "Chapter 2 · Spicy and Cold",
-      "text": "It's a Carolina Reaper chip, one of the hottest peppers on Earth, rated at more than a million heat units.",
+      "text": "It's a Carolina Reaper chip, one of the hottest peppers on Earth,",
       "scene": "big_text",
       "params": {
         "text": "1,000,000+",
@@ -279,7 +506,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "Your friend films you. Three, two, one, and you pop the whole chip in your mouth.",
+      "text": "rated at more than a million heat units.",
+      "scene": "big_text",
+      "params": {
+        "text": "1,000,000+",
+        "label": "heat units",
+        "color": "#e53935",
+        "lugar": "aula"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Your friend films you. Three, two, one,",
       "scene": "accion",
       "params": {
         "tipo": "comer",
@@ -292,7 +532,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "First, nothing. Then your tongue ignites, your ears ring, and sweat pours down your forehead.",
+      "text": "and you pop the whole chip in your mouth.",
+      "scene": "accion",
+      "params": {
+        "tipo": "comer",
+        "objeto": "chip_picante",
+        "lugar": "aula",
+        "hora": "dia"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "First, nothing. Then your tongue ignites,",
       "scene": "accion",
       "params": {
         "tipo": "saliva_hierve",
@@ -304,7 +557,19 @@
       "ambiente": "interior"
     },
     {
-      "text": "Your face turns red. Tears stream down your cheeks. You'd pay a hundred dollars for a glass of milk.",
+      "text": "your ears ring, and sweat pours down your forehead.",
+      "scene": "accion",
+      "params": {
+        "tipo": "saliva_hierve",
+        "lugar": "aula",
+        "hora": "dia"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Your face turns red. Tears stream down your cheeks.",
       "scene": "accion",
       "params": {
         "tipo": "llorar",
@@ -317,7 +582,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "Across the cafeteria, Maya takes one bite of a plain apple and suddenly starts sweating.",
+      "text": "You'd pay a hundred dollars for a glass of milk.",
+      "scene": "accion",
+      "params": {
+        "tipo": "llorar",
+        "lugar": "aula",
+        "hora": "dia",
+        "label": "Milk. NOW."
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Across the cafeteria,",
       "scene": "accion",
       "params": {
         "tipo": "comer",
@@ -331,7 +609,21 @@
       "ambiente": "interior"
     },
     {
-      "text": "Her eyes water. Her face flushes. She fans her mouth and gulps her water while her friends ask what's wrong.",
+      "text": "Maya takes one bite of a plain apple and suddenly starts sweating.",
+      "scene": "accion",
+      "params": {
+        "tipo": "comer",
+        "objeto": "manzana",
+        "who": "crush",
+        "lugar": "aula",
+        "hora": "dia"
+      },
+      "camera": "pan_left",
+      "transition": "whip",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Her eyes water. Her face flushes.",
       "scene": "accion",
       "params": {
         "tipo": "llorar",
@@ -345,7 +637,21 @@
       "ambiente": "interior"
     },
     {
-      "text": "She says, I have no idea. It feels like my mouth is on fire. And the apple is plain.",
+      "text": "She fans her mouth and gulps her water while her friends ask what's wrong.",
+      "scene": "accion",
+      "params": {
+        "tipo": "llorar",
+        "who": "crush",
+        "lugar": "aula",
+        "hora": "dia",
+        "label": "Why?!"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She says, I have no idea.",
       "scene": "composicion",
       "params": {
         "lugar": "aula",
@@ -372,7 +678,34 @@
       "ambiente": "interior"
     },
     {
-      "text": "You chug milk. The burn finally fades, and across the room, so does hers, slowly, minute by minute.",
+      "text": "It feels like my mouth is on fire. And the apple is plain.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "aula",
+        "hora": "dia",
+        "persona": "medio",
+        "who": "crush",
+        "mood": "shocked",
+        "piezas": [
+          {
+            "pieza": "manzana",
+            "pos": "izquierda",
+            "tamano": "pequeno"
+          },
+          {
+            "pieza": "fuego",
+            "pos": "arriba",
+            "tamano": "mediano",
+            "anim": "temblar"
+          }
+        ]
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "You chug milk. The burn finally fades, and across the room,",
       "scene": "accion",
       "params": {
         "tipo": "beber",
@@ -386,7 +719,21 @@
       "ambiente": "interior"
     },
     {
-      "text": "Two days in, you're starting to notice. Every time something happens to you, Maya reacts a second later.",
+      "text": "so does hers, slowly, minute by minute.",
+      "scene": "accion",
+      "params": {
+        "tipo": "beber",
+        "objeto": "vaso_agua",
+        "lugar": "aula",
+        "hora": "dia",
+        "label": "Milk"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Two days in, you're starting to notice.",
       "scene": "composicion",
       "params": {
         "lugar": "fondo",
@@ -406,7 +753,27 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "But you have no idea she's noticing too. And she's way better at connecting the dots.",
+      "text": "Every time something happens to you, Maya reacts a second later.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "medio",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "lupa",
+            "tamano": "grande",
+            "anim": "entrar_der"
+          }
+        ],
+        "label": "Pattern spotted"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "But you have no idea she's noticing too.",
       "scene": "accion",
       "params": {
         "tipo": "idea",
@@ -420,7 +787,21 @@
       "ambiente": "interior"
     },
     {
-      "text": "Next morning, 6 a.m. Your water heater breaks, and the shower hits you like a thousand tiny ice needles.",
+      "text": "And she's way better at connecting the dots.",
+      "scene": "accion",
+      "params": {
+        "tipo": "idea",
+        "who": "crush",
+        "lugar": "dormitorio",
+        "hora": "dia",
+        "label": "Connecting dots"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Next morning, 6 a.m. Your water heater breaks,",
       "scene": "composicion",
       "params": {
         "lugar": "fondo",
@@ -446,7 +827,33 @@
       "ambiente": "interior"
     },
     {
-      "text": "You gasp and shiver, teeth chattering, hugging yourself in the freezing bathroom.",
+      "text": "and the shower hits you like a thousand tiny ice needles.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "medio",
+        "mood": "shocked",
+        "piezas": [
+          {
+            "pieza": "reloj_digital",
+            "tamano": "grande",
+            "anim": "temblar"
+          },
+          {
+            "pieza": "gota",
+            "pos": "arriba",
+            "tamano": "mediano",
+            "anim": "caer"
+          }
+        ],
+        "label": "6 a.m."
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "You gasp and shiver, teeth chattering,",
       "scene": "accion",
       "params": {
         "tipo": "congelarse",
@@ -458,7 +865,19 @@
       "ambiente": "interior"
     },
     {
-      "text": "Across town, Maya is asleep under three blankets. Suddenly she bolts upright, shivering so hard her bed shakes.",
+      "text": "hugging yourself in the freezing bathroom.",
+      "scene": "accion",
+      "params": {
+        "tipo": "congelarse",
+        "lugar": "cocina",
+        "hora": "atardecer"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Across town, Maya is asleep under three blankets.",
       "scene": "accion",
       "params": {
         "tipo": "sorpresa",
@@ -472,7 +891,21 @@
       "ambiente": "interior"
     },
     {
-      "text": "She checks the window. Closed. She checks the thermostat. Seventy degrees. Her skin is covered in goosebumps.",
+      "text": "Suddenly she bolts upright, shivering so hard her bed shakes.",
+      "scene": "accion",
+      "params": {
+        "tipo": "sorpresa",
+        "who": "crush",
+        "lugar": "dormitorio",
+        "hora": "atardecer",
+        "label": "Freezing!"
+      },
+      "camera": "shake",
+      "transition": "whip",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She checks the window. Closed. She checks the thermostat.",
       "scene": "composicion",
       "params": {
         "lugar": "dormitorio",
@@ -495,7 +928,30 @@
       "ambiente": "interior"
     },
     {
-      "text": "She's not cold. Something is making her cold. And now she's starting to wonder what, or who.",
+      "text": "Seventy degrees. Her skin is covered in goosebumps.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "dormitorio",
+        "hora": "atardecer",
+        "persona": "medio",
+        "who": "crush",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "hielo",
+            "pos": "derecha",
+            "tamano": "pequeno",
+            "anim": "temblar"
+          }
+        ],
+        "label": "70°F"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She's not cold. Something is making her cold.",
       "scene": "accion",
       "params": {
         "tipo": "dudar",
@@ -508,7 +964,37 @@
       "ambiente": "interior"
     },
     {
-      "text": "She grabs her phone and does something you never see coming. She starts keeping notes.",
+      "text": "And now she's starting to wonder what, or who.",
+      "scene": "accion",
+      "params": {
+        "tipo": "dudar",
+        "who": "crush",
+        "lugar": "salon",
+        "hora": "atardecer"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She grabs her phone and does something you never see coming.",
+      "scene": "phone",
+      "params": {
+        "screen": "search",
+        "search": {
+          "query": "why do I feel things that aren't happening",
+          "results": [
+            "Phantom sensations",
+            "Mirror-touch synesthesia"
+          ]
+        }
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She starts keeping notes.",
       "scene": "phone",
       "params": {
         "screen": "search",
@@ -526,7 +1012,7 @@
     },
     {
       "capitulo": "Chapter 3 · She Knows",
-      "text": "Three days of notes. Lego. Spicy chip. Ice-cold shower. Always at the exact same moments as you.",
+      "text": "Three days of notes. Lego. Spicy chip. Ice-cold shower.",
       "scene": "document",
       "params": {
         "title": "Maya's notes",
@@ -543,7 +1029,24 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "Then her friend says one thing that changes everything: that guy ate that crazy hot chip at lunch yesterday.",
+      "text": "Always at the exact same moments as you.",
+      "scene": "document",
+      "params": {
+        "title": "Maya's notes",
+        "lines": [
+          "Lego - 7:02 a.m.",
+          "Burning mouth - lunch",
+          "Freezing - 6:00 a.m.",
+          "Always when HE does"
+        ],
+        "highlight": 3
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Then her friend says one thing that changes everything:",
       "scene": "phone",
       "params": {
         "screen": "chat",
@@ -567,7 +1070,31 @@
       "ambiente": "interior"
     },
     {
-      "text": "Your phone buzzes. It's an unknown number, and the message makes your stomach drop.",
+      "text": "that guy ate that crazy hot chip at lunch yesterday.",
+      "scene": "phone",
+      "params": {
+        "screen": "chat",
+        "chat": {
+          "contact": "Jess",
+          "status": "online",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Remember the guy who ate that hot chip?"
+            },
+            {
+              "from": "me",
+              "text": "Wait. WHEN?"
+            }
+          ]
+        }
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Your phone buzzes. It's an unknown number,",
       "scene": "phone",
       "params": {
         "screen": "notification",
@@ -589,7 +1116,29 @@
       "ambiente": "interior"
     },
     {
-      "text": "The message says, Did you just eat something SPICY?? And yes, you're holding a bottle of hot sauce.",
+      "text": "and the message makes your stomach drop.",
+      "scene": "phone",
+      "params": {
+        "screen": "notification",
+        "notification": {
+          "time": "7:41",
+          "date": "Tuesday",
+          "notifications": [
+            {
+              "app": "Messages",
+              "title": "Unknown number",
+              "text": "New message",
+              "alert": true
+            }
+          ]
+        }
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "The message says, Did you just eat something SPICY??",
       "scene": "phone",
       "params": {
         "screen": "chat",
@@ -610,7 +1159,28 @@
       "ambiente": "interior"
     },
     {
-      "text": "Your thumbs freeze. How would she know? You've never even texted her before.",
+      "text": "And yes, you're holding a bottle of hot sauce.",
+      "scene": "phone",
+      "params": {
+        "screen": "chat",
+        "chat": {
+          "contact": "Maya",
+          "status": "typing",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Did you just eat something SPICY??",
+              "alert": true
+            }
+          ]
+        }
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Your thumbs freeze. How would she know?",
       "scene": "accion",
       "params": {
         "tipo": "dudar",
@@ -622,7 +1192,19 @@
       "ambiente": "interior"
     },
     {
-      "text": "Then a second message arrives: Why does my foot hurt every time you post a video?",
+      "text": "You've never even texted her before.",
+      "scene": "accion",
+      "params": {
+        "tipo": "dudar",
+        "lugar": "salon",
+        "hora": "dia"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Then a second message arrives:",
       "scene": "phone",
       "params": {
         "screen": "chat",
@@ -648,7 +1230,33 @@
       "ambiente": "interior"
     },
     {
-      "text": "You post dance videos on weekends, stomping barefoot on hardwood floors. Every stomp lands in her heel.",
+      "text": "Why does my foot hurt every time you post a video?",
+      "scene": "phone",
+      "params": {
+        "screen": "chat",
+        "chat": {
+          "contact": "Maya",
+          "status": "typing",
+          "typing": true,
+          "messages": [
+            {
+              "from": "them",
+              "text": "Did you just eat something SPICY??"
+            },
+            {
+              "from": "them",
+              "text": "Why does my foot hurt every time you post a video?",
+              "alert": true
+            }
+          ]
+        }
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "You post dance videos on weekends,",
       "scene": "composicion",
       "params": {
         "lugar": "salon",
@@ -670,7 +1278,29 @@
       "ambiente": "interior"
     },
     {
-      "text": "You type, delete, type again. Then you panic and answer with the worst line possible: Weird. No idea.",
+      "text": "stomping barefoot on hardwood floors. Every stomp lands in her heel.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "salon",
+        "hora": "dia",
+        "persona": "entero",
+        "mood": "happy",
+        "piezas": [
+          {
+            "pieza": "ordenador",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "temblar"
+          }
+        ],
+        "label": "Dance videos"
+      },
+      "camera": "pan_left",
+      "transition": "whip",
+      "ambiente": "interior"
+    },
+    {
+      "text": "You type, delete, type again.",
       "scene": "escena",
       "params": {
         "lugar": "salon",
@@ -684,7 +1314,21 @@
       "ambiente": "interior"
     },
     {
-      "text": "She replies in seconds: I'm not mad. I'm scared. And I really need to know what's happening.",
+      "text": "Then you panic and answer with the worst line possible: Weird. No idea.",
+      "scene": "escena",
+      "params": {
+        "lugar": "salon",
+        "hora": "noche",
+        "mood": "worried",
+        "objeto": "movil",
+        "plano": "medio"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She replies in seconds: I'm not mad. I'm scared.",
       "scene": "phone",
       "params": {
         "screen": "chat",
@@ -709,7 +1353,32 @@
       "ambiente": "interior"
     },
     {
-      "text": "For the first time, you realize this isn't a prank. It's a real, impossible link, and she's trapped in it too.",
+      "text": "And I really need to know what's happening.",
+      "scene": "phone",
+      "params": {
+        "screen": "chat",
+        "chat": {
+          "contact": "Maya",
+          "status": "online",
+          "messages": [
+            {
+              "from": "me",
+              "text": "Weird. No idea."
+            },
+            {
+              "from": "them",
+              "text": "I'm not mad. I'm scared.",
+              "alert": true
+            }
+          ]
+        }
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "For the first time, you realize this isn't a prank.",
       "scene": "escena",
       "params": {
         "lugar": "calle",
@@ -723,7 +1392,21 @@
       "ambiente": "ciudad"
     },
     {
-      "text": "You meet her at the library the next day. Neither of you talks. You just pinch your own arm.",
+      "text": "It's a real, impossible link, and she's trapped in it too.",
+      "scene": "escena",
+      "params": {
+        "lugar": "calle",
+        "hora": "atardecer",
+        "mood": "shocked",
+        "plano": "entero",
+        "highlight": "head"
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "You meet her at the library the next day.",
       "scene": "group",
       "params": {
         "count": 2,
@@ -739,7 +1422,23 @@
       "ambiente": "interior"
     },
     {
-      "text": "She yelps and slaps her own arm. You both stare at each other, and the librarian shushes you.",
+      "text": "Neither of you talks. You just pinch your own arm.",
+      "scene": "group",
+      "params": {
+        "count": 2,
+        "people": [
+          "crush"
+        ],
+        "lugar": "aula",
+        "hora": "dia",
+        "mood": "worried"
+      },
+      "camera": "static",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She yelps and slaps her own arm.",
       "scene": "accion",
       "params": {
         "tipo": "sorpresa",
@@ -753,7 +1452,21 @@
       "ambiente": "interior"
     },
     {
-      "text": "Confirmed. Every pinch, every sting, every itch passes between you, with zero delay and no distance limit.",
+      "text": "You both stare at each other, and the librarian shushes you.",
+      "scene": "accion",
+      "params": {
+        "tipo": "sorpresa",
+        "who": "crush",
+        "lugar": "aula",
+        "hora": "dia",
+        "label": "Ouch!"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Confirmed. Every pinch, every sting, every itch passes between you,",
       "scene": "composicion",
       "params": {
         "lugar": "fondo",
@@ -779,7 +1492,51 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "So you make a deal: no more spicy food, no cold showers, no more silly stunts. Just normal.",
+      "text": "with zero delay and no distance limit.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "medio",
+        "mood": "shocked",
+        "piezas": [
+          {
+            "pieza": "mano",
+            "tamano": "grande",
+            "anim": "acercarse"
+          },
+          {
+            "pieza": "rayo",
+            "pos": "arriba",
+            "tamano": "pequeno",
+            "anim": "temblar"
+          }
+        ],
+        "label": "No delay. No distance."
+      },
+      "camera": "push_in",
+      "transition": "flash",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "So you make a deal: no more spicy food,",
+      "scene": "document",
+      "params": {
+        "title": "The deal",
+        "lines": [
+          "No spicy food",
+          "No cold showers",
+          "No wild stunts",
+          "Stay calm"
+        ],
+        "stamp": "AGREED",
+        "highlight": 3
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "no cold showers, no more silly stunts. Just normal.",
       "scene": "document",
       "params": {
         "title": "The deal",
@@ -798,7 +1555,7 @@
     },
     {
       "capitulo": "Chapter 4 · Hiding It",
-      "text": "Easy, right? Except your body doesn't take notes. It has stubbed toes, hiccups, and sudden sneezes.",
+      "text": "Easy, right? Except your body doesn't take notes.",
       "scene": "accion",
       "params": {
         "tipo": "gritar",
@@ -811,7 +1568,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "Day after day you try to hide it. You wrap your whole torso in bubble wrap under your hoodie.",
+      "text": "It has stubbed toes, hiccups, and sudden sneezes.",
+      "scene": "accion",
+      "params": {
+        "tipo": "gritar",
+        "lugar": "salon",
+        "hora": "dia",
+        "label": "Stubbed toe"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Day after day you try to hide it.",
       "scene": "composicion",
       "params": {
         "lugar": "dormitorio",
@@ -831,7 +1601,27 @@
       "ambiente": "interior"
     },
     {
-      "text": "You walk through the school hallway stiff like a robot, popping bubbles with every step.",
+      "text": "You wrap your whole torso in bubble wrap under your hoodie.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "dormitorio",
+        "hora": "dia",
+        "persona": "entero",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "gota",
+            "tamano": "grande",
+            "anim": "crecer"
+          }
+        ]
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "interior"
+    },
+    {
+      "text": "You walk through the campus hallway stiff like a robot,",
       "scene": "composicion",
       "params": {
         "lugar": "aula",
@@ -859,7 +1649,35 @@
       "ambiente": "interior"
     },
     {
-      "text": "She can't hear the pops, but she feels tiny taps across her ribs, like a hundred tiny fingers.",
+      "text": "popping bubbles with every step.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "aula",
+        "hora": "dia",
+        "persona": "entero",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "gota",
+            "pos": "izquierda",
+            "tamano": "mediano",
+            "anim": "temblar"
+          },
+          {
+            "pieza": "robot",
+            "pos": "derecha",
+            "tamano": "pequeno",
+            "anim": "entrar_der"
+          }
+        ],
+        "label": "Walking like a robot"
+      },
+      "camera": "pan_right",
+      "transition": "whip",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She can't hear the pops, but she feels tiny taps across her ribs,",
       "scene": "composicion",
       "params": {
         "lugar": "aula",
@@ -882,7 +1700,30 @@
       "ambiente": "interior"
     },
     {
-      "text": "You can fake a smile. You can fake being fine. But you can't fake a sneeze, or a stomachache.",
+      "text": "like a hundred tiny fingers.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "aula",
+        "hora": "dia",
+        "persona": "medio",
+        "who": "crush",
+        "mood": "shocked",
+        "piezas": [
+          {
+            "pieza": "mano",
+            "pos": "izquierda",
+            "tamano": "mediano",
+            "anim": "temblar"
+          }
+        ],
+        "label": "Tiny taps on her ribs"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "You can fake a smile. You can fake being fine.",
       "scene": "accion",
       "params": {
         "tipo": "soltar_aire",
@@ -895,7 +1736,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "You eat a plain banana. Safe. Boring. Then your stomach growls so loud the whole class hears.",
+      "text": "But you can't fake a sneeze, or a stomachache.",
+      "scene": "accion",
+      "params": {
+        "tipo": "soltar_aire",
+        "lugar": "aula",
+        "hora": "dia",
+        "label": "Achoo"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "You eat a plain banana. Safe. Boring.",
       "scene": "accion",
       "params": {
         "tipo": "comer",
@@ -908,7 +1762,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "Maya, three rooms away, presses a hand to her stomach as it growls too, totally embarrassed.",
+      "text": "Then your stomach growls so loud the whole class hears.",
+      "scene": "accion",
+      "params": {
+        "tipo": "comer",
+        "objeto": "platano",
+        "lugar": "aula",
+        "hora": "dia"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Maya, three rooms away,",
       "scene": "composicion",
       "params": {
         "lugar": "aula",
@@ -930,7 +1797,29 @@
       "ambiente": "interior"
     },
     {
-      "text": "She texts you: Eat something real. I'm starving because of you. You reply that pizza is on the way.",
+      "text": "presses a hand to her stomach as it growls too, totally embarrassed.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "aula",
+        "hora": "dia",
+        "persona": "medio",
+        "who": "crush",
+        "mood": "shocked",
+        "piezas": [
+          {
+            "pieza": "estomago",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "temblar"
+          }
+        ]
+      },
+      "camera": "push_in",
+      "transition": "whip",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She texts you: Eat something real. I'm starving because of you.",
       "scene": "phone",
       "params": {
         "screen": "chat",
@@ -954,7 +1843,31 @@
       "ambiente": "interior"
     },
     {
-      "text": "Funny, right? That's what you think too, until you notice something strange about the link itself.",
+      "text": "You reply that pizza is on the way.",
+      "scene": "phone",
+      "params": {
+        "screen": "chat",
+        "chat": {
+          "contact": "Maya",
+          "status": "online",
+          "messages": [
+            {
+              "from": "them",
+              "text": "Eat something real. I'm starving because of you."
+            },
+            {
+              "from": "me",
+              "text": "Pizza. Ordering now."
+            }
+          ]
+        }
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Funny, right? That's what you think too,",
       "scene": "big_text",
       "params": {
         "text": "STRONGER",
@@ -967,7 +1880,20 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "It's getting stronger. At first it was a Lego. Now she feels your heartbeat, your hiccups, even your mood.",
+      "text": "until you notice something strange about the link itself.",
+      "scene": "big_text",
+      "params": {
+        "text": "STRONGER",
+        "label": "the link grows",
+        "color": "#7e57c2",
+        "lugar": "fondo"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "It's getting stronger. At first it was a Lego.",
       "scene": "composicion",
       "params": {
         "lugar": "fondo",
@@ -988,7 +1914,28 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "When you're nervous, she's nervous. When you laugh alone at three a.m., she wakes up laughing too.",
+      "text": "Now she feels your heartbeat, your hiccups, even your mood.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "medio",
+        "who": "crush",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "corazon",
+            "tamano": "grande",
+            "anim": "latir"
+          }
+        ],
+        "label": "Your heartbeat"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "When you're nervous, she's nervous.",
       "scene": "accion",
       "params": {
         "tipo": "reir",
@@ -1001,7 +1948,20 @@
       "ambiente": "noche"
     },
     {
-      "text": "You're both exhausted. Dark circles, heavy eyes, and a sleep that never quite comes.",
+      "text": "When you laugh alone at three a.m., she wakes up laughing too.",
+      "scene": "accion",
+      "params": {
+        "tipo": "reir",
+        "lugar": "dormitorio",
+        "hora": "noche",
+        "label": "3 a.m."
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "noche"
+    },
+    {
+      "text": "You're both exhausted. Dark circles,",
       "scene": "composicion",
       "params": {
         "lugar": "dormitorio",
@@ -1022,7 +1982,28 @@
       "ambiente": "noche"
     },
     {
-      "text": "You decide to isolate. No gym, no sports, no sudden surprises. Just stay calm, quiet, and safe.",
+      "text": "heavy eyes, and a sleep that never quite comes.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "dormitorio",
+        "hora": "noche",
+        "persona": "medio",
+        "mood": "sad",
+        "piezas": [
+          {
+            "pieza": "cama",
+            "pos": "derecha",
+            "tamano": "grande"
+          }
+        ],
+        "label": "Dark circles"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "noche"
+    },
+    {
+      "text": "You decide to isolate. No gym, no sports,",
       "scene": "composicion",
       "params": {
         "lugar": "dormitorio",
@@ -1043,7 +2024,28 @@
       "ambiente": "interior"
     },
     {
-      "text": "But life doesn't care about your plan. Friday morning, you have gym class, and the coach announces dodgeball.",
+      "text": "no sudden surprises. Just stay calm, quiet, and safe.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "dormitorio",
+        "hora": "dia",
+        "persona": "entero",
+        "mood": "neutral",
+        "piezas": [
+          {
+            "pieza": "senal_trafico",
+            "pos": "derecha",
+            "tamano": "pequeno"
+          }
+        ],
+        "label": "Stay calm"
+      },
+      "camera": "static",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "But life doesn't care about your plan. Friday morning,",
       "scene": "escena",
       "params": {
         "lugar": "aula",
@@ -1058,7 +2060,22 @@
       "ambiente": "interior"
     },
     {
-      "text": "You try to fake sick, but the coach has seen that trick a hundred times and sends you straight to the court.",
+      "text": "your gym elective meets, and the coach announces dodgeball.",
+      "scene": "escena",
+      "params": {
+        "lugar": "aula",
+        "hora": "dia",
+        "who": "coach",
+        "mood": "happy",
+        "plano": "medio",
+        "label": "Dodgeball today!"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "You try to fake sick,",
       "scene": "accion",
       "params": {
         "tipo": "marearse",
@@ -1071,7 +2088,34 @@
       "ambiente": "interior"
     },
     {
-      "text": "Meanwhile, Maya has her driving test. She's on the highway, both hands tight on the wheel.",
+      "text": "but the coach has seen that trick a hundred times and sends you straight to the court.",
+      "scene": "accion",
+      "params": {
+        "tipo": "marearse",
+        "lugar": "aula",
+        "hora": "dia",
+        "label": "Fake sick"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Meanwhile, Maya has her driving test.",
+      "scene": "escena",
+      "params": {
+        "lugar": "coche",
+        "hora": "dia",
+        "who": "crush",
+        "mood": "worried",
+        "plano": "medio"
+      },
+      "camera": "push_in",
+      "transition": "whip",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "She's on the highway, both hands tight on the wheel.",
       "scene": "escena",
       "params": {
         "lugar": "coche",
@@ -1086,7 +2130,7 @@
     },
     {
       "capitulo": "Chapter 5 · It Gets Dangerous",
-      "text": "The whistle blows. A red ball flies straight at your face, and you don't even see it coming.",
+      "text": "The whistle blows. A red ball flies straight at your face,",
       "scene": "composicion",
       "params": {
         "lugar": "aula",
@@ -1107,7 +2151,28 @@
       "ambiente": "interior"
     },
     {
-      "text": "Smack. The ball hits you right in the nose. Your head snaps back, and the gym spins.",
+      "text": "and you don't even see it coming.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "aula",
+        "hora": "dia",
+        "persona": "medio",
+        "mood": "shocked",
+        "piezas": [
+          {
+            "pieza": "planeta",
+            "tamano": "gigante",
+            "anim": "acercarse"
+          }
+        ],
+        "efecto": "velocidad"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Smack. The ball hits you right in the nose.",
       "scene": "accion",
       "params": {
         "tipo": "choque",
@@ -1120,7 +2185,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "On the highway, Maya's head snaps back too. Her hands slip off the wheel.",
+      "text": "Your head snaps back, and the gym spins.",
+      "scene": "accion",
+      "params": {
+        "tipo": "choque",
+        "lugar": "aula",
+        "hora": "dia",
+        "label": "Dodgeball to the face"
+      },
+      "camera": "shake",
+      "transition": "red",
+      "ambiente": "interior"
+    },
+    {
+      "text": "On the highway, Maya's head snaps back too.",
       "scene": "accion",
       "params": {
         "tipo": "sorpresa",
@@ -1134,7 +2212,21 @@
       "ambiente": "ciudad"
     },
     {
-      "text": "Her car swerves across the lane. Horns blare. A truck flashes its lights as she skids toward the shoulder.",
+      "text": "Her hands slip off the wheel.",
+      "scene": "accion",
+      "params": {
+        "tipo": "sorpresa",
+        "who": "crush",
+        "lugar": "coche",
+        "hora": "dia",
+        "label": "Hands slip!"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Her car swerves across the lane. Horns blare.",
       "scene": "composicion",
       "params": {
         "lugar": "campo",
@@ -1159,7 +2251,32 @@
       "ambiente": "ciudad"
     },
     {
-      "text": "You're on the gym floor, seeing stars, completely unaware that she's fighting to keep her car on the road.",
+      "text": "A truck flashes its lights as she skids toward the shoulder.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "coche_rojo",
+            "tamano": "grande",
+            "anim": "entrar_izq"
+          },
+          {
+            "pieza": "senal_trafico",
+            "pos": "derecha",
+            "tamano": "pequeno"
+          }
+        ],
+        "efecto": "velocidad"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "You're on the gym floor, seeing stars,",
       "scene": "accion",
       "params": {
         "tipo": "desmayarse",
@@ -1172,7 +2289,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "She slams the brakes, tires screech, and the car stops inches from the guardrail.",
+      "text": "completely unaware that she's fighting to keep her car on the road.",
+      "scene": "accion",
+      "params": {
+        "tipo": "desmayarse",
+        "lugar": "aula",
+        "hora": "dia",
+        "label": "Seeing stars"
+      },
+      "camera": "tilt_down",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "She slams the brakes, tires screech,",
       "scene": "composicion",
       "params": {
         "lugar": "campo",
@@ -1193,7 +2323,28 @@
       "ambiente": "viento"
     },
     {
-      "text": "Her phone lights up: WHAT DID YOU DO. Then: Please never get hit by anything while I'm driving.",
+      "text": "and the car stops inches from the guardrail.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "dia",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "coche_rojo",
+            "pos": "centro",
+            "tamano": "mediano",
+            "anim": "acercarse"
+          }
+        ],
+        "label": "Inches from the guardrail"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "viento"
+    },
+    {
+      "text": "Her phone lights up: WHAT DID YOU DO. Then:",
       "scene": "phone",
       "params": {
         "screen": "chat",
@@ -1218,7 +2369,32 @@
       "ambiente": "interior"
     },
     {
-      "text": "You read it with a sore nose and a cold feeling in your gut. This isn't funny anymore. It's dangerous.",
+      "text": "Please never get hit by anything while I'm driving.",
+      "scene": "phone",
+      "params": {
+        "screen": "chat",
+        "chat": {
+          "contact": "Maya",
+          "status": "online",
+          "messages": [
+            {
+              "from": "them",
+              "text": "WHAT DID YOU DO.",
+              "alert": true
+            },
+            {
+              "from": "them",
+              "text": "Please never get hit while I'm driving."
+            }
+          ]
+        }
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "You read it with a sore nose and a cold feeling in your gut.",
       "scene": "escena",
       "params": {
         "lugar": "calle",
@@ -1232,7 +2408,21 @@
       "ambiente": "ciudad"
     },
     {
-      "text": "Every bump you take could hurt her. Every fall, every shock could land while she's behind the wheel.",
+      "text": "This isn't funny anymore. It's dangerous.",
+      "scene": "escena",
+      "params": {
+        "lugar": "calle",
+        "hora": "atardecer",
+        "mood": "worried",
+        "objeto": "movil",
+        "plano": "medio"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Every bump you take could hurt her. Every fall,",
       "scene": "composicion",
       "params": {
         "lugar": "calle",
@@ -1258,7 +2448,33 @@
       "ambiente": "ciudad"
     },
     {
-      "text": "It sounds impossible, but science says something close is real, and it's more common than you'd think.",
+      "text": "every shock could land while she's behind the wheel.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "calle",
+        "hora": "atardecer",
+        "persona": "medio",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "coche_rojo",
+            "pos": "derecha",
+            "tamano": "pequeno"
+          },
+          {
+            "pieza": "tirita",
+            "pos": "izquierda",
+            "tamano": "pequeno"
+          }
+        ],
+        "label": "Every bump counts"
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "It sounds impossible, but science says something close is real,",
       "scene": "composicion",
       "params": {
         "lugar": "fondo",
@@ -1283,7 +2499,32 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "Some people can feel touch they only see. It's called mirror-touch synesthesia.",
+      "text": "and it's more common than you'd think.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "cerebro",
+            "tamano": "grande",
+            "anim": "latir"
+          },
+          {
+            "pieza": "lupa",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "entrar_der"
+          }
+        ],
+        "label": "Real science"
+      },
+      "camera": "push_in",
+      "transition": "flash",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Some people can feel touch they only see.",
       "scene": "composicion",
       "params": {
         "lugar": "fondo",
@@ -1310,7 +2551,34 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "When they watch someone get hugged, they feel the hug. If someone is poked, they feel the poke.",
+      "text": "It's called mirror-touch synesthesia.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "mano",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "acercarse"
+          },
+          {
+            "pieza": "mano",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "acercarse",
+            "espejo": true
+          }
+        ],
+        "label": "Mirror-touch synesthesia"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "When they watch someone get hugged, they feel the hug.",
       "scene": "accion",
       "params": {
         "tipo": "cosquillas",
@@ -1323,7 +2591,20 @@
       "ambiente": "interior"
     },
     {
-      "text": "Studies estimate about one in sixty people have it, and researchers think their brains copy what they see.",
+      "text": "If someone is poked, they feel the poke.",
+      "scene": "accion",
+      "params": {
+        "tipo": "cosquillas",
+        "lugar": "salon",
+        "hora": "dia",
+        "label": "Feels it too"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Studies estimate about one in sixty people have it,",
       "scene": "big_text",
       "params": {
         "text": "1 in 60",
@@ -1336,7 +2617,52 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "Yours is far stronger, though. You and Maya don't need to watch anything. You just feel it, everywhere.",
+      "text": "and researchers think their brains copy what they see.",
+      "scene": "big_text",
+      "params": {
+        "text": "1 in 60",
+        "label": "feel touch they only see",
+        "color": "#00897b",
+        "lugar": "salon"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Yours is far stronger, though.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "ciudad",
+        "hora": "atardecer",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "casa",
+            "pos": "izquierda",
+            "tamano": "mediano"
+          },
+          {
+            "pieza": "rayo",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "temblar"
+          },
+          {
+            "pieza": "casa",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "espejo": true
+          }
+        ],
+        "label": "The link"
+      },
+      "camera": "pan_right",
+      "transition": "whip",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "You and Maya don't need to watch anything. You just feel it, everywhere.",
       "scene": "composicion",
       "params": {
         "lugar": "ciudad",
@@ -1369,7 +2695,7 @@
     },
     {
       "capitulo": "Chapter 6 · The Twist",
-      "text": "So you decide to fix it face to face. You run to her house at sunset, ready to say sorry.",
+      "text": "So you decide to fix it face to face.",
       "scene": "accion",
       "params": {
         "tipo": "correr",
@@ -1382,7 +2708,20 @@
       "ambiente": "ciudad"
     },
     {
-      "text": "Her street is quiet. Your heart is calm. You reach her porch and take one deep breath.",
+      "text": "You run to her house at sunset, ready to say sorry.",
+      "scene": "accion",
+      "params": {
+        "tipo": "correr",
+        "lugar": "calle",
+        "hora": "atardecer",
+        "label": "Running to her house"
+      },
+      "camera": "pan_right",
+      "transition": "whip",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Her street is quiet. Your heart is calm.",
       "scene": "escena",
       "params": {
         "lugar": "campo",
@@ -1396,7 +2735,21 @@
       "ambiente": "pajaros"
     },
     {
-      "text": "Then suddenly, your heart starts pounding like a drum. Faster, harder, like you just sprinted a mile.",
+      "text": "You reach her porch and take one deep breath.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "atardecer",
+        "mood": "neutral",
+        "plano": "entero",
+        "label": "Her porch"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "pajaros"
+    },
+    {
+      "text": "Then suddenly, your heart starts pounding like a drum.",
       "scene": "accion",
       "params": {
         "tipo": "latido",
@@ -1408,7 +2761,19 @@
       "ambiente": "pajaros"
     },
     {
-      "text": "But you're calm. You're standing perfectly still. You breathe slowly, and your pulse keeps racing anyway.",
+      "text": "Faster, harder, like you just sprinted a mile.",
+      "scene": "accion",
+      "params": {
+        "tipo": "latido",
+        "lugar": "campo",
+        "hora": "atardecer"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "pajaros"
+    },
+    {
+      "text": "But you're calm. You're standing perfectly still.",
       "scene": "composicion",
       "params": {
         "lugar": "fondo",
@@ -1428,7 +2793,27 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "That's not your heartbeat. It's hers. The link works both ways, and you've been feeling her all along.",
+      "text": "You breathe slowly, and your pulse keeps racing anyway.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "medio",
+        "mood": "shocked",
+        "piezas": [
+          {
+            "pieza": "corazon",
+            "tamano": "grande",
+            "anim": "latir"
+          }
+        ],
+        "label": "Calm... but racing"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "That's not your heartbeat. It's hers. The link works both ways,",
       "scene": "composicion",
       "params": {
         "lugar": "fondo",
@@ -1453,7 +2838,32 @@
       "ambiente": "ninguno"
     },
     {
-      "text": "Then a soft voice, so close it makes your neck tingle, says: Turn around.",
+      "text": "and you've been feeling her all along.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "corazon",
+            "pos": "izquierda",
+            "tamano": "mediano"
+          },
+          {
+            "pieza": "corazon",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "latir"
+          }
+        ],
+        "label": "Her heartbeat"
+      },
+      "camera": "slam",
+      "transition": "red",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Then a soft voice,",
       "scene": "escena",
       "params": {
         "lugar": "campo",
@@ -1467,7 +2877,21 @@
       "ambiente": "pajaros"
     },
     {
-      "text": "You turn slowly. Maya is standing right there, one hand on her chest, smiling nervously.",
+      "text": "so close it makes your neck tingle, says: Turn around.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "atardecer",
+        "mood": "shocked",
+        "plano": "entero",
+        "highlight": "head"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "pajaros"
+    },
+    {
+      "text": "You turn slowly. Maya is standing right there,",
       "scene": "escena",
       "params": {
         "lugar": "campo",
@@ -1481,7 +2905,21 @@
       "ambiente": "pajaros"
     },
     {
-      "text": "I felt you coming for six blocks, she whispers. Your heart was louder than your footsteps.",
+      "text": "one hand on her chest, smiling nervously.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "atardecer",
+        "who": "crush",
+        "mood": "happy",
+        "plano": "medio"
+      },
+      "camera": "pull_out",
+      "transition": "cut",
+      "ambiente": "pajaros"
+    },
+    {
+      "text": "I felt you coming for six blocks, she whispers.",
       "scene": "composicion",
       "params": {
         "lugar": "campo",
@@ -1504,7 +2942,30 @@
       "ambiente": "pajaros"
     },
     {
-      "text": "No text, no apology, no hiding. You both feel the same quick pulse, perfectly matching.",
+      "text": "Your heart was louder than your footsteps.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "campo",
+        "hora": "atardecer",
+        "persona": "medio",
+        "who": "crush",
+        "mood": "happy",
+        "piezas": [
+          {
+            "pieza": "corazon",
+            "pos": "derecha",
+            "tamano": "pequeno",
+            "anim": "latir"
+          }
+        ],
+        "label": "Six blocks"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "pajaros"
+    },
+    {
+      "text": "No text, no apology, no hiding.",
       "scene": "big_text",
       "params": {
         "text": "SAME PULSE",
@@ -1517,7 +2978,20 @@
       "ambiente": "pajaros"
     },
     {
-      "text": "Nothing is hidden anymore. She feels you smile, and she's already smiling back.",
+      "text": "You both feel the same quick pulse, perfectly matching.",
+      "scene": "big_text",
+      "params": {
+        "text": "SAME PULSE",
+        "label": "matching hearts",
+        "color": "#e91e63",
+        "lugar": "campo"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "pajaros"
+    },
+    {
+      "text": "Nothing is hidden anymore. She feels you smile,",
       "scene": "accion",
       "params": {
         "tipo": "reir",
@@ -1531,7 +3005,21 @@
       "ambiente": "pajaros"
     },
     {
-      "text": "This is Body What-Ifs on The Curio Lab. Would you take the link: yes or no?",
+      "text": "and she's already smiling back.",
+      "scene": "accion",
+      "params": {
+        "tipo": "reir",
+        "who": "crush",
+        "lugar": "campo",
+        "hora": "atardecer",
+        "label": "Smiling back"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "pajaros"
+    },
+    {
+      "text": "This is Body What-Ifs on The Curio Lab.",
       "scene": "group",
       "params": {
         "count": 2,
@@ -1548,7 +3036,37 @@
       "ambiente": "pajaros"
     },
     {
-      "text": "Comment your answer below, and if you want more body what-ifs, watch the next video on the channel.",
+      "text": "Would you take the link: yes or no?",
+      "scene": "group",
+      "params": {
+        "count": 2,
+        "people": [
+          "crush"
+        ],
+        "lugar": "campo",
+        "hora": "atardecer",
+        "mood": "happy",
+        "label": "Body What-Ifs"
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "pajaros"
+    },
+    {
+      "text": "Comment your answer below, and if you want more body what-ifs,",
+      "scene": "big_text",
+      "params": {
+        "text": "YES or NO?",
+        "label": "Would you take the link?",
+        "color": "#fb8c00",
+        "lugar": "campo"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "pajaros"
+    },
+    {
+      "text": "watch the next video on the channel.",
       "scene": "big_text",
       "params": {
         "text": "YES or NO?",
