@@ -4,8 +4,7 @@ name: Generar vídeos de la semana
 # pedidos especiales). Cada guion queda esperando a que Claude dibuje TODAS sus escenas a medida (una distinta por plano);
 # después Claude lanza su montaje. Cuántos por semana: generacion.largos_por_semana en config.yaml.
 on:
-  schedule:
-    - cron: "1 2,3 * * 1"   # lunes 02:01 y 03:01 UTC: solo sigue la que son las 04:01 en Madrid (invierno/verano)
+  # Sin horario: el dueño pidió solo vídeos por encargo (29-nov). Solo se lanza a mano.
   workflow_dispatch: {}
 
 permissions:

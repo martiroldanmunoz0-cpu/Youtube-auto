@@ -2,7 +2,7 @@
 
 Canal: The Curio Lab (@thecuriolabfac), en inglés para EE. UU. Repo: martiroldanmunoz0-cpu/Youtube-auto.
 Todo se lanza con `gh api -X POST repos/martiroldanmunoz0-cpu/Youtube-auto/actions/workflows/<wf>.yml/dispatches -f ref=main -f "inputs[x]=y"`.
-Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs/PIEZAS_LUNES.md`.
+Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. (Ya no hay sesión del lunes.)
 
 ## A. Short por encargo (el dueño pide un vídeo)
 1. Explica en 2-3 líneas cómo será (tema, enfoque, gancho, momentos clave) y pide permiso UNA vez.
@@ -37,11 +37,10 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
    programa el vídeo nada más terminar; si hay que esperar su ok, haz la portada y enséñasela ANTES de montar.
    Sin `export function portada` sale un fotograma cualquiera como miniatura (malo): nunca montes un largo sin ella.
 
-## C. Semana automática
-- Lunes 04:01 (España) `semanal.yml`: plan en `data/planes/` + 2 guiones largos a medida.
-- La sesión del lunes (tarea programada) dibuja piezas (`docs/PIEZAS_LUNES.md`) y los largos enteros, y los monta.
-- Respaldo: martes 08:41 UTC `semanal_respaldo.yml` monta lo que falte.
-- Shorts solo por encargo.
+## C. Solo vídeos por encargo (desde 29-nov)
+- NO hay tanda automática: `semanal.yml` y `semanal_respaldo.yml` sin horario, `largos_por_semana: 0` y la tarea
+  programada del lunes desactivada. Solo se hacen los vídeos (Shorts o largos) que el dueño pida, en el momento.
+- `rendimiento.yml` y `retencion.yml` siguen (solo analizan).
 
 ## D. Publicación y calendario
 - `publicar.yml` sube de uno en uno (nunca dos a la vez). Horas en config.yaml (`publicacion.horas`, hora de Nueva York).
@@ -158,7 +157,7 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
 - Máximo 2 Shorts y 1 largo al día, en horas buenas distintas (horario de EE. UU., ver config.yaml).
 - Llena cada día con 2 antes de pasar al siguiente; vale el mismo día si queda hueco.
 - El calendario siempre sincronizado; los vídeos quitados salen de él.
-- Tanda semanal: lunes 5:00 (hora de España), 2 vídeos largos de calidad. Shorts solo por encargo.
+- Sin tanda semanal: solo vídeos por encargo.
 
 # Flujo de trabajo
 
