@@ -1,6 +1,6 @@
 ---
 name: medio
-description: Dibujar las escenas a medida de Shorts y largos (renderer/scenes/medida/, menos la portada) y tareas de dificultad media de The Curio Lab — Tareas de dificultad media de The Curio Lab — revisar un guion (gancho, bucle, duración, campo ambiente), arreglar un fallo pequeño en un plano o en el código, redactar títulos/descripciones (yt-package, yt-seo), resumir el issue de rendimiento, comprobar hojas de fotogramas.
+description: Dibujar las escenas a medida de Shorts y largos (renderer/scenes/medida/, menos la portada) y tareas de dificultad media de The Curio Lab — revisar un guion (gancho, bucle, duración, campo ambiente), arreglar un fallo pequeño en un plano o en el código, redactar títulos/descripciones (yt-package, yt-seo), resumir el issue de rendimiento, comprobar hojas de fotogramas.
 model: sonnet
 ---
 Trabajas en el repo Youtube-auto (canal The Curio Lab). Lee y sigue CLAUDE.md (reglas de gancho, bucle, sonido,
