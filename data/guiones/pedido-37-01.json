@@ -1,0 +1,334 @@
+{
+  "title": "G-Force: What 9 Gs Does to Your Body #shorts",
+  "description": "Fighter jet or roller coaster? 👇\n\nG-force: what 9 Gs does to your body in a fighter jet, and how pilots survive.\nThe F-16 has an Auto-GCAS system that takes over when a pilot blacks out.\n#gforce #fighterjet #humanbody #whatif #shorts",
+  "tags": [
+    "g-force",
+    "9g",
+    "what 9 gs does to your body",
+    "fighter jet",
+    "g-loc",
+    "pilot blackout",
+    "anti-g suit",
+    "auto-gcas",
+    "human body",
+    "what if",
+    "f-16",
+    "roller coaster"
+  ],
+  "beats": [
+    {
+      "text": "Five seconds until 9 Gs knock you out.",
+      "scene": "big_text",
+      "params": {
+        "text": "9G",
+        "color": "#ff3b30",
+        "label": "5... 4... 3...",
+        "lugar": "fondo"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "avion"
+    },
+    {
+      "text": "You yank the stick. Your seat slams up.",
+      "scene": "accion",
+      "params": {
+        "tipo": "choque",
+        "lugar": "coche",
+        "hora": "dia"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "avion"
+    },
+    {
+      "text": "3 Gs. Your arms turn to lead.",
+      "scene": "person",
+      "params": {
+        "highlight": "arms",
+        "mood": "worried",
+        "lugar": "campo",
+        "hora": "dia"
+      },
+      "camera": "push_in",
+      "transition": "whip",
+      "ambiente": "avion"
+    },
+    {
+      "text": "Your 11-pound head now weighs 33.",
+      "scene": "big_text",
+      "params": {
+        "text": "11 → 33 lbs",
+        "color": "#ffcc00",
+        "label": "your head",
+        "lugar": "fondo"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "avion"
+    },
+    {
+      "text": "4 Gs. Warning one: red buttons turn grey.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "hora": "dia",
+        "piezas": [
+          {
+            "pieza": "avion",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "temblar"
+          }
+        ],
+        "persona": "no",
+        "label": "WARNING 1"
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "avion"
+    },
+    {
+      "text": "Warning two: tunnel vision.",
+      "scene": "accion",
+      "params": {
+        "tipo": "vista_nublada",
+        "label": "WARNING 2"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "avion"
+    },
+    {
+      "text": "6 Gs. Your blood sinks into your legs.",
+      "scene": "accion",
+      "params": {
+        "tipo": "hundirse",
+        "lugar": "campo",
+        "hora": "dia",
+        "who": "protagonista"
+      },
+      "camera": "tilt_down",
+      "transition": "red",
+      "ambiente": "avion"
+    },
+    {
+      "text": "Lights out. The jet keeps flying. You don't.",
+      "scene": "accion",
+      "params": {
+        "tipo": "desmayarse",
+        "lugar": "coche",
+        "hora": "dia"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "avion"
+    },
+    {
+      "text": "Pilots wear a suit that crushes legs and belly.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "hora": "dia",
+        "piezas": [
+          {
+            "pieza": "astronauta",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "crecer"
+          }
+        ],
+        "persona": "no"
+      },
+      "camera": "push_in",
+      "transition": "whip",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Then you strain, every muscle locked.",
+      "scene": "escena",
+      "params": {
+        "plano": "medio",
+        "lugar": "coche",
+        "hora": "dia",
+        "mood": "angry",
+        "objeto": "none"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "avion"
+    },
+    {
+      "text": "Newer F-16s grab the controls and pull up.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "montana",
+        "hora": "dia",
+        "piezas": [
+          {
+            "pieza": "avion",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "acercarse"
+          },
+          {
+            "pieza": "montana_pieza",
+            "pos": "fondo",
+            "tamano": "gigante"
+          }
+        ],
+        "persona": "no",
+        "label": "AUTO-GCAS"
+      },
+      "camera": "slam",
+      "transition": "red",
+      "ambiente": "avion"
+    },
+    {
+      "text": "Roller coasters peak near 5 Gs, for one second.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "ciudad",
+        "hora": "atardecer",
+        "piezas": [
+          {
+            "pieza": "tren",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "entrar_izq"
+          }
+        ],
+        "persona": "no",
+        "label": "5G"
+      },
+      "camera": "pan_right",
+      "transition": "whip",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Human Body series. Fighter jet or roller coaster?",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "hora": "dia",
+        "piezas": [
+          {
+            "pieza": "avion",
+            "pos": "izquierda",
+            "tamano": "grande"
+          },
+          {
+            "pieza": "tren",
+            "pos": "derecha",
+            "tamano": "grande"
+          }
+        ],
+        "persona": "medio",
+        "mood": "neutral",
+        "label": "Human Body series"
+      },
+      "camera": "static",
+      "transition": "cut",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Pull hard enough, and you get…",
+      "scene": "big_text",
+      "params": {
+        "text": "9G",
+        "color": "#ff3b30",
+        "label": "5... 4... 3...",
+        "lugar": "fondo"
+      },
+      "camera": "static",
+      "transition": "cut",
+      "ambiente": "avion",
+      "bucle": true
+    }
+  ],
+  "looks": {
+    "protagonista": {
+      "genero": "hombre",
+      "edad": "adulto",
+      "piel": "clara",
+      "pelo": "corto",
+      "color_pelo": "castaño_oscuro",
+      "barba": "no",
+      "gafas": false,
+      "ropa": "verde"
+    }
+  },
+  "cover_text": "9 Gs KNOCK YOU OUT",
+  "comment_q": "Fighter jet or roller coaster?",
+  "lista": "Human Body",
+  "question": "What do G-forces do to your body in a fighter jet?",
+  "piezas_pendientes": [
+    "cabina_piloto",
+    "traje_anti_g",
+    "avion_caza",
+    "montana_rusa"
+  ],
+  "id": "pedido-37-01",
+  "idea": {
+    "tipo": "pedido",
+    "premisa": "Human Body series in second person: you are flying a fighter jet into a hard turn and the G-forces climb plane by plane until you black out, then you learn how pilots survive 9G. Narration (55-65 s, about 2 shots per sentence): 'You have 5 seconds before 9 Gs knock you out.' / 'You yank the stick. Your seat slams up into your spine.' / '3 Gs. Your arms turn to lead. Your hand slides off the throttle.' / 'Your 11-pound head now weighs 33. Your neck shakes.' / '4 Gs. Warning one: color drains. Red buttons turn grey.' / 'Warning two: the edges go black. You're looking through a straw.' / '6 Gs. Your blood gets too heavy for your heart. It sinks into your legs.' / 'Your brain runs out of oxygen. Lights out.' / 'That's G-LOC. The jet keeps flying. You don't.' / 'Out cold for 12 seconds. Confused for 15 more.' / 'So how do pilots pull 9? The G-suit inflates and crushes your legs and belly.' / 'Blood stays up top.' / 'Then you strain. Every muscle locked, like lifting a car.' / 'One sharp gasp every 3 seconds. Miss one, and the tunnel closes.' / 'Black out anyway? Newer F-16s grab the controls and pull away from the ground. Auto-GCAS has already saved more than ten pilots.' / 'Roller coasters top out around 5 Gs, for a second.' / Final shot: 'Human Body series. Fighter jet or roller coaster?' The cut goes straight back to the hook. The pinned comment repeats 'Fighter jet or roller coaster?'.",
+    "gancho": "You have 5 seconds before 9 Gs knock you out.",
+    "giro_final": "Even the best pilots can black out, so the jet itself saves them. The F-16's Auto-GCAS takes the controls and pulls away from the ground, and it has already saved more than ten pilots. The video cuts dry to a short roller coaster comparison ('top out around 5 Gs, for a second'). The final shot shows the series name and the binary question 'Fighter jet or roller coaster?', which loops back to the opening hook.",
+    "estilo_visual": "Bright, high-detail style throughout: no dark scenes except at the blackout. 0 s: escena in a cockpit at midday, with the protagonist gripping the stick and the horizon tilting hard. A big_text shows a large '9G' with a countdown from 5. 2-5 s: accion choque adapted, with the seat slamming upward, then composicion of the seat compressing the spine highlighted in red. 3G: person with arms highlighted in red sinking, then composicion of the hand slipping off the throttle. Head: big_text '11 lbs → 33 lbs' with the neck trembling underneath. 4G: composicion of the instrument panel losing color as the red buttons turn grey, with the on-screen label 'WARNING 1'. Tunnel: accion vista_nublada with the edges going black, label 'WARNING 2'. 6G: accion latido (the heart straining, with a racing ECG), then composicion of the body with blood dropping into the legs, which are tinted red. Blackout: accion desmayarse inside the cockpit, then escena of the jet flying on its own with the head slumped. Incapacitation: big_text '12 s' followed by big_text '+15 s', with a groggy face. Survival: composicion of the traje_anti_g swelling bladders around the legs and belly, then escena of the pilot straining with muscles shaking. Breathing: accion soltar_aire timed to a 3-second metronome. Twist: composicion of the jet nose-down toward mountains, a cockpit screen flashing 'AUTO-GCAS' and the jet pulling up. Coaster: escena of a theme park at sunset with a coaster car on a loop and the label '5G'. Close: escena with the protagonist between the jet and the coaster, captioned 'Human Body series'. Every shot interacts with its environment: the seat, the throttle, the panel, the jet, the rails.",
+    "por_que_funcionara": "It follows the channel's two best-performing patterns: the Human Body series in second person (3.06 subs per 1,000 for sleep) and an extreme 'what if' with a physical consequence. The hook states a threat with a countdown, and the next line drops a sensory action instead of rephrasing the premise. That removes the biggest 2-10 s leak. The escalation uses dry lines with short kickers ('The jet keeps flying. You don't.'), which have held 100% on this channel. Numbered warnings act as mini-hooks mid-video. Abstract numbers become concrete images (a head weighing 33 lbs, red buttons turning grey). The ending gives an exclusive, verifiable fact (Auto-GCAS) instead of a recap, then cuts hard back to the hook for the loop. The binary question plus the series name drives comments and subscriptions. The title 'G-Force: What 9 Gs Does to Your Body #shorts' puts a searchable entity up front.",
+    "inspirado_en": [],
+    "piezas_nuevas": [
+      "avion_caza",
+      "cabina_piloto",
+      "traje_anti_g",
+      "palanca_mando",
+      "montana_rusa",
+      "casco_piloto"
+    ]
+  },
+  "ganchos": [
+    {
+      "texto": "Five seconds until 9 Gs knock you out.",
+      "tipo": "b",
+      "puntuacion": 9,
+      "motivo": "Amenaza con cuenta atrás, tema claro, sin pregunta y con 8 palabras."
+    },
+    {
+      "texto": "What if you pulled 9 Gs in a fighter jet?",
+      "tipo": "a",
+      "puntuacion": 7,
+      "motivo": "Pregunta clara, pero la pregunta pierde retención al inicio."
+    },
+    {
+      "texto": "Your head weighs 33 pounds at 4 Gs.",
+      "tipo": "c",
+      "puntuacion": 7,
+      "motivo": "Dato que choca, pero no explica del todo el tema."
+    },
+    {
+      "texto": "You're flying a jet. Every turn gets heavier.",
+      "tipo": "d",
+      "puntuacion": 6,
+      "motivo": "Segunda persona con el tema dicho, pero más lento."
+    },
+    {
+      "texto": "Pilots don't black out from fear. From blood.",
+      "tipo": "e",
+      "puntuacion": 6,
+      "motivo": "Contradicción interesante, pero menos concreta."
+    }
+  ],
+  "analisis_gancho": {
+    "parecidos": [
+      "OutwardAnimates: What if a fighter jet flew through a mountain tunnel at twice the speed of sound? (4.1x)",
+      "House In Crisis: What If You Built A Horse With A Human Body (43x)",
+      "Nuestro Grand Canyon (134% visto)",
+      "Nuestro sueño: This teenager stayed awake for 11 days (66%)"
+    ],
+    "que_gancho_usan": "Los que rinden muestran una premisa extrema y visual desde el primer fotograma, con un peligro físico concreto. El Grand Canyon retuvo mucho por una caída con escalada seca. Los ganchos de pregunta o ficha pierden entre el 20% y el 35% al repetir la premisa.",
+    "funcionaria_aqui": "Sí. Una cuenta atrás amenazante en segunda persona deja claro el tema (G-forces) sin pregunta. La cabina con el horizonte inclinado da movimiento desde el primer fotograma. Después va un hecho sensorial en vez de repetir la premisa, y el cierre con elección binaria sirve para el bucle.",
+    "decision": "Afirmación corta con cuenta atrás: 'Five seconds until 9 Gs knock you out.' Es una amenaza clara, tiene 8 palabras y pasa directa a la acción sensorial."
+  },
+  "medida_estado": "esperando",
+  "tanda": "pedido-37"
+}
