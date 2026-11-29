@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-11-29T08:53:25.096552+00:00",
+ "tanda": "pedido-37",
+ "total_usd": {
+  "anthropic": 0.13011,
+  "openai": 0
+ },
+ "llamadas": [
+  {
+   "servicio": "anthropic",
+   "modelo": "claude-opus-5-5",
+   "usd": 0.06315,
+   "que": "lote"
+  },
+  {
+   "servicio": "anthropic",
+   "modelo": "claude-sonnet-5-5",
+   "usd": 0.066783,
+   "que": "lote"
+  },
+  {
+   "servicio": "anthropic",
+   "modelo": "claude-haiku-5-5",
+   "usd": 0.000177,
+   "que": ""
+  }
+ ]
+}
