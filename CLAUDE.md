@@ -55,6 +55,8 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. Sesión del lunes: `docs
 - `rendimiento.yml` (lunes y día 3): revisión semanal/mensual. Solo mejoras futuras; nunca rehacer vídeos subidos.
 - El dueño quiere saber qué impide llegar a más gente: la revisión semanal/mensual abre con «🚧 Qué nos impide llegar a más gente»
   (top 3 frenos con cifras: dónde se va la gente y qué falta). Al abrir chat, si hay issue `rendimiento` nuevo, resúmeselo en 3 líneas.
+- Cada freno trae su solución y se APLICA en los siguientes vídeos: va sola a los guiones (`frenos` en
+  `data/rendimiento/para_guiones.json`), y tú la aplicas también al dibujar escenas, portadas y títulos. Léelo antes de cada vídeo.
 
 # Reglas para escribir Shorts (también a mano)
 

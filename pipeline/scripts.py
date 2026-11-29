@@ -583,6 +583,10 @@ def retention_block() -> str:
     nota = "\n".join(nota) if isinstance(nota, list) else nota
     if nota:
         out += f"LO QUE DICE LA ÚLTIMA REVISIÓN DE RENDIMIENTO ({rend.get('revision', '')}: vistas, suscriptores, interacción, tráfico):\n{nota}\n\n"
+    frenos = [f for f in rend.get("frenos") or [] if isinstance(f, dict) and f.get("solucion")]
+    if frenos:
+        out += ("FRENOS DEL CANAL (lo que más impide llegar a más gente). APLICA OBLIGATORIAMENTE ESTAS SOLUCIONES en este vídeo:\n"
+                + "\n".join(f"- {f.get('freno')} → {f.get('solucion')}" for f in frenos) + "\n\n")
     comp = (read_json(DATA / "competencia" / "ultimo.json") or {}).get("analisis") or {}
     nuevos = [f for f in comp.get("formatos_emergentes") or [] if isinstance(f, dict) and f.get("aplicar")]
     if nuevos:

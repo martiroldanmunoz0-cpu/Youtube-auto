@@ -122,7 +122,8 @@ def analizar_claude(inf: dict, cfg: dict) -> dict:
         "No inventes impresiones ni CTR: no están en los datos. Responde SOLO un JSON con estas claves:\n"
         '{"frenos": [{"freno": "lo que más impide llegar a más gente (gancho 0-3 s, caída a mitad, final sin bucle, tema, título, '
         'poca búsqueda/sugeridos, no convierte en suscriptores...)", "prueba": "cifras: en qué segundo/frase se va la gente y cuánta", '
-        '"solucion": "cambio concreto en los próximos vídeos"}] (máx. 3, el que más frena primero),\n'
+        '"solucion": "solución concreta y probada (usa lo que funciona en la competencia y en nuestros mejores vídeos) para aplicar en '
+        'los próximos: guion, gancho, escenas, título o miniatura", "aplicar_en": "guion|titulo|miniatura|escenas"}] (máx. 3, el que más frena primero),\n'
         ' "resumen": "3-5 frases: cómo fue el periodo frente al anterior",\n'
         ' "patrones_exito": ["qué tienen en común los mejores: tema, título, gancho, duración, fuente de tráfico..."],\n'
         ' "flojos": [{"id": "...", "titulo": "...", "que_falla": "diagnóstico con cifras", "mejora": "qué hacer distinto en los próximos vídeos de ese estilo"}],\n'
@@ -254,9 +255,10 @@ def main() -> None:
         md += "\n" + (DATA / "competencia" / "ultimo.md").read_text(encoding="utf-8").replace("# Comparación", "## Comparación", 1)
     (OUT / f"{tipo}-{etiqueta}.md").write_text(md, encoding="utf-8")
     (OUT / "ultimo.md").write_text(md, encoding="utf-8")
-    if an.get("para_guiones") or an.get("temas"):
+    if an.get("para_guiones") or an.get("temas") or an.get("frenos"):
         write_json(OUT / "para_guiones.json", {"actualizado": dt.date.today().isoformat(), "revision": f"{tipo} {etiqueta}",
-                                               **(an.get("para_guiones") or {}), "temas": an.get("temas") or {}})
+                                               **(an.get("para_guiones") or {}), "temas": an.get("temas") or {},
+                                               "frenos": an.get("frenos") or []})
     print(md)
 
 
