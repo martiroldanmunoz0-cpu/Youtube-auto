@@ -1,0 +1,359 @@
+{
+  "title": "No Oxygen for 5 Seconds: What Happens to You #shorts",
+  "description": "Oxygen or gravity: which would you lose? 👇\n\nWhat happens if all the oxygen on Earth vanished for 5 seconds? Your body vs. the impossible.\nEarth's crust is about 46% oxygen by weight, so the ground is what breaks first.\n#shorts #whatif #oxygen #science #yourbodyvstheimpossible",
+  "tags": [
+    "no oxygen for 5 seconds",
+    "what if oxygen disappeared",
+    "what happens without oxygen",
+    "oxygen vanishes",
+    "what if",
+    "ozone layer gone",
+    "thought experiment",
+    "your body vs the impossible",
+    "science facts",
+    "earth science"
+  ],
+  "beats": [
+    {
+      "text": "Earth's oxygen vanishes. Your ears pop.",
+      "scene": "escena",
+      "params": {
+        "lugar": "calle",
+        "hora": "dia",
+        "plano": "medio",
+        "mood": "shocked",
+        "objeto": "movil",
+        "efecto": "brillo",
+        "label": "NO OXYGEN"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "The air just got a fifth lighter.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "calle",
+        "hora": "dia",
+        "persona": "medio",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "viento",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "entrar_izq"
+          }
+        ]
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "ciudad+viento"
+    },
+    {
+      "text": "Your skin stings. The ozone layer was oxygen.",
+      "scene": "accion",
+      "params": {
+        "tipo": "quemarse",
+        "lugar": "calle",
+        "hora": "dia"
+      },
+      "camera": "shake",
+      "transition": "whip",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Cars stall. Every flame goes out.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "calle",
+        "hora": "dia",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "coche_rojo",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "temblar"
+          },
+          {
+            "pieza": "fuego",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "temblar"
+          }
+        ],
+        "efecto": "humo"
+      },
+      "camera": "pan_right",
+      "transition": "cut",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Clue one: the sidewalk cracks.",
+      "scene": "accion",
+      "params": {
+        "tipo": "caer_romper",
+        "objeto": "escombros",
+        "lugar": "calle",
+        "hora": "dia",
+        "label": "SIGN 1"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Concrete is held together by oxygen.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "calle",
+        "hora": "dia",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "edificio",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "temblar"
+          }
+        ],
+        "label": "SIGN 2"
+      },
+      "camera": "tilt_up",
+      "transition": "cut",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Clue three: the ocean hisses.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "bajo_el_mar",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "gota",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "crecer"
+          },
+          {
+            "pieza": "nube",
+            "pos": "arriba",
+            "tamano": "mediano",
+            "anim": "flotar"
+          }
+        ],
+        "label": "SIGN 3"
+      },
+      "camera": "push_in",
+      "transition": "flash",
+      "ambiente": "mar"
+    },
+    {
+      "text": "Water loses its oxygen and bursts into gas.",
+      "scene": "accion",
+      "params": {
+        "tipo": "explosion",
+        "lugar": "playa",
+        "hora": "dia"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "mar"
+    },
+    {
+      "text": "Then the ground gives way. Everyone falls.",
+      "scene": "accion",
+      "params": {
+        "tipo": "caer_romper",
+        "objeto": "escombros",
+        "lugar": "calle",
+        "hora": "dia"
+      },
+      "camera": "shake",
+      "transition": "red",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "But your lungs are fine.",
+      "scene": "accion",
+      "params": {
+        "tipo": "soltar_aire",
+        "lugar": "calle",
+        "hora": "dia",
+        "who": "protagonista"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Your blood holds minutes of oxygen. You'd survive.",
+      "scene": "accion",
+      "params": {
+        "tipo": "latido"
+      },
+      "camera": "static",
+      "transition": "fade",
+      "ambiente": "hospital"
+    },
+    {
+      "text": "The world under you wouldn't. Earth's crust is 46% oxygen.",
+      "scene": "big_text",
+      "params": {
+        "text": "46%",
+        "label": "of Earth's crust",
+        "lugar": "calle",
+        "color": "#ff5533"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "Oxygen or gravity: which goes? Your Body vs. The Impossible.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "nube",
+            "pos": "izquierda",
+            "tamano": "grande",
+            "anim": "flotar"
+          },
+          {
+            "pieza": "manzana",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "caer"
+          }
+        ],
+        "label": "YOUR BODY vs. THE IMPOSSIBLE"
+      },
+      "camera": "static",
+      "transition": "cut",
+      "ambiente": "ninguno"
+    },
+    {
+      "text": "And that is why, for five seconds, nothing would be the same, because…",
+      "scene": "escena",
+      "params": {
+        "lugar": "calle",
+        "hora": "dia",
+        "plano": "medio",
+        "mood": "shocked",
+        "objeto": "movil",
+        "efecto": "brillo",
+        "label": "NO OXYGEN"
+      },
+      "camera": "static",
+      "transition": "cut",
+      "ambiente": "ciudad",
+      "bucle": true
+    }
+  ],
+  "looks": {
+    "protagonista": {
+      "genero": "hombre",
+      "edad": "adulto",
+      "piel": "clara",
+      "pelo": "corto",
+      "color_pelo": "castaño",
+      "barba": "no",
+      "gafas": false,
+      "ropa": "azul"
+    }
+  },
+  "cover_text": "NO OXYGEN FOR 5 SECONDS",
+  "comment_q": "Oxygen or gravity: which would you lose?",
+  "lista": "What If...?",
+  "question": "What would happen to you and the world if all oxygen vanished for 5 seconds?",
+  "piezas_pendientes": [],
+  "id": "pedido-38-01",
+  "idea": {
+    "tipo": "que_pasaria_si",
+    "premisa": "Título: 'No Oxygen for 5 Seconds: What Happens to You' (serie fija 'Your Body vs. The Impossible'). Es el famoso experimento mental: cada átomo de oxígeno de la Tierra desaparece durante 5 segundos y el espectador lo vive en primera persona, en una calle de una ciudad de EE. UU. a mediodía. La estructura va de lo pequeño a lo enorme, sin marcas de tiempo. Guion (unos 60 s, 150 palabras): 'Every oxygen atom on Earth just vanished. Pop. Your ears crack, like a plane diving fast. The air just lost a fifth of its weight. Your arm starts to sting. The ozone layer is made of oxygen. It's gone. Raw sunlight hits your skin, unfiltered. Cars around you choke and stall. No oxygen, no combustion. Every flame on the planet goes out at once. Sign one: the sidewalk cracks. Concrete is held together by oxygen atoms. Sign two: the building next to you sags. Sign three: the ocean hisses. Water is two hydrogens and one oxygen. Take the oxygen away, and the hydrogen bursts into gas. Then the ground gives way, and everyone falls. Here's the twist: your lungs are fine. Your blood carries minutes of oxygen. You'd survive. The world under you wouldn't. Earth's crust is 46% oxygen by weight. Oxygen or gravity: which would you lose for 5 seconds? Your Body vs. The Impossible. And for five seconds…' (y el bucle enlaza con 'Every oxygen atom on Earth just vanished.'). Comentario fijado: 'Oxygen or gravity: which would you lose for 5 seconds?'",
+    "gancho": "Every oxygen atom on Earth just vanished. Pop. Your ears crack, like a plane diving fast.",
+    "giro_final": "Tus pulmones no son el problema: tu sangre lleva oxígeno para varios minutos, así que sobrevivirías a esos 5 segundos. Lo que se rompe es el mundo, porque la corteza terrestre es un 46% oxígeno en peso. El vídeo corta en seco con la elección binaria y el nombre de la serie, y la frase 'And for five seconds…' enlaza con el arranque para el bucle.",
+    "estilo_visual": "Predominan 'escena' (calle soleada de una ciudad de EE. UU. a mediodía, con tráfico y edificios) y 'accion' para todo lo que le pasa a tu cuerpo. Plano a plano: 0 s, 'escena' de la calle donde todo parpadea con un destello azul; 2 s, 'composicion' en primer plano de una oreja con ondas de presión; 6 s, accion 'quemarse' (la piel enrojece con ondas de calor); 10 s, 'composicion' de coches en un cruce que se paran echando humo y una vela que se apaga; 16-26 s, pistas numeradas con rótulos 'SIGN 1/2/3' (accion 'caer_romper' en la acera que se agrieta, 'composicion' de un edificio que se ladea y 'ocean' con burbujas que estallan en gas); 30 s, accion 'caer_romper' cuando el suelo cede y la gente cae; 36 s, 'person' con los pulmones resaltados en verde y no en rojo (el giro), seguida de accion 'latido' tranquilo; 44 s, 'big_text' '46%' sobre una sección de la corteza terrestre con la persona flotando debajo; 50 s, 'composicion' con la elección binaria (globo de O₂ frente a manzana cayendo) y el rótulo de la serie 'YOUR BODY vs. THE IMPOSSIBLE'. Nada de estilo oscuro: todo es luminoso, con un contraste creciente de tonos rojizos.",
+    "por_que_funcionara": "Aplica la fórmula que mejor retiene en el canal: un 'what if' extremo con consecuencias físicas en segunda persona (como el Grand Canyon, que llegó al 134% visto, o 'All the Water Vanished', que fue aprobado). El segundo 0 es una afirmación seca, sin pregunta repetida ni ficha. En el segundo 2 llega un hecho sensorial (el chasquido de los oídos). Cada escalada es una frase seca más un remate corto, y a mitad de vídeo hay pistas numeradas, que retuvieron al 100%. Las cifras siempre van pegadas a una imagen concreta. El giro de que 'tus pulmones están bien' sorprende porque contradice lo que todos esperan. El cierre con un dato exclusivo, elección binaria, comentario fijado y nombre de serie ataca directamente la baja conversión a suscriptores. El título de unos 50 caracteres lleva delante una entidad buscable ('No Oxygen for 5 Seconds').",
+    "inspirado_en": [],
+    "piezas_nuevas": [
+      "oreja en primer plano con ondas de presión",
+      "coche que se cala con humo",
+      "vela que se apaga",
+      "acera de hormigón agrietándose",
+      "edificio que se ladea",
+      "sección de la corteza terrestre con rótulo 46%",
+      "pulmones resaltados en verde",
+      "globo de O₂ frente a manzana cayendo (elección binaria)"
+    ]
+  },
+  "ganchos": [
+    {
+      "texto": "Earth's oxygen vanishes. Your ears pop.",
+      "tipo": "En plena accion",
+      "puntuacion": 9,
+      "motivo": "Tema claro, verbo fuerte, detalle fisico, 6 palabras."
+    },
+    {
+      "texto": "Five seconds without oxygen. Your skin burns.",
+      "tipo": "Cuenta atras o apuesta",
+      "puntuacion": 8,
+      "motivo": "Limite concreto y consecuencia en tu cuerpo."
+    },
+    {
+      "texto": "All the oxygen on Earth just disappeared.",
+      "tipo": "Afirmacion seca",
+      "puntuacion": 8,
+      "motivo": "Clara y corta pero sin detalle sensorial."
+    },
+    {
+      "texto": "Without oxygen, the ground under you crumbles.",
+      "tipo": "Amenaza a ti",
+      "puntuacion": 8,
+      "motivo": "Imagen fuerte aunque adelanta parte del desarrollo."
+    },
+    {
+      "texto": "Concrete is made of oxygen. Remove it.",
+      "tipo": "Investigador",
+      "puntuacion": 7,
+      "motivo": "Algo oculto, pero requiere un segundo extra para entender el tema."
+    },
+    {
+      "texto": "Everyone thinks you'd suffocate. You wouldn't.",
+      "tipo": "Contradiccion",
+      "puntuacion": 7,
+      "motivo": "Arriesgado y destripa el giro."
+    },
+    {
+      "texto": "Oxygen is half of Earth. Delete it.",
+      "tipo": "Dato que choca",
+      "puntuacion": 7,
+      "motivo": "Dato potente pero abstracto."
+    },
+    {
+      "texto": "A fire alarm for the entire planet.",
+      "tipo": "Comparacion absurda",
+      "puntuacion": 3,
+      "motivo": "No deja claro el tema."
+    }
+  ],
+  "analisis_gancho": {
+    "parecidos": [
+      "Beyond the Observable Universe: Earth Has Less Water Than You Think",
+      "OutwardAnimates: What if Earth had two moons?",
+      "House In Crisis: What If You Built A Horse With A Human Body!?",
+      "Our Grand Canyon What-If (133.98% watched)"
+    ],
+    "que_gancho_usan": "Los grandes (Earth Has Less Water, light speed) abren con una imagen enorme y un dato que choca de inmediato. House In Crisis abre con una premisa absurda y visual. Los flojos (two moons, What Could Destroy Earth) son genericos y sin consecuencia fisica. Nuestro Grand Canyon, con pregunta, retuvo muy bien porque pasaba directo a la accion.",
+    "funcionaria_aqui": "Si, una afirmacion seca con consecuencia fisica en segunda persona encaja: tema claro, imagen en plena accion (calle con destello azul) y lo siguiente es un hecho sensorial (los oidos). Evitamos repetir la premisa como pregunta.",
+    "decision": "Usar la afirmacion seca 'All Earth's oxygen vanishes. Your ears pop.' como golpe doble, con portada NO OXYGEN?, y pasar directo al primer hecho sensorial. Pistas numeradas a mitad y cierre con dato exclusivo y eleccion binaria con el nombre de la serie.  Nota: hay que recortar el guion a unas 100 palabras."
+  },
+  "medida_estado": "esperando",
+  "tanda": "pedido-38"
+}
