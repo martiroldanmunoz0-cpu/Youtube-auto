@@ -30,20 +30,20 @@
         "vistas": 1204,
         "dias": 0.6,
         "dur_s": 41,
-        "x_ritmo_normal": 15.4,
+        "x_ritmo_normal": 14.8,
         "tipo": "short"
       },
       {
         "titulo": "What If All the Water on Earth Vanished? #shorts",
-        "vistas": 1109,
+        "vistas": 1116,
         "dias": 0.7,
         "dur_s": 36,
-        "x_ritmo_normal": 11.9,
+        "x_ritmo_normal": 11.7,
         "tipo": "short"
       },
       {
         "titulo": "What Actually Happens If You Step in Quicksand? #shorts",
-        "vistas": 1300,
+        "vistas": 1301,
         "dias": 3.3,
         "dur_s": 52,
         "x_ritmo_normal": 2.8,
@@ -80,8 +80,8 @@
       "analizados": 30,
       "subidas_por_semana": 21.0,
       "pct_shorts": 97,
-      "vistas_mediana": 23520.0,
-      "vistas_mediana_shorts": 24018,
+      "vistas_mediana": 23646.0,
+      "vistas_mediana_shorts": 24224,
       "vistas_mediana_largos": 3274,
       "vistas_por_sub": 0.31,
       "likes_pct": 2.43,
@@ -98,22 +98,22 @@
       "se_salen": [
         {
           "titulo": "What if a saw blade 500 metres wide broke loose?",
-          "vistas": 389934,
-          "x_mediana": 16.6,
+          "vistas": 390384,
+          "x_mediana": 16.5,
           "dur_s": 116,
           "tipo": "short"
         },
         {
           "titulo": "What if a rifle bullet was as big as a bus?",
-          "vistas": 124176,
+          "vistas": 124308,
           "x_mediana": 5.3,
           "dur_s": 113,
           "tipo": "short"
         },
         {
           "titulo": "What if a fighter jet flew through a mountain tunnel at twice the speed of sound?",
-          "vistas": 100308,
-          "x_mediana": 4.3,
+          "vistas": 100383,
+          "x_mediana": 4.2,
           "dur_s": 112,
           "tipo": "short"
         }
@@ -121,7 +121,7 @@
       "en_auge": [
         {
           "titulo": "What if a saw blade 500 metres wide broke loose?",
-          "vistas": 389934,
+          "vistas": 390384,
           "dias": 4.2,
           "dur_s": 116,
           "x_ritmo_normal": 14.0,
@@ -129,15 +129,15 @@
         },
         {
           "titulo": "What if the biggest bunker buster got 10x bigger every drop?",
-          "vistas": 83654,
+          "vistas": 83749,
           "dias": 2.6,
           "dur_s": 113,
-          "x_ritmo_normal": 5.0,
+          "x_ritmo_normal": 4.9,
           "tipo": "short"
         },
         {
           "titulo": "What if a rifle bullet was as big as a bus?",
-          "vistas": 124176,
+          "vistas": 124308,
           "dias": 4.7,
           "dur_s": 113,
           "x_ritmo_normal": 4.0,
@@ -145,7 +145,7 @@
         },
         {
           "titulo": "What if Project Pluto had flown?",
-          "vistas": 92957,
+          "vistas": 93127,
           "dias": 4.1,
           "dur_s": 115,
           "x_ritmo_normal": 3.5,
@@ -160,7 +160,7 @@
         },
         {
           "titulo": "What if a portal to the bottom of the Mariana Trench opened in your street?",
-          "vistas": 4225,
+          "vistas": 4781,
           "tipo": "short"
         }
       ],
@@ -174,8 +174,8 @@
       "analizados": 29,
       "subidas_por_semana": 6.3,
       "pct_shorts": 100,
-      "vistas_mediana": 121510,
-      "vistas_mediana_shorts": 121510,
+      "vistas_mediana": 121519,
+      "vistas_mediana_shorts": 121519,
       "vistas_mediana_largos": 0.0,
       "vistas_por_sub": 7.89,
       "likes_pct": 1.9,
@@ -192,21 +192,21 @@
       "se_salen": [
         {
           "titulo": "What If You Built A Horse With A Human Body!? 😳🐎 #shorts",
-          "vistas": 5257703,
+          "vistas": 5258733,
           "x_mediana": 43.3,
           "dur_s": 77,
           "tipo": "short"
         },
         {
           "titulo": "What If You Built A Bull That Walks On Two Legs!? 😳🐂 #shorts",
-          "vistas": 3113530,
+          "vistas": 3113716,
           "x_mediana": 25.6,
           "dur_s": 74,
           "tipo": "short"
         },
         {
           "titulo": "What If You Built A Gorilla That Lives In The Snow!? 😳🦍 #shorts",
-          "vistas": 2919354,
+          "vistas": 2920748,
           "x_mediana": 24.0,
           "dur_s": 77,
           "tipo": "short"
@@ -215,23 +215,23 @@
       "en_auge": [
         {
           "titulo": "What If You Built A Horse With A Human Body!? 😳🐎 #shorts",
-          "vistas": 5257703,
+          "vistas": 5258733,
           "dias": 15.1,
           "dur_s": 77,
-          "x_ritmo_normal": 58.5,
+          "x_ritmo_normal": 58.7,
           "tipo": "short"
         },
         {
           "titulo": "What If You Built A Bull That Walks On Two Legs!? 😳🐂 #shorts",
-          "vistas": 3113530,
+          "vistas": 3113716,
           "dias": 9.1,
           "dur_s": 74,
-          "x_ritmo_normal": 57.6,
+          "x_ritmo_normal": 57.7,
           "tipo": "short"
         },
         {
           "titulo": "What If You Built A Gorilla That Lives In The Snow!? 😳🦍 #shorts",
-          "vistas": 2919354,
+          "vistas": 2920748,
           "dias": 12.5,
           "dur_s": 77,
           "x_ritmo_normal": 39.3,
@@ -239,7 +239,7 @@
         },
         {
           "titulo": "What If You Built A Wolf That Walks On Two Legs!? 😳🐺 #shorts",
-          "vistas": 1555151,
+          "vistas": 1555240,
           "dias": 14.0,
           "dur_s": 75,
           "x_ritmo_normal": 18.7,
@@ -249,12 +249,12 @@
       "flojos": [
         {
           "titulo": "Why People Used to Put Pennies in Their Fuse Box",
-          "vistas": 10870,
+          "vistas": 10878,
           "tipo": "short"
         },
         {
           "titulo": "How a Frozen River Becomes a Hotel 😳",
-          "vistas": 15568,
+          "vistas": 15575,
           "tipo": "short"
         }
       ],
@@ -286,22 +286,22 @@
       "se_salen": [
         {
           "titulo": "What If You Could See Everyone's Future Height?",
-          "vistas": 1758804,
+          "vistas": 1759411,
           "x_mediana": 24.2,
           "dur_s": 1106,
           "tipo": "largo"
         },
         {
           "titulo": "What If You Could See Who Finds You Attractive?",
-          "vistas": 932934,
+          "vistas": 933000,
           "x_mediana": 12.8,
           "dur_s": 962,
           "tipo": "largo"
         },
         {
           "titulo": "What If You Could See Everyone's Dating Standards?",
-          "vistas": 765854,
-          "x_mediana": 10.5,
+          "vistas": 766737,
+          "x_mediana": 10.6,
           "dur_s": 846,
           "tipo": "largo"
         }
@@ -309,15 +309,15 @@
       "en_auge": [
         {
           "titulo": "What If You Had Infinite Luck in Prison?",
-          "vistas": 243816,
-          "dias": 2.4,
+          "vistas": 244737,
+          "dias": 2.5,
           "dur_s": 1207,
-          "x_ritmo_normal": 16.5,
+          "x_ritmo_normal": 16.4,
           "tipo": "largo"
         },
         {
           "titulo": "What If You Could See Everyone's Dating Standards?",
-          "vistas": 765854,
+          "vistas": 766737,
           "dias": 10.5,
           "dur_s": 846,
           "x_ritmo_normal": 12.0,
@@ -327,7 +327,7 @@
       "flojos": [
         {
           "titulo": "What If You Had 1,000 Charisma During a Zombie Apocalypse?",
-          "vistas": 7540,
+          "vistas": 7588,
           "tipo": "largo"
         },
         {
@@ -346,11 +346,11 @@
       "analizados": 30,
       "subidas_por_semana": 15.0,
       "pct_shorts": 100,
-      "vistas_mediana": 57537.0,
-      "vistas_mediana_shorts": 57537.0,
+      "vistas_mediana": 57584.0,
+      "vistas_mediana_shorts": 57584.0,
       "vistas_mediana_largos": 0.0,
       "vistas_por_sub": 1.67,
-      "likes_pct": 2.55,
+      "likes_pct": 2.56,
       "coment_pct": 0.037,
       "duracion_mediana_largos_s": 0.0,
       "duracion_mediana_shorts_s": 52.0,
@@ -364,21 +364,21 @@
       "se_salen": [
         {
           "titulo": "Why Senku’s count is basically impossible Dr. Stone #anime #animeexplained #drstone",
-          "vistas": 793309,
+          "vistas": 793983,
           "x_mediana": 13.8,
           "dur_s": 43,
           "tipo": "short"
         },
         {
           "titulo": "How strong do you need to be to carry your girlfriend #anime #animeexplained #baki",
-          "vistas": 547906,
+          "vistas": 548411,
           "x_mediana": 9.5,
           "dur_s": 42,
           "tipo": "short"
         },
         {
           "titulo": "The physics of Yuki’s Star Rage #anime #animeexplained #jujutsukaisen",
-          "vistas": 448668,
+          "vistas": 448852,
           "x_mediana": 7.8,
           "dur_s": 58,
           "tipo": "short"
@@ -387,15 +387,15 @@
       "en_auge": [
         {
           "titulo": "The math behind Nanami's 7:3 technique #anime #animeexplained #jujutsukaisen",
-          "vistas": 268800,
+          "vistas": 269905,
           "dias": 1.3,
           "dur_s": 53,
-          "x_ritmo_normal": 19.4,
+          "x_ritmo_normal": 19.2,
           "tipo": "short"
         },
         {
           "titulo": "Why Senku’s count is basically impossible Dr. Stone #anime #animeexplained #drstone",
-          "vistas": 793309,
+          "vistas": 793983,
           "dias": 9.3,
           "dur_s": 43,
           "x_ritmo_normal": 8.0,
@@ -403,15 +403,15 @@
         },
         {
           "titulo": "How Tanjiro cut a boulder with water it's real physics #anime #animeexplained #demonslayer",
-          "vistas": 26530,
+          "vistas": 27569,
           "dias": 0.5,
           "dur_s": 45,
-          "x_ritmo_normal": 5.0,
+          "x_ritmo_normal": 5.2,
           "tipo": "short"
         },
         {
           "titulo": "The physics of Yuki’s Star Rage #anime #animeexplained #jujutsukaisen",
-          "vistas": 448668,
+          "vistas": 448852,
           "dias": 10.3,
           "dur_s": 58,
           "x_ritmo_normal": 4.1,
@@ -421,7 +421,7 @@
       "flojos": [
         {
           "titulo": "Would you actually survive Sword Art Online #anime #animeexplained #swordartonline",
-          "vistas": 3876,
+          "vistas": 4131,
           "tipo": "short"
         },
         {
@@ -458,7 +458,7 @@
       "se_salen": [
         {
           "titulo": "🍚A rice cooker does more than rice!! #animation #knowledge #facts  #science #sciencefacts #cartoon",
-          "vistas": 963373,
+          "vistas": 963388,
           "x_mediana": 3.5,
           "dur_s": 62,
           "tipo": "short"
@@ -467,16 +467,16 @@
       "en_auge": [
         {
           "titulo": "🦘Can you believe it? Australia eats its own national treasure! #knowledge #knowledgeispower #facts",
-          "vistas": 60324,
-          "dias": 1.9,
+          "vistas": 60521,
+          "dias": 2.0,
           "dur_s": 80,
-          "x_ritmo_normal": 4.4,
+          "x_ritmo_normal": 4.3,
           "tipo": "short"
         },
         {
           "titulo": "🐚How hard do scallops work to avoid being eaten? #marinelife #knowledge #knowledgeispower #facts",
-          "vistas": 374273,
-          "dias": 19.9,
+          "vistas": 374371,
+          "dias": 20.0,
           "dur_s": 90,
           "x_ritmo_normal": 2.6,
           "tipo": "short"
@@ -485,12 +485,12 @@
       "flojos": [
         {
           "titulo": "🦘Can you believe it? Australia eats its own national treasure! #knowledge #knowledgeispower #facts",
-          "vistas": 60324,
+          "vistas": 60521,
           "tipo": "short"
         },
         {
           "titulo": "🦀If you’ve ever had a shot, you probably owe it your life.#knowledge #knowledgeispower #facts #funny",
-          "vistas": 81276,
+          "vistas": 81425,
           "tipo": "short"
         }
       ],
@@ -504,9 +504,9 @@
       "analizados": 30,
       "subidas_por_semana": 5.4,
       "pct_shorts": 0,
-      "vistas_mediana": 23849.0,
+      "vistas_mediana": 23851.0,
       "vistas_mediana_shorts": 0.0,
-      "vistas_mediana_largos": 23849.0,
+      "vistas_mediana_largos": 23851.0,
       "vistas_por_sub": 0.01,
       "likes_pct": 1.82,
       "coment_pct": 0.172,
@@ -531,7 +531,7 @@
       "en_auge": [
         {
           "titulo": "100 Unsolved Mysteries That Will Make You Question Reality",
-          "vistas": 21607,
+          "vistas": 21633,
           "dias": 6.2,
           "dur_s": 13592,
           "x_ritmo_normal": 3.6,
@@ -539,7 +539,7 @@
         },
         {
           "titulo": "4+ HOURS of Unsolved Mysteries NO ONE Can Explain",
-          "vistas": 27675,
+          "vistas": 27750,
           "dias": 8.2,
           "dur_s": 14537,
           "x_ritmo_normal": 3.5,
@@ -547,8 +547,8 @@
         },
         {
           "titulo": "Why Did Miami Police Really Shut Down Bayside Mall?",
-          "vistas": 8407,
-          "dias": 2.5,
+          "vistas": 8416,
+          "dias": 2.6,
           "dur_s": 708,
           "x_ritmo_normal": 3.4,
           "tipo": "largo"
@@ -562,7 +562,7 @@
         },
         {
           "titulo": "Why Did Miami Police Really Shut Down Bayside Mall?",
-          "vistas": 8407,
+          "vistas": 8416,
           "tipo": "largo"
         }
       ],
@@ -576,8 +576,8 @@
       "analizados": 30,
       "subidas_por_semana": 2.9,
       "pct_shorts": 100,
-      "vistas_mediana": 788789.5,
-      "vistas_mediana_shorts": 788789.5,
+      "vistas_mediana": 789287.5,
+      "vistas_mediana_shorts": 789287.5,
       "vistas_mediana_largos": 0.0,
       "vistas_por_sub": 0.38,
       "likes_pct": 0.6,
@@ -594,21 +594,21 @@
       "se_salen": [
         {
           "titulo": "How Fast Is Light Compared to the Universe? #light #earth #jupiter #blackhole",
-          "vistas": 14410157,
+          "vistas": 14410269,
           "x_mediana": 18.3,
           "dur_s": 18,
           "tipo": "short"
         },
         {
           "titulo": "Earth Has Less Water Than You Think #earth #solarsystem #water #animation",
-          "vistas": 12857528,
+          "vistas": 12865624,
           "x_mediana": 16.3,
           "dur_s": 18,
           "tipo": "short"
         },
         {
           "titulo": "Who Can Save Earth? #earth #magneticfield #sun'sshield #jupiter #moon #animation",
-          "vistas": 4148714,
+          "vistas": 4149975,
           "x_mediana": 5.3,
           "dur_s": 17,
           "tipo": "short"
@@ -617,15 +617,15 @@
       "en_auge": [
         {
           "titulo": "The Weirdest Things in the Universe! #magnetar #supersaturn #blackhole #animation",
-          "vistas": 204328,
+          "vistas": 204746,
           "dias": 1.8,
           "dur_s": 22,
-          "x_ritmo_normal": 6.0,
+          "x_ritmo_normal": 5.9,
           "tipo": "short"
         },
         {
           "titulo": "The Strangest Rain in the Universe! #rain #universe #solarsystem #animation",
-          "vistas": 2042857,
+          "vistas": 2045411,
           "dias": 18.7,
           "dur_s": 22,
           "x_ritmo_normal": 5.6,
@@ -635,12 +635,12 @@
       "flojos": [
         {
           "titulo": "Day vs Night Temperature on Every Planet! #earth #jupiter #mercury  #space #animation",
-          "vistas": 79232,
+          "vistas": 79285,
           "tipo": "short"
         },
         {
           "titulo": "What Could Actually Destroy Earth? #sun #solarstorm #earth #blackhole",
-          "vistas": 81897,
+          "vistas": 82047,
           "tipo": "short"
         }
       ],
@@ -654,11 +654,11 @@
       "analizados": 30,
       "subidas_por_semana": 1.6,
       "pct_shorts": 0,
-      "vistas_mediana": 182654.0,
+      "vistas_mediana": 182660.0,
       "vistas_mediana_shorts": 0.0,
-      "vistas_mediana_largos": 182654.0,
+      "vistas_mediana_largos": 182660.0,
       "vistas_por_sub": 0.59,
-      "likes_pct": 0.87,
+      "likes_pct": 0.86,
       "coment_pct": 0.07,
       "duracion_mediana_largos_s": 4203.5,
       "duracion_mediana_shorts_s": 0.0,
@@ -672,7 +672,7 @@
       "se_salen": [
         {
           "titulo": "The GREATEST Archaeological Discoveries of 2026 (So Far)",
-          "vistas": 1329629,
+          "vistas": 1329713,
           "x_mediana": 7.3,
           "dur_s": 5753,
           "tipo": "largo"
@@ -681,7 +681,7 @@
       "en_auge": [
         {
           "titulo": "The GREATEST Archaeological Discoveries of 2026",
-          "vistas": 235719,
+          "vistas": 237462,
           "dias": 4.3,
           "dur_s": 7898,
           "x_ritmo_normal": 16.9,
@@ -689,7 +689,7 @@
         },
         {
           "titulo": "The 12,000 Year Old Megaliths Nobody Can Explain",
-          "vistas": 526085,
+          "vistas": 526264,
           "dias": 17.7,
           "dur_s": 9443,
           "x_ritmo_normal": 9.1,
@@ -697,7 +697,7 @@
         },
         {
           "titulo": "The Mysterious 240,000 Years Recorded Before the Great Flood",
-          "vistas": 253332,
+          "vistas": 253794,
           "dias": 9.7,
           "dur_s": 5153,
           "x_ritmo_normal": 8.0,
@@ -705,10 +705,10 @@
         },
         {
           "titulo": "10,000 Ancient Caves Carved Where No One Could Climb",
-          "vistas": 39689,
+          "vistas": 39913,
           "dias": 1.8,
           "dur_s": 7763,
-          "x_ritmo_normal": 6.8,
+          "x_ritmo_normal": 6.7,
           "tipo": "largo"
         }
       ],
@@ -720,7 +720,7 @@
         },
         {
           "titulo": "10,000 Ancient Caves Carved Where No One Could Climb",
-          "vistas": 39689,
+          "vistas": 39913,
           "tipo": "largo"
         }
       ],
@@ -728,30 +728,30 @@
     }
   ],
   "analisis": {
-    "posicion": "Confirmo el diagnóstico de fondo, pero corrijo casi todas las cifras. The Curio Lab tiene 12 suscriptores (no 8), una mediana de 598 vistas (no 880) y 69% de Shorts (no 82%). Los Shorts sostienen el canal con 1.204 de mediana, y los dos largos están en 0 vistas. La mediana de los parecidos es 72.635 vistas (rango 23.520–277.070), unas 121 veces más. Las señales positivas son ahora más fuertes: 'Sun' va a 15,4x y 'Water' a 11,9x de su ritmo normal, aunque solo llevan 0,6–0,7 días y la cifra puede bajar mucho. 'Quicksand' (2,8x) y 'The Bloop' (2,6x) llevan unos 3,4 días. Los datos siguen siendo incoherentes (13 vídeos totales frente a 16 analizados), y conviene comprobar que los largos con 0 vistas son públicos antes de darlos por fallidos.",
+    "posicion": "Confirmo el diagnóstico y las cifras básicas: 12 suscriptores, mediana de 598 vistas (Shorts 1.204, largos 0) y 69% de Shorts. Frente a una mediana de 72.635 vistas en los parecidos (unas 121 veces más), el canal sigue en fase de arranque. Hay que corregir varios datos de la conclusión anterior: el rango de los parecidos es 23.646–277.070 (no 23.520), y 'Sun' va a 14,8x y 'Water' a 11,7x de su ritmo normal (no a 15,4x y 11,9x). Esas cifras se basan en solo 0,6–0,7 días y probablemente bajarán. 'Quicksand' (2,8x, 3,3 días) y 'The Bloop' (2,6x, 3,4 días) son señales más fiables, aunque modestas. Los datos siguen siendo incoherentes: 13 vídeos totales frente a 16 analizados, y 16 subidas por semana. Antes de dar por fallidos los dos largos con 0 vistas, conviene comprobar que son públicos y que no están programados.",
     "diferencias": [
       {
         "metrica": "Vistas medianas por vídeo",
         "nosotros": "598 (Shorts 1.204; largos 0)",
-        "ellos": "72.635 (rango 23.520–277.070)",
+        "ellos": "72.635 (rango 23.646–277.070)",
         "que_hacer": "Concentrar la producción en Shorts. Pausar los largos hasta que la mediana de los Shorts supere 5.000 vistas."
       },
       {
         "metrica": "% de Shorts",
         "nosotros": "69%",
-        "ellos": "100% (4 de 5 entre el 97 y el 100%; ConChaser 0%)",
+        "ellos": "100% (4 de 5 canales entre el 97 y el 100%; ConChaser 0%)",
         "que_hacer": "Publicar solo Shorts durante 4–6 semanas."
       },
       {
         "metrica": "Subidas por semana",
-        "nosotros": "16,0 (inflada por la ráfaga inicial)",
+        "nosotros": "16,0 (cifra poco fiable con 13–16 vídeos)",
         "ellos": "7,8 (rango 1,9–21)",
-        "que_hacer": "Estabilizar en 6–8 Shorts por semana con un calendario fijo."
+        "que_hacer": "Estabilizar en 6–8 Shorts por semana con un calendario fijo. Hay que tener en cuenta que Mo and Coocoo llega a 277.070 de mediana con solo 1,9 subidas por semana: pesa más la calidad del ángulo que el volumen."
       },
       {
         "metrica": "Duración mediana de los Shorts",
         "nosotros": "52 s",
-        "ellos": "71,5 s (los que se salen van de 17 a 116 s)",
+        "ellos": "71,5 s (los Shorts de los parecidos que se salen duran 42–116 s; en los referentes, 17–18 s)",
         "que_hacer": "Comparar Shorts de escalada de 70–90 s con Shorts de dato único de 20–30 s."
       },
       {
@@ -762,27 +762,27 @@
       },
       {
         "metrica": "% de títulos 'What if'",
-        "nosotros": "50% (no 27%)",
-        "ellos": "38% (100% en OutwardAnimates, 70% en ConChaser)",
-        "que_hacer": "Ya estamos por encima. Convertirlo en una serie con plantilla fija, porque los dos Shorts a 11,9–15,4x son 'What if'."
+        "nosotros": "50%",
+        "ellos": "38% (100% en OutwardAnimates, 70% en ConChaser, 0% en Silenthys y Mo and Coocoo)",
+        "que_hacer": "Convertirlo en una serie con plantilla fija, porque nuestros dos Shorts más rápidos (11,7–14,8x) son 'What if'."
       },
       {
         "metrica": "% de títulos en forma de pregunta",
-        "nosotros": "69% (no 55%)",
+        "nosotros": "69%",
         "ellos": "70%",
-        "que_hacer": "Ya estamos a la par. Mantener el gancho en forma de pregunta."
+        "que_hacer": "Estamos a la par. Mantener el gancho en forma de pregunta."
       },
       {
         "metrica": "Longitud media del título",
         "nosotros": "54 caracteres",
-        "ellos": "55 caracteres",
-        "que_hacer": "A la par. Mantener un solo gancho por título: 'Last Person on Earth: 5 Movie Myths…' mezcla dos ideas."
+        "ellos": "55 caracteres (las cifras de 80–96 de Silenthys y Mo and Coocoo están infladas por los hashtags)",
+        "que_hacer": "Mantener un solo gancho por título. 'Last Person on Earth: 5 Movie Myths…' mezcla dos ideas."
       },
       {
         "metrica": "% de títulos con número",
         "nosotros": "38%",
         "ellos": "10%",
-        "que_hacer": "Usar el número solo si es la escala absurda en sí. Los dos largos flojos llevan número."
+        "que_hacer": "Usar un número solo si es la escala absurda en sí. Los dos largos flojos llevan número."
       },
       {
         "metrica": "Vistas por suscriptor",
@@ -804,42 +804,42 @@
       }
     ],
     "patrones_virales": [
-      "Serie con una plantilla fija y una sola variable que cambia. Lo muestran House In Crisis (24–43x de su mediana), ConChaser (10,5–24,2x) y OutwardAnimates (4,3–16,6x).",
-      "Escala absurda aplicada a algo reconocible (tamaño, velocidad o multiplicación llevados al extremo). OutwardAnimates llega a 16,6x de su mediana y a 14,0x de su ritmo normal.",
-      "Premisa en segunda persona ('What If You…'), donde la situación le ocurre al espectador. Aparece en los tres largos de ConChaser que se salen y en los cuatro Shorts en auge de House In Crisis (18,7–58,5x).",
+      "Serie con una plantilla fija y una sola variable que cambia. Lo muestran House In Crisis (24,0–43,3x de su mediana), ConChaser (10,6–24,2x) y OutwardAnimates (4,2–16,5x).",
+      "Escala absurda aplicada a algo reconocible: tamaño, velocidad o multiplicación llevados al extremo. OutwardAnimates llega a 16,5x de su mediana y a 14,0x de su ritmo normal.",
+      "Premisa en segunda persona ('What If You…'), donde la situación le ocurre al espectador. Aparece en los tres largos de ConChaser que se salen y en los cuatro Shorts en auge de House In Crisis (18,7–58,7x).",
       "Intuición rota o explicación de un mecanismo ('menos de lo que crees', 'por qué es imposible'). Lo usan Beyond the Observable Universe (16,3–18,3x), Silenthys (7,8–13,8x) y Mo and Coocoo (3,5x).",
-      "Un único gancho al principio del título. Emojis, '!?' y hashtags van detrás del gancho y nunca lo sustituyen.",
-      "La duración no decide el resultado: los vídeos que se salen duran entre 17 y 116 s. Dentro de un mismo canal, lo que separa a los vídeos que se salen de los flojos es el ángulo, y las variantes técnicas o de nicho fallan."
+      "Un único gancho al principio del título. Los emojis, el '!?' y los hashtags van detrás del gancho y nunca lo sustituyen.",
+      "La duración no decide el resultado: los vídeos que se salen duran entre 17 y 116 s. Dentro de un mismo canal, lo que separa a los vídeos que se salen de los flojos es el ángulo. Las variantes técnicas o de nicho fallan, como el 'Mariana Trench' de OutwardAnimates (4.781 vistas) o 'Sword Art Online' de Silenthys (4.131)."
     ],
     "pruebas": [
-      "Serie de 6 Shorts 'What if your [objeto cotidiano] could [capacidad]?' (por ejemplo, 'What if your shadow could walk away?'). Funciona si la mediana supera 3.000 vistas frente a las 1.204 actuales. Medir también los suscriptores por cada 1.000 vistas.",
-      "Serie de 6 Shorts 'What actually happens if you…/Why…' (por ejemplo, 'What Actually Happens If You Sneeze in Space?'). Funciona si 3 de los 6 superan 2x el ritmo normal del canal a las 48 h.",
-      "Prueba de duración: 4 Shorts de escalada de 75–90 s frente a 4 de dato único de 20–25 s. Comparar el porcentaje de visualización y las vistas a 7 días.",
+      "Serie de 6 Shorts con la plantilla 'What if your [objeto cotidiano] could [capacidad]?' (por ejemplo, 'What if your shadow could walk away?'). Funciona si la mediana supera las 3.000 vistas, frente a las 1.204 actuales. Medir también los suscriptores ganados por cada 1.000 vistas.",
+      "Serie de 6 Shorts con la plantilla 'What actually happens if you…/Why…' (por ejemplo, 'What actually happens if you never blink?'). Funciona si 3 de los 6 superan 2x el ritmo normal del canal a las 48 h.",
+      "Prueba de duración: 4 Shorts de escalada de 75–90 s frente a 4 Shorts de dato único de 20–25 s. Comparar el porcentaje de visualización y las vistas a 7 días.",
       "Cierre con elección binaria y comentario fijado durante 2 semanas. Funciona si los comentarios superan el 0,03% y los likes el 2%."
     ],
     "formatos_emergentes": [
       {
         "formato": "Premisa hipotética visual que escala o se construye paso a paso a lo largo de 70–115 s.",
-        "evidencia": "OutwardAnimates tiene 4 Shorts en auge (3,5–14,0x) y House In Crisis 4 (18,7–58,5x). Nuestros 'What if' van a 11,9–15,4x, aunque con menos de 1 día publicados.",
+        "evidencia": "OutwardAnimates tiene 4 Shorts en auge (3,5–14,0x) y House In Crisis 4 (18,7–58,7x). Nuestros dos 'What if' van a 11,7–14,8x, aunque con menos de 1 día publicados.",
         "como_aplicarlo": "El muñeco sufre una premisa que crece en cada plano. Ejemplo: 'What if your hiccups got louder every hour?', con cristales que se rompen y vecinos que huyen.",
         "aplicar": true
       },
       {
         "formato": "Explicación de un mecanismo con 'Why/How': una pregunta concreta respondida en 40–90 s con un giro inesperado.",
-        "evidencia": "Silenthys (4,1–19,4x), Mo and Coocoo (2,6–4,4x) y nuestro Short de arenas movedizas (2,8x).",
+        "evidencia": "Silenthys (4,1–19,2x), Mo and Coocoo (2,6–4,3x) y nuestro Short de arenas movedizas (2,8x).",
         "como_aplicarlo": "El muñeco experimenta la causa en sí mismo. Ejemplo: 'Why do your fingers wrinkle in the bath?'",
         "aplicar": true
       },
       {
         "formato": "Recopilaciones de 1 a 4 horas.",
-        "evidencia": "Solo aparecen en referentes: Unexplained Mysteries (3,5–3,6x) y Uncharted Mysteries (6,8–16,9x).",
-        "como_aplicarlo": "No aplicable con 13–16 vídeos. Reconsiderarlo cuando haya más de 100 Shorts.",
+        "evidencia": "Solo aparecen en referentes: Unexplained Mysteries (3,5–3,6x) y Uncharted Mysteries (6,7–16,9x).",
+        "como_aplicarlo": "No es aplicable con 13–16 vídeos. Reconsiderarlo cuando haya más de 100 Shorts y se puedan montar recopilaciones con ellos.",
         "aplicar": false
       }
     ],
     "para_guiones": {
-      "largos": "En pausa hasta que la mediana de los Shorts supere 5.000 vistas. Al volver: 12–15 min con una sola premisa en segunda persona desarrollada como escalada progresiva, no como lista. Título de un solo gancho, de menos de 55 caracteres y sin número salvo que el número sea la escala.",
-      "shorts": "Gancho en forma de pregunta en el primer segundo. Alternar dos formatos: escalada 'What if your…' de 75–90 s y 'Why/What actually happens' de 40–60 s con un giro. El muñeco vive la premisa y cada Short cierra con un remate visual y una elección binaria. Títulos de 40–55 caracteres."
+      "largos": "En pausa hasta que la mediana de los Shorts supere 5.000 vistas. Al volver: 12–15 min con una sola premisa en segunda persona, desarrollada como una escalada progresiva y no como una lista. Título de un solo gancho, de menos de 55 caracteres y sin número salvo que el número sea la escala.",
+      "shorts": "Gancho en forma de pregunta en el primer segundo. Alternar dos formatos: escalada 'What if your…' de 75–90 s y 'Why/What actually happens' de 40–60 s con un giro. El muñeco vive la premisa en sí mismo, y cada Short cierra con un remate visual y una elección binaria. Títulos de 40–55 caracteres, con el hashtag después del gancho."
     }
   }
 }
