@@ -99,9 +99,15 @@ Al empezar un chat nuevo, lee `docs/PENDIENTE.md` y sigue con lo que quede.
 - Contexto: lee solo las partes necesarias de cada archivo (API_DIBUJO.md, trozos de capítulo, hojas ligeras, estado.py);
   no repitas lo ya dicho; explicaciones cortas. Si el contexto se está llenando, avisa ANTES de compactar. Al resumir,
   conserva objetivos, decisiones, archivos, errores y tareas pendientes.
-- Hábitos que ahorran: un chat nuevo por vídeo. Modelo (lo elige el dueño en la app; Claude no puede cambiarlo): Sonnet
-  de normal (estado, reprogramar, borrar, lanzar workflows); Fable para lo muy difícil (dibujar las escenas de un vídeo,
-  sobre todo los largos, y cambios grandes en el código). Si con Sonnet llega una tarea muy difícil, avisa al dueño.
+- Hábitos que ahorran: un chat nuevo por vídeo. Modelo según dificultad (orden del dueño, 29-nov): el chat lo abre el
+  dueño (Sonnet de normal, Fable si todo el chat va a ser muy difícil; Claude no puede cambiar el modelo del chat), y
+  Claude reparte el trabajo con los ayudantes de `.claude/agents/`:
+  - `rapido` (Haiku, el más barato): estado, logs, lanzar workflows ya decididos, comprobar canal/cola, buscar en el código.
+  - `medio` (Sonnet): revisar guiones, arreglos pequeños, títulos/descripciones, resumir rendimiento.
+  - `maestro` (Fable): dibujar escenas y portadas, gancho final, cambios grandes.
+  Una orden de una línea se hace directamente (un ayudante arranca de cero y costaría más). Si la tarea es difícil y el
+  chat va con un modelo flojo, se manda a `maestro`; nunca se baja la calidad de escenas, guiones ni portadas por ahorrar.
+  Los workflows ya alternan solos (config.yaml: `modelo_analisis` Opus, `modelo_guiones` Sonnet).
 - Antes de modificar algo, analiza qué puede verse afectado. No inventes funciones, librerías ni datos;
   si dudas, mira el código o la documentación. Soluciones sencillas, robustas y mantenibles.
   No sacrifiques calidad por ahorrar tokens.
