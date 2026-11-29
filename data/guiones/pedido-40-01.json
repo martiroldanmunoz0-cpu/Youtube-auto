@@ -1,0 +1,396 @@
+{
+  "title": "The Door in the Desert: It Was Left Unlocked | Curio Tales #shorts",
+  "description": "Would YOU step through? YES or NO? 👇\n\nThe door in the desert: a short story about a kid who finds an unlocked door in the middle of nowhere. Curio Tales, a fiction series from The Curio Lab.\nWould YOU step through? YES or NO.\n#shorts #scarystories #mystery #shortstory #curiotales",
+  "tags": [
+    "door in the desert",
+    "short story",
+    "mystery story",
+    "creepy stories",
+    "time loop story",
+    "unlocked door",
+    "curio tales",
+    "fiction shorts",
+    "twist ending",
+    "what would you do"
+  ],
+  "beats": [
+    {
+      "text": "There's a door in the desert. It's unlocked.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "desierto",
+        "hora": "dia",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "casa",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "acercarse"
+          },
+          {
+            "pieza": "bicicleta",
+            "pos": "izquierda",
+            "tamano": "mediano"
+          }
+        ],
+        "efecto": "brillo"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "desierto+viento"
+    },
+    {
+      "text": "Your sneakers sink in hot sand.",
+      "scene": "accion",
+      "params": {
+        "tipo": "correr",
+        "lugar": "desierto",
+        "hora": "dia"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "desierto+viento"
+    },
+    {
+      "text": "Wooden door. Brass knob. No walls. No house.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "desierto",
+        "hora": "dia",
+        "persona": "medio",
+        "mood": "worried",
+        "piezas": [
+          {
+            "pieza": "casa",
+            "pos": "centro",
+            "tamano": "gigante"
+          }
+        ]
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "desierto+viento"
+    },
+    {
+      "text": "Clue one: no footprints. Only yours.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "desierto",
+        "hora": "dia",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "pluma",
+            "pos": "centro",
+            "tamano": "grande"
+          },
+          {
+            "pieza": "casa",
+            "pos": "fondo",
+            "tamano": "mediano"
+          }
+        ]
+      },
+      "camera": "tilt_down",
+      "transition": "cut",
+      "ambiente": "desierto"
+    },
+    {
+      "text": "Clue two: the knob is ice cold.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "hora": "dia",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "diamante",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "temblar"
+          }
+        ]
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "viento"
+    },
+    {
+      "text": "In a hundred-ten-degree desert.",
+      "scene": "accion",
+      "params": {
+        "tipo": "congelarse",
+        "lugar": "desierto",
+        "hora": "dia"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "desierto"
+    },
+    {
+      "text": "Clue three: there's a peephole.",
+      "scene": "front_door",
+      "params": {
+        "peephole_glow": true
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "noche"
+    },
+    {
+      "text": "You look. It's night on the other side.",
+      "scene": "eyes_dark",
+      "params": {
+        "color": "#ffd27a",
+        "count": 1
+      },
+      "camera": "slam",
+      "transition": "red",
+      "ambiente": "noche"
+    },
+    {
+      "text": "Someone is looking back.",
+      "scene": "accion",
+      "params": {
+        "tipo": "latido"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "hospital"
+    },
+    {
+      "text": "You should run. You turn the knob.",
+      "scene": "accion",
+      "params": {
+        "tipo": "sorpresa",
+        "lugar": "desierto",
+        "hora": "dia"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "desierto"
+    },
+    {
+      "text": "Cold air. Crickets. Behind you, the door is gone.",
+      "scene": "escena",
+      "params": {
+        "lugar": "campo",
+        "hora": "noche",
+        "plano": "medio",
+        "mood": "shocked"
+      },
+      "camera": "pull_out",
+      "transition": "fade",
+      "ambiente": "noche"
+    },
+    {
+      "text": "Your house. Same blue mailbox. Peeling paint.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "calle",
+        "hora": "noche",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "casa",
+            "pos": "centro",
+            "tamano": "grande"
+          },
+          {
+            "pieza": "telefono_antiguo",
+            "pos": "derecha",
+            "tamano": "mediano"
+          },
+          {
+            "pieza": "arbol",
+            "pos": "izquierda",
+            "tamano": "gigante"
+          }
+        ]
+      },
+      "camera": "push_in",
+      "transition": "fade",
+      "ambiente": "noche"
+    },
+    {
+      "text": "An old man opens it. Your eyes. Your scar.",
+      "scene": "character",
+      "params": {
+        "who": "viejo",
+        "bg": "warm",
+        "mood": "happy"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "noche"
+    },
+    {
+      "text": "\"Took you long enough.\" He drops a key in your hand.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "hora": "noche",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "llave_antigua",
+            "pos": "centro",
+            "tamano": "gigante",
+            "anim": "caer"
+          },
+          {
+            "pieza": "mano",
+            "pos": "abajo",
+            "tamano": "grande"
+          }
+        ],
+        "label": "LEAVE IT OPEN"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "noche"
+    },
+    {
+      "text": "And that's why, to this day,…",
+      "scene": "composicion",
+      "params": {
+        "lugar": "desierto",
+        "hora": "dia",
+        "persona": "no",
+        "piezas": [
+          {
+            "pieza": "casa",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "acercarse"
+          },
+          {
+            "pieza": "bicicleta",
+            "pos": "izquierda",
+            "tamano": "mediano"
+          }
+        ],
+        "efecto": "brillo"
+      },
+      "camera": "static",
+      "transition": "cut",
+      "ambiente": "desierto+viento",
+      "bucle": true
+    }
+  ],
+  "looks": {
+    "protagonista": {
+      "genero": "hombre",
+      "edad": "niño",
+      "piel": "clara",
+      "pelo": "corto",
+      "color_pelo": "castaño",
+      "barba": "no",
+      "gafas": false,
+      "ropa": "rojo"
+    },
+    "viejo": {
+      "genero": "hombre",
+      "edad": "mayor",
+      "piel": "clara",
+      "pelo": "corto",
+      "color_pelo": "blanco",
+      "barba": "no",
+      "gafas": false,
+      "ropa": "gris"
+    }
+  },
+  "cover_text": "THE UNLOCKED DOOR",
+  "comment_q": "Would YOU step through? YES or NO?",
+  "lista": "Incredible True Stories",
+  "question": "What happens if you step through an unlocked door standing alone in the desert?",
+  "piezas_pendientes": [
+    "puerta_madera_sola",
+    "bici_tirada",
+    "huellas_arena",
+    "pomo_laton_escarcha",
+    "buzon_azul",
+    "llave_laton_etiqueta"
+  ],
+  "id": "pedido-40-01",
+  "idea": {
+    "tipo": "historia_ficcion",
+    "premisa": "Title: 'The Door in the Desert: It Was Left Unlocked | Curio Tales' (about 50 characters, with the searchable entity first). Close second-person narration of about 140 words over 55-60 s. You're a 10-year-old kid. Script: 'There's a door in the desert. It's unlocked.' / 'Your sneakers sink in hot sand. Your bike lies behind you.' / 'Wooden door. Brass knob. No walls. No house. Just a door.' / 'Clue one: no footprints around it. Only yours.' / 'Clue two: the knob is ice cold. At 110 degrees.' / 'Clue three: there's a peephole.' / 'You look. It's night on the other side.' / 'And someone is looking back.' / 'You should run. You turn the knob.' / 'Cold air. Crickets. Stars.' / 'Behind you, the door is gone.' / 'A porch light. Your house. Same blue mailbox.' / 'But the paint is peeling. The tree is huge.' / 'The door opens. An old man. Your eyes. Your scar on the chin.' / 'He smiles. \"Took you long enough.\"' / 'He drops a brass key in your hand. The tag says: LEAVE IT OPEN.' / 'Fifty years later, you drive back out there. You don't lock it.' / 'That's why there's a door in the desert. It's unlocked.' In the final frame the text reads 'Curio Tales — would YOU step through? YES or NO', and a pinned comment repeats that same question.",
+    "gancho": "There's a door in the desert. It's unlocked.",
+    "giro_final": "The person watching through the peephole is the kid himself, 50 years older. He left the door unlocked so his younger self could find it. He hands over the brass key with a tag that reads 'LEAVE IT OPEN', and the story closes by cutting straight back into the opening line: 'That's why there's a door in the desert. It's unlocked.'",
+    "estilo_visual": "First half in bright daylight. 'escena' shows a scorching desert at noon with the kid in a medium shot, heat waves and the bike lying in the sand. 'composicion' places the lone wooden door in the middle of the dunes, with pieces for the door, the brass knob and footprints around it. A close-up 'composicion' of the knob covered in frost shows clue two, and an 'accion' of type congelarse plays when he touches it. For clue three the style turns dark: 'front_door' shows the peephole with light underneath, then 'eyes_dark' reveals an eye looking back, followed by an 'accion' of type latido as he turns the knob. The night side switches to 'house_exterior' with the porch light and the large tree. 'character' handles the old man's reveal, with the same face aged and the scar on the chin. A final 'composicion' shows a close-up of a hand holding the key with the 'LEAVE IT OPEN' tag. The video ends hard on the opening 'escena' of the door in the desert, which gives a seamless loop.",
+    "por_que_funcionara": "The 0 s line is a short twist stated as fact, and second 2 goes straight into a sensory action ('Your sneakers sink in hot sand') with no premise question and no character intro card. The middle uses dry statements with a short punch and numbered clues, the format that retains 100%. The ending is a concrete, exclusive detail (the tag) followed by a hard cut that completes the hook, the same structure that took the Grand Canyon video to 134% viewed. The binary choice plus a pinned comment and a named series ('Curio Tales') target the channel's weak subscriber conversion.",
+    "inspirado_en": [],
+    "piezas_nuevas": [
+      "puerta_madera_sola (wooden door standing alone, no walls, can open)",
+      "pomo_laton_escarcha (brass knob with frost)",
+      "huellas_arena (sneaker prints in sand)",
+      "llave_laton_etiqueta (brass key with handwritten tag)",
+      "bici_tirada (kid's bike lying on its side)",
+      "buzon_azul (blue mailbox)"
+    ]
+  },
+  "ganchos": [
+    {
+      "texto": "There's a door in the desert. It's unlocked.",
+      "tipo": "Investigador",
+      "puntuacion": 9,
+      "motivo": "Flat statement with built-in twist, concrete image, owner's request, 8 words."
+    },
+    {
+      "texto": "A door stands alone in the desert. Open.",
+      "tipo": "En plena acción",
+      "puntuacion": 7,
+      "motivo": "Clear image but less twist."
+    },
+    {
+      "texto": "Your hand is on a door. No house around.",
+      "tipo": "Amenaza a ti",
+      "puntuacion": 7,
+      "motivo": "Second person and action, but vaguer about the tale."
+    },
+    {
+      "texto": "This door is 110 degrees outside. Its knob is ice.",
+      "tipo": "Dato que choca",
+      "puntuacion": 7,
+      "motivo": "Strong detail, but gives away a clue early."
+    },
+    {
+      "texto": "Nobody built this door. Nobody locked it either.",
+      "tipo": "Contradicción / mito",
+      "puntuacion": 6,
+      "motivo": "Intriguing but a bit abstract."
+    },
+    {
+      "texto": "You have one chance to open this door.",
+      "tipo": "Cuenta atrás o apuesta",
+      "puntuacion": 5,
+      "motivo": "Generic, no concrete scene."
+    },
+    {
+      "texto": "A kid's bike lies in the sand. Then, a door.",
+      "tipo": "Mago",
+      "puntuacion": 6,
+      "motivo": "Visual but slow."
+    },
+    {
+      "texto": "A door in the desert is weirder than a ghost.",
+      "tipo": "Comparación absurda",
+      "puntuacion": 4,
+      "motivo": "Needs explanation."
+    }
+  ],
+  "analisis_gancho": {
+    "parecidos": [
+      "What If You Fell Into the Grand Canyon? Movies vs Reality (134% visto)",
+      "The Bloop: The Ocean Sound Nobody Could Explain (57% visto)",
+      "What If You Had to Spend $1 Billion in 30 Days? (11.69% visto)"
+    ],
+    "que_gancho_usan": "The Grand Canyon opened with a question and kept 134% thanks to a dry, concrete escalation. The Bloop opened with a flat claim and lost 21% at second 0. The $1 billion hook used a threat and a deadline but the video barely got views. The pattern that retains best is a short flat statement followed immediately by something new and sensory.",
+    "funcionaria_aqui": "Yes. 'There's a door in the desert. It's unlocked.' is a flat statement with a built-in twist, and the image (a lone door in the dunes with heat waves) is understood with no sound. We skip any premise question or character card and go straight to sensory action. Numbered clues at the midpoint match our best retention. The ending cuts dry on an exclusive detail and completes the hook as a loop.",
+    "decision": "Use the owner's hook 'There's a door in the desert. It's unlocked.' as plane 1 (8 words), with the loop sentence 'That's why there's a door in the desert.' leading into the hook's 'It's unlocked.' Hmm: better to split so loop reads as one sentence: 'And that's why, to this day,' + 'there's a door in the desert. It's unlocked.'"
+  },
+  "medida_estado": "esperando",
+  "tanda": "pedido-40"
+}
