@@ -16,15 +16,22 @@
  "beats": [
   {
    "text": "The internet dies. Your money dies with it.",
-   "scene": "phone",
+   "scene": "medida",
    "params": {
-    "screen": "bank",
-    "bank": {
-     "balance": "DECLINED",
-     "label": "Card error",
-     "status": "alert"
-    },
-    "efecto": "impacto"
+    "archivo": "pedido-39-01",
+    "plano": 0,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "bank",
+      "bank": {
+       "balance": "DECLINED",
+       "label": "Card error",
+       "status": "alert"
+      },
+      "efecto": "impacto"
+     }
+    }
    },
    "camera": "slam",
    "transition": "cut",
@@ -32,13 +39,20 @@
   },
   {
    "text": "Your morning coffee gets declined.",
-   "scene": "escena",
+   "scene": "medida",
    "params": {
-    "lugar": "calle",
-    "hora": "dia",
-    "mood": "shocked",
-    "objeto": "dinero",
-    "label": "Coffee shop"
+    "archivo": "pedido-39-01",
+    "plano": 1,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "calle",
+      "hora": "dia",
+      "mood": "shocked",
+      "objeto": "dinero",
+      "label": "Coffee shop"
+     }
+    }
    },
    "camera": "push_in",
    "transition": "cut",
@@ -46,19 +60,26 @@
   },
   {
    "text": "The card reader spins. Then: ERROR.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "fondo",
-    "piezas": [
-     {
-      "pieza": "telefono_antiguo",
-      "pos": "centro",
-      "tamano": "grande",
-      "anim": "temblar"
+    "archivo": "pedido-39-01",
+    "plano": 2,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "telefono_antiguo",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "temblar"
+       }
+      ],
+      "persona": "no",
+      "label": "ERROR"
      }
-    ],
-    "persona": "no",
-    "label": "ERROR"
+    }
    },
    "camera": "shake",
    "transition": "cut",
@@ -66,11 +87,18 @@
   },
   {
    "text": "Ten people behind you try their cards. Same error.",
-   "scene": "accion",
+   "scene": "medida",
    "params": {
-    "tipo": "dudar",
-    "lugar": "calle",
-    "hora": "dia"
+    "archivo": "pedido-39-01",
+    "plano": 3,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "dudar",
+      "lugar": "calle",
+      "hora": "dia"
+     }
+    }
    },
    "camera": "push_in",
    "transition": "whip",
@@ -78,22 +106,29 @@
   },
   {
    "text": "Hour two. The ATM screen goes blank.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "calle",
-    "hora": "dia",
-    "piezas": [
-     {
-      "pieza": "ordenador",
-      "pos": "derecha",
-      "tamano": "grande",
-      "anim": "entrar_der"
+    "archivo": "pedido-39-01",
+    "plano": 4,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "calle",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "ordenador",
+        "pos": "derecha",
+        "tamano": "grande",
+        "anim": "entrar_der"
+       }
+      ],
+      "persona": "medio",
+      "mood": "worried",
+      "objeto": "dinero",
+      "label": "Hour 2"
      }
-    ],
-    "persona": "medio",
-    "mood": "worried",
-    "objeto": "dinero",
-    "label": "Hour 2"
+    }
    },
    "camera": "pan_right",
    "transition": "cut",
@@ -101,12 +136,19 @@
   },
   {
    "text": "Hour four. Your phone shows full bars. Calls won't connect.",
-   "scene": "phone",
+   "scene": "medida",
    "params": {
-    "screen": "call",
-    "call": {
-     "caller": "Call Failed",
-     "label": "Hour 4"
+    "archivo": "pedido-39-01",
+    "plano": 5,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "call",
+      "call": {
+       "caller": "Call Failed",
+       "label": "Hour 4"
+      }
+     }
     }
    },
    "camera": "push_in",
@@ -115,25 +157,32 @@
   },
   {
    "text": "Hour six. Every flight on Earth is grounded.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "ciudad",
-    "hora": "dia",
-    "piezas": [
-     {
-      "pieza": "senal_trafico",
-      "pos": "arriba",
-      "tamano": "grande"
-     },
-     {
-      "pieza": "avion",
-      "pos": "derecha",
-      "tamano": "mediano",
-      "anim": "temblar"
+    "archivo": "pedido-39-01",
+    "plano": 6,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "ciudad",
+      "hora": "dia",
+      "piezas": [
+       {
+        "pieza": "senal_trafico",
+        "pos": "arriba",
+        "tamano": "grande"
+       },
+       {
+        "pieza": "avion",
+        "pos": "derecha",
+        "tamano": "mediano",
+        "anim": "temblar"
+       }
+      ],
+      "persona": "no",
+      "label": "Hour 6"
      }
-    ],
-    "persona": "no",
-    "label": "Hour 6"
+    }
    },
    "camera": "pull_out",
    "transition": "flash",
@@ -141,9 +190,16 @@
   },
   {
    "text": "Then the trucks stop.",
-   "scene": "clock",
+   "scene": "medida",
    "params": {
-    "time": "06:00"
+    "archivo": "pedido-39-01",
+    "plano": 7,
+    "respaldo": {
+     "scene": "clock",
+     "params": {
+      "time": "06:00"
+     }
+    }
    },
    "camera": "slam",
    "transition": "cut",
@@ -151,12 +207,19 @@
   },
   {
    "text": "Trucks carry 72% of America's freight. Dispatch runs online.",
-   "scene": "big_text",
+   "scene": "medida",
    "params": {
-    "text": "72%",
-    "label": "of U.S. freight",
-    "lugar": "calle",
-    "color": "#ff3b30"
+    "archivo": "pedido-39-01",
+    "plano": 8,
+    "respaldo": {
+     "scene": "big_text",
+     "params": {
+      "text": "72%",
+      "label": "of U.S. freight",
+      "lugar": "calle",
+      "color": "#ff3b30"
+     }
+    }
    },
    "camera": "push_in",
    "transition": "cut",
@@ -164,20 +227,27 @@
   },
   {
    "text": "Gas pumps take cards only. Your tank stays empty.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "calle",
-    "hora": "atardecer",
-    "piezas": [
-     {
-      "pieza": "coche_rojo",
-      "pos": "centro",
-      "tamano": "grande"
+    "archivo": "pedido-39-01",
+    "plano": 9,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "calle",
+      "hora": "atardecer",
+      "piezas": [
+       {
+        "pieza": "coche_rojo",
+        "pos": "centro",
+        "tamano": "grande"
+       }
+      ],
+      "persona": "medio",
+      "mood": "angry",
+      "objeto": "llaves"
      }
-    ],
-    "persona": "medio",
-    "mood": "angry",
-    "objeto": "llaves"
+    }
    },
    "camera": "pan_left",
    "transition": "whip",
@@ -185,26 +255,33 @@
   },
   {
    "text": "By day three, the shelves are bare. Milk, bread, water. Gone.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "ciudad",
-    "hora": "noche",
-    "piezas": [
-     {
-      "pieza": "cama",
-      "pos": "fondo",
-      "tamano": "gigante"
-     },
-     {
-      "pieza": "bicicleta",
-      "pos": "izquierda",
-      "tamano": "mediano",
-      "anim": "entrar_izq"
+    "archivo": "pedido-39-01",
+    "plano": 10,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "ciudad",
+      "hora": "noche",
+      "piezas": [
+       {
+        "pieza": "cama",
+        "pos": "fondo",
+        "tamano": "gigante"
+       },
+       {
+        "pieza": "bicicleta",
+        "pos": "izquierda",
+        "tamano": "mediano",
+        "anim": "entrar_izq"
+       }
+      ],
+      "persona": "medio",
+      "mood": "shocked",
+      "label": "Hour 24"
      }
-    ],
-    "persona": "medio",
-    "mood": "shocked",
-    "label": "Hour 24"
+    }
    },
    "camera": "slam",
    "transition": "red",
@@ -212,23 +289,30 @@
   },
   {
    "text": "In 2021, Facebook's engineers got locked out. Their badges ran on the same network.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "fondo",
-    "piezas": [
-     {
-      "pieza": "semaforo",
-      "pos": "centro",
-      "tamano": "grande",
-      "anim": "latir"
-     },
-     {
-      "pieza": "edificio",
-      "pos": "fondo",
-      "tamano": "grande"
+    "archivo": "pedido-39-01",
+    "plano": 11,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "piezas": [
+       {
+        "pieza": "semaforo",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "latir"
+       },
+       {
+        "pieza": "edificio",
+        "pos": "fondo",
+        "tamano": "grande"
+       }
+      ],
+      "persona": "no"
      }
-    ],
-    "persona": "no"
+    }
    },
    "camera": "slam",
    "transition": "flash",
@@ -236,13 +320,20 @@
   },
   {
    "text": "Cash or barter: what would you use?",
-   "scene": "escena",
+   "scene": "medida",
    "params": {
-    "lugar": "salon",
-    "hora": "noche",
-    "mood": "worried",
-    "objeto": "dinero",
-    "label": "SURVIVE IT · Cash or barter?"
+    "archivo": "pedido-39-01",
+    "plano": 12,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "salon",
+      "hora": "noche",
+      "mood": "worried",
+      "objeto": "dinero",
+      "label": "SURVIVE IT · Cash or barter?"
+     }
+    }
    },
    "camera": "static",
    "transition": "cut",
@@ -250,16 +341,23 @@
   },
   {
    "text": "All of this, because one morning…",
-   "scene": "phone",
+   "scene": "medida",
    "params": {
-    "screen": "bank",
-    "bank": {
-     "balance": "DECLINED",
-     "label": "Card error",
-     "status": "alert"
-    },
-    "efecto": "impacto",
-    "bucle": true
+    "archivo": "pedido-39-01",
+    "plano": 0,
+    "respaldo": {
+     "scene": "phone",
+     "params": {
+      "screen": "bank",
+      "bank": {
+       "balance": "DECLINED",
+       "label": "Card error",
+       "status": "alert"
+      },
+      "efecto": "impacto",
+      "bucle": true
+     }
+    }
    },
    "camera": "static",
    "transition": "cut",
@@ -376,7 +474,7 @@
   "funcionaria_aqui": "Sí. Una afirmación seca con giro («The internet just died. Forever.») deja claro el tema sin pregunta y la imagen del datáfono rechazado muestra el conflicto desde el primer fotograma. Después va el hecho sensorial en segunda persona (el café rechazado), sin reformular la premisa. Las señales numeradas retienen a mitad del vídeo y el dato de Facebook sirve de cierre exclusivo.",
   "decision": "Plano 1: «The internet just died. Forever.», con el texto en pantalla «NO MORE CARDS». Plano 2 salta al café rechazado. Cierre con dato exclusivo de Facebook, elección binaria y bucle."
  },
- "medida_estado": "esperando",
+ "medida_estado": "lista",
  "tanda": "pedido-39",
  "gancho_revisado": true
 }

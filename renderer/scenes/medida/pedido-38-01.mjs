@@ -2,21 +2,21 @@
 import { lerp, ease, back, ph, clamp, personaje, capa, rr, texto, hash, signo, impacto, nube, ciudad, corteTierra, salpica, W, H } from '../../lib/papel.mjs';
 const U = (a) => clamp(a.t / a.d);
 const LN = '#2a2230';
-const TU = { skin: '#f2c9a5', hair: 'corto', hairCol: '#3b2a1e', ropa: '#2f9e8f', pants: '#3b4a6e', shoes: '#f1ece4' };
-const VEC1 = { skin: '#b9825a', hair: 'punta', hairCol: '#1d1512', ropa: '#e2683c', pants: '#4a5a6e', shoes: '#2c2433' };
-const VEC2 = { skin: '#f4d0b0', hair: 'mono', hairCol: '#a0522d', ropa: '#9b59b6', pants: '#3b3550', shoes: '#2c2433', mujer: true };
+export const TU = { skin: '#f2c9a5', hair: 'corto', hairCol: '#3b2a1e', ropa: '#2f9e8f', pants: '#3b4a6e', shoes: '#f1ece4' };
+export const VEC1 = { skin: '#b9825a', hair: 'punta', hairCol: '#1d1512', ropa: '#e2683c', pants: '#4a5a6e', shoes: '#2c2433' };
+export const VEC2 = { skin: '#f4d0b0', hair: 'mono', hairCol: '#a0522d', ropa: '#9b59b6', pants: '#3b3550', shoes: '#2c2433', mujer: true };
 const ROJO = { ...TU, skin: '#f08a78' };
 
-function rel(ctx, col, lw = 4) { ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = LN; ctx.lineWidth = lw; ctx.stroke(); }
-const mezcla = (c1, c2, k) => { const a = parseInt(c1.slice(1), 16), b = parseInt(c2.slice(1), 16); const r = (x, s) => (x >> s) & 255;
+export function rel(ctx, col, lw = 4) { ctx.fillStyle = col; ctx.fill(); ctx.strokeStyle = LN; ctx.lineWidth = lw; ctx.stroke(); }
+export const mezcla = (c1, c2, k) => { const a = parseInt(c1.slice(1), 16), b = parseInt(c2.slice(1), 16); const r = (x, s) => (x >> s) & 255;
   const m = (s) => Math.round(lerp(r(a, s), r(b, s), clamp(k))); return `rgb(${m(16)},${m(8)},${m(0)})`; };
-const cam = (t, z = 1, fx = 540, fy = 1100, temblor = 0) => ({ z, fx, fy, t, temblor });
-const taza = (ctx) => { rr(ctx, -26, -60, 52, 66, 8); rel(ctx, '#f4efe2', 4); rr(ctx, -30, -70, 60, 14, 5); rel(ctx, '#7a4a2a', 3); };
-function fondoPlano(ctx, c1, c2) { const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, c1); g.addColorStop(1, c2); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+export const cam = (t, z = 1, fx = 540, fy = 1100, temblor = 0) => ({ z, fx, fy, t, temblor });
+export const taza = (ctx) => { rr(ctx, -26, -60, 52, 66, 8); rel(ctx, '#f4efe2', 4); rr(ctx, -30, -70, 60, 14, 5); rel(ctx, '#7a4a2a', 3); };
+export function fondoPlano(ctx, c1, c2) { const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, c1); g.addColorStop(1, c2); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
   ctx.save(); ctx.globalAlpha = 0.07; for (let i = 0; i < 60; i++) { ctx.fillStyle = '#000'; ctx.fillRect(hash(i) * W, hash(i + 3) * H, 5, 5); } ctx.restore(); }
 
 // ---------- piezas ----------
-function edificio(ctx, t, x, base, w, h, col, crumble = 0, seed = 0) {
+export function edificio(ctx, t, x, base, w, h, col, crumble = 0, seed = 0) {
   const hh = h * (1 - crumble * 0.8);
   rr(ctx, x - w / 2, base - hh, w, hh, 6); rel(ctx, col, 5);
   const filas = Math.floor(hh / 70);
@@ -27,14 +27,14 @@ function edificio(ctx, t, x, base, w, h, col, crumble = 0, seed = 0) {
       rr(ctx, -s / 2, -s / 2, s, s, 3); rel(ctx, col, 3); ctx.restore(); }
     ctx.save(); ctx.globalAlpha = 0.5 * clamp(crumble * 2); for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.ellipse(x - w / 2 + i * w / 5, base - 20 - Math.sin(t * 2 + i) * 10, 70 + crumble * 40, 40, 0, 0, 7); ctx.fillStyle = '#cbbfa8'; ctx.fill(); } ctx.restore(); }
 }
-function grieta(ctx, x, y, k, len, seed = 1, ang = 0, lw = 10) {
+export function grieta(ctx, x, y, k, len, seed = 1, ang = 0, lw = 10) {
   if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.lineCap = 'round'; ctx.lineJoin = 'round';
   const pts = []; const n = 12; for (let i = 0; i <= n * k; i++) pts.push([i * len / n, (hash(seed + i) - 0.5) * 40]);
   for (const [w, c] of [[lw + 6, '#1a1418'], [lw, '#3b2c2a']]) { ctx.strokeStyle = c; ctx.lineWidth = w; ctx.beginPath(); pts.forEach(([px, py], i) => (i ? ctx.lineTo(px, py) : ctx.moveTo(px, py))); ctx.stroke(); }
   ctx.strokeStyle = '#1a1418'; ctx.lineWidth = lw * 0.5; pts.forEach(([px, py], i) => { if (i % 3 === 2) { ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(px + 40, py + (hash(seed + i * 9) - 0.5) * 120); ctx.stroke(); } });
   ctx.restore();
 }
-function coche(ctx, t, x, y, s, col, { vel = 0, humo = 0, cara = 'neutral' } = {}) {
+export function coche(ctx, t, x, y, s, col, { vel = 0, humo = 0, cara = 'neutral' } = {}) {
   ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
   if (humo > 0) for (let i = 0; i < 5; i++) { const k = (t * 1.5 + i / 5) % 1; ctx.globalAlpha = (1 - k) * 0.6 * humo; ctx.beginPath(); ctx.arc(-200 - k * 120, -40 - k * 40, 16 + k * 30, 0, 7); ctx.fillStyle = '#9a9a9a'; ctx.fill(); }
   ctx.globalAlpha = 1;
@@ -47,16 +47,16 @@ function coche(ctx, t, x, y, s, col, { vel = 0, humo = 0, cara = 'neutral' } = {
   for (const wx of [-110, 110]) { ctx.save(); ctx.translate(wx, -28); ctx.rotate(t * vel * 8); ctx.beginPath(); ctx.arc(0, 0, 36, 0, 7); rel(ctx, '#2c2433', 4); ctx.beginPath(); ctx.arc(0, 0, 14, 0, 7); rel(ctx, '#b0b0b0', 3); ctx.fillStyle = '#777'; ctx.fillRect(-3, -30, 6, 18); ctx.restore(); }
   ctx.beginPath(); ctx.arc(182, -70, 10, 0, 7); rel(ctx, '#fff3a0', 2); ctx.restore();
 }
-function farola(ctx, x, y, s = 1, luz = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(ctx, -10, -420, 20, 420, 5); rel(ctx, '#3e4650', 4); rr(ctx, -10, -430, 90, 18, 6); rel(ctx, '#3e4650', 3);
+export function farola(ctx, x, y, s = 1, luz = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(ctx, -10, -420, 20, 420, 5); rel(ctx, '#3e4650', 4); rr(ctx, -10, -430, 90, 18, 6); rel(ctx, '#3e4650', 3);
   ctx.beginPath(); ctx.arc(80, -404, 22, 0, 7); rel(ctx, luz > 0.5 ? '#fff3a0' : '#777', 3); ctx.restore(); }
-function arbolito(ctx, t, x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(ctx, -12, -160, 24, 160, 5); rel(ctx, '#6b4a2e', 3);
+export function arbolito(ctx, t, x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rr(ctx, -12, -160, 24, 160, 5); rel(ctx, '#6b4a2e', 3);
   ctx.rotate(Math.sin(t * 1.5 + x) * 0.03); for (const [dx, dy, r] of [[0, -220, 80], [-60, -180, 60], [60, -180, 60]]) { ctx.beginPath(); ctx.arc(dx, dy, r, 0, 7); rel(ctx, '#5f9a4c', 4); } ctx.restore(); }
-function pajaro(ctx, t, x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const f = Math.sin(t * 14) * 14; ctx.strokeStyle = LN; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(-26, f); ctx.quadraticCurveTo(-12, -10, 0, 0); ctx.quadraticCurveTo(12, -10, 26, f); ctx.stroke(); ctx.restore(); }
+export function pajaro(ctx, t, x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const f = Math.sin(t * 14) * 14; ctx.strokeStyle = LN; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(-26, f); ctx.quadraticCurveTo(-12, -10, 0, 0); ctx.quadraticCurveTo(12, -10, 26, f); ctx.stroke(); ctx.restore(); }
 function moleculaO2(ctx, x, y, s = 1, a = 1) { if (a <= 0) return; ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s);
   for (const dx of [-16, 16]) { ctx.beginPath(); ctx.arc(dx, 0, 20, 0, 7); rel(ctx, '#ff5a5a', 3); } texto(ctx, 'O₂', 0, 42, 22, '#ffffff'); ctx.restore(); }
 
 // calle de ciudad: crumble (edificios), grieta (asfalto), sol (quemadura), noAire (O2 desaparecen)
-function calle(ctx, t, c, o = {}) {
+export function calle(ctx, t, c, o = {}) {
   const sol = o.sol || 0, crumble = o.crumble || 0;
   capa(ctx, c, 0.3, () => { const g = ctx.createLinearGradient(0, 0, 0, 1300); g.addColorStop(0, mezcla('#6fb6ea', '#e8553a', sol)); g.addColorStop(1, mezcla('#d9f0fa', '#ffcf8a', sol));
     ctx.fillStyle = g; ctx.fillRect(-500, -400, W + 1000, 1800);
@@ -77,7 +77,7 @@ function calle(ctx, t, c, o = {}) {
   if (o.noAire !== undefined) capa(ctx, c, 0.9, () => { for (let i = 0; i < 18; i++) { const x = 150 + hash(i) * 780, y = 500 + hash(i + 40) * 700 + Math.sin(t * 2 + i) * 20;
     const k = clamp(o.noAire * 1.6 - hash(i + 9) * 0.6); moleculaO2(ctx, x, y, 0.9 * (1 + k * 0.6), 1 - k); if (k > 0 && k < 1) impacto(ctx, t, x, y, k, 50, '#ff8a8a'); } });
 }
-function playa(ctx, t, c, o = {}) {
+export function playa(ctx, t, c, o = {}) {
   const baja = o.baja || 0, hierve = o.hierve || 0;
   capa(ctx, c, 0.3, () => { const g = ctx.createLinearGradient(0, 0, 0, 1100); g.addColorStop(0, '#6fb6ea'); g.addColorStop(1, '#e6f4fb'); ctx.fillStyle = g; ctx.fillRect(-500, -400, W + 1000, 1700);
     for (let i = 0; i < 3; i++) nube(ctx, t, ((hash(i + 4) * 1400 + t * 20) % 1400) - 200, 300 + i * 120, 0.6, { col: '#ffffff' }); });
