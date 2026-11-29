@@ -116,7 +116,7 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. (Ya no hay sesión del l
   Son reglas genéricas: manda lo que dicen nuestros datos (lecciones, frenos) y las reglas de gancho de este archivo.
 - `yt-package`: revisa título + texto de miniatura juntos antes de publicar (`title.py --title "..." --thumb "..."`).
 - `yt-seo`: descripción y etiquetas pensadas en lo que la gente busca (ayuda al freno de búsquedas).
-- Nuestras reglas mandan siempre. Su `voice.md` = lo que dice este archivo. El dueño quitó el resto (no añadir más sin preguntar).
+- Nuestras reglas mandan siempre. Su `voice.md` = lo que dice este archivo. El dueño quitó el resto (no añadir más sin preguntar). Tampoco se cambia el motor de vídeo (HyperFrames u otros): se queda el nuestro (29-nov).
 
 # Reglas técnicas
 
