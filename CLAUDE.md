@@ -99,8 +99,9 @@ Al empezar un chat nuevo, lee `docs/PENDIENTE.md` y sigue con lo que quede.
 - Contexto: lee solo las partes necesarias de cada archivo (API_DIBUJO.md, trozos de capítulo, hojas ligeras, estado.py);
   no repitas lo ya dicho; explicaciones cortas. Si el contexto se está llenando, avisa ANTES de compactar. Al resumir,
   conserva objetivos, decisiones, archivos, errores y tareas pendientes.
-- Hábitos que ahorran: un chat nuevo por vídeo; para tareas sencillas (mirar estado, reprogramar, borrar) basta un modelo
-  más ligero (Sonnet). Para dibujar escenas y escribir guiones, el bueno.
+- Hábitos que ahorran: un chat nuevo por vídeo. Modelo (lo elige el dueño en la app; Claude no puede cambiarlo): Sonnet
+  de normal (estado, reprogramar, borrar, lanzar workflows); Fable para lo muy difícil (dibujar las escenas de un vídeo,
+  sobre todo los largos, y cambios grandes en el código). Si con Sonnet llega una tarea muy difícil, avisa al dueño.
 - Antes de modificar algo, analiza qué puede verse afectado. No inventes funciones, librerías ni datos;
   si dudas, mira el código o la documentación. Soluciones sencillas, robustas y mantenibles.
   No sacrifiques calidad por ahorrar tokens.
