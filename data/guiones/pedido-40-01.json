@@ -16,25 +16,32 @@
  "beats": [
   {
    "text": "There's a door in the desert. It's unlocked.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "desierto",
-    "hora": "dia",
-    "persona": "no",
-    "piezas": [
-     {
-      "pieza": "casa",
-      "pos": "centro",
-      "tamano": "grande",
-      "anim": "acercarse"
-     },
-     {
-      "pieza": "bicicleta",
-      "pos": "izquierda",
-      "tamano": "mediano"
+    "archivo": "pedido-40-01",
+    "plano": 0,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "desierto",
+      "hora": "dia",
+      "persona": "no",
+      "piezas": [
+       {
+        "pieza": "casa",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "acercarse"
+       },
+       {
+        "pieza": "bicicleta",
+        "pos": "izquierda",
+        "tamano": "mediano"
+       }
+      ],
+      "efecto": "brillo"
      }
-    ],
-    "efecto": "brillo"
+    }
    },
    "camera": "slam",
    "transition": "cut",
@@ -42,11 +49,18 @@
   },
   {
    "text": "Your sneakers sink in hot sand.",
-   "scene": "accion",
+   "scene": "medida",
    "params": {
-    "tipo": "correr",
-    "lugar": "desierto",
-    "hora": "dia"
+    "archivo": "pedido-40-01",
+    "plano": 1,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "correr",
+      "lugar": "desierto",
+      "hora": "dia"
+     }
+    }
    },
    "camera": "shake",
    "transition": "cut",
@@ -54,19 +68,26 @@
   },
   {
    "text": "Wooden door. Brass knob. No walls. No house.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "desierto",
-    "hora": "dia",
-    "persona": "medio",
-    "mood": "worried",
-    "piezas": [
-     {
-      "pieza": "casa",
-      "pos": "centro",
-      "tamano": "gigante"
+    "archivo": "pedido-40-01",
+    "plano": 2,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "desierto",
+      "hora": "dia",
+      "persona": "medio",
+      "mood": "worried",
+      "piezas": [
+       {
+        "pieza": "casa",
+        "pos": "centro",
+        "tamano": "gigante"
+       }
+      ]
      }
-    ]
+    }
    },
    "camera": "pull_out",
    "transition": "fade",
@@ -74,23 +95,30 @@
   },
   {
    "text": "No footprints around it. Only yours.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "desierto",
-    "hora": "dia",
-    "persona": "no",
-    "piezas": [
-     {
-      "pieza": "pluma",
-      "pos": "centro",
-      "tamano": "grande"
-     },
-     {
-      "pieza": "casa",
-      "pos": "fondo",
-      "tamano": "mediano"
+    "archivo": "pedido-40-01",
+    "plano": 3,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "desierto",
+      "hora": "dia",
+      "persona": "no",
+      "piezas": [
+       {
+        "pieza": "pluma",
+        "pos": "centro",
+        "tamano": "grande"
+       },
+       {
+        "pieza": "casa",
+        "pos": "fondo",
+        "tamano": "mediano"
+       }
+      ]
      }
-    ]
+    }
    },
    "camera": "tilt_down",
    "transition": "cut",
@@ -98,19 +126,26 @@
   },
   {
    "text": "The knob is ice cold.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "fondo",
-    "hora": "dia",
-    "persona": "no",
-    "piezas": [
-     {
-      "pieza": "diamante",
-      "pos": "centro",
-      "tamano": "gigante",
-      "anim": "temblar"
+    "archivo": "pedido-40-01",
+    "plano": 4,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "hora": "dia",
+      "persona": "no",
+      "piezas": [
+       {
+        "pieza": "diamante",
+        "pos": "centro",
+        "tamano": "gigante",
+        "anim": "temblar"
+       }
+      ]
      }
-    ]
+    }
    },
    "camera": "push_in",
    "transition": "cut",
@@ -118,11 +153,18 @@
   },
   {
    "text": "In a hundred-ten-degree desert.",
-   "scene": "accion",
+   "scene": "medida",
    "params": {
-    "tipo": "congelarse",
-    "lugar": "desierto",
-    "hora": "dia"
+    "archivo": "pedido-40-01",
+    "plano": 5,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "congelarse",
+      "lugar": "desierto",
+      "hora": "dia"
+     }
+    }
    },
    "camera": "slam",
    "transition": "cut",
@@ -130,9 +172,16 @@
   },
   {
    "text": "There's a peephole.",
-   "scene": "front_door",
+   "scene": "medida",
    "params": {
-    "peephole_glow": true
+    "archivo": "pedido-40-01",
+    "plano": 6,
+    "respaldo": {
+     "scene": "front_door",
+     "params": {
+      "peephole_glow": true
+     }
+    }
    },
    "camera": "push_in",
    "transition": "fade",
@@ -140,10 +189,17 @@
   },
   {
    "text": "You look. It's night on the other side.",
-   "scene": "eyes_dark",
+   "scene": "medida",
    "params": {
-    "color": "#ffd27a",
-    "count": 1
+    "archivo": "pedido-40-01",
+    "plano": 7,
+    "respaldo": {
+     "scene": "eyes_dark",
+     "params": {
+      "color": "#ffd27a",
+      "count": 1
+     }
+    }
    },
    "camera": "slam",
    "transition": "red",
@@ -151,9 +207,16 @@
   },
   {
    "text": "Someone is looking back.",
-   "scene": "accion",
+   "scene": "medida",
    "params": {
-    "tipo": "latido"
+    "archivo": "pedido-40-01",
+    "plano": 8,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "latido"
+     }
+    }
    },
    "camera": "shake",
    "transition": "cut",
@@ -161,11 +224,18 @@
   },
   {
    "text": "You should run. You turn the knob.",
-   "scene": "accion",
+   "scene": "medida",
    "params": {
-    "tipo": "sorpresa",
-    "lugar": "desierto",
-    "hora": "dia"
+    "archivo": "pedido-40-01",
+    "plano": 9,
+    "respaldo": {
+     "scene": "accion",
+     "params": {
+      "tipo": "sorpresa",
+      "lugar": "desierto",
+      "hora": "dia"
+     }
+    }
    },
    "camera": "slam",
    "transition": "flash",
@@ -173,12 +243,19 @@
   },
   {
    "text": "Cold air. Crickets. Behind you, the door is gone.",
-   "scene": "escena",
+   "scene": "medida",
    "params": {
-    "lugar": "campo",
-    "hora": "noche",
-    "plano": "medio",
-    "mood": "shocked"
+    "archivo": "pedido-40-01",
+    "plano": 10,
+    "respaldo": {
+     "scene": "escena",
+     "params": {
+      "lugar": "campo",
+      "hora": "noche",
+      "plano": "medio",
+      "mood": "shocked"
+     }
+    }
    },
    "camera": "pull_out",
    "transition": "fade",
@@ -186,28 +263,35 @@
   },
   {
    "text": "Your house. Same blue mailbox. Peeling paint.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "calle",
-    "hora": "noche",
-    "persona": "no",
-    "piezas": [
-     {
-      "pieza": "casa",
-      "pos": "centro",
-      "tamano": "grande"
-     },
-     {
-      "pieza": "telefono_antiguo",
-      "pos": "derecha",
-      "tamano": "mediano"
-     },
-     {
-      "pieza": "arbol",
-      "pos": "izquierda",
-      "tamano": "gigante"
+    "archivo": "pedido-40-01",
+    "plano": 11,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "calle",
+      "hora": "noche",
+      "persona": "no",
+      "piezas": [
+       {
+        "pieza": "casa",
+        "pos": "centro",
+        "tamano": "grande"
+       },
+       {
+        "pieza": "telefono_antiguo",
+        "pos": "derecha",
+        "tamano": "mediano"
+       },
+       {
+        "pieza": "arbol",
+        "pos": "izquierda",
+        "tamano": "gigante"
+       }
+      ]
      }
-    ]
+    }
    },
    "camera": "push_in",
    "transition": "fade",
@@ -215,11 +299,19 @@
   },
   {
    "text": "An old man opens it. Your eyes. Your scar.",
-   "scene": "character",
+   "scene": "medida",
    "params": {
-    "who": "viejo",
-    "bg": "warm",
-    "mood": "happy"
+    "archivo": "pedido-40-01",
+    "plano": 12,
+    "respaldo": {
+     "scene": "character",
+     "params": {
+      "who": "viejo",
+      "bg": "warm",
+      "mood": "happy"
+     }
+    },
+    "who": "viejo"
    },
    "camera": "slam",
    "transition": "flash",
@@ -227,25 +319,32 @@
   },
   {
    "text": "\"Took you long enough.\" He drops a key in your hand.",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "fondo",
-    "hora": "noche",
-    "persona": "no",
-    "piezas": [
-     {
-      "pieza": "llave_antigua",
-      "pos": "centro",
-      "tamano": "gigante",
-      "anim": "caer"
-     },
-     {
-      "pieza": "mano",
-      "pos": "abajo",
-      "tamano": "grande"
+    "archivo": "pedido-40-01",
+    "plano": 13,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "fondo",
+      "hora": "noche",
+      "persona": "no",
+      "piezas": [
+       {
+        "pieza": "llave_antigua",
+        "pos": "centro",
+        "tamano": "gigante",
+        "anim": "caer"
+       },
+       {
+        "pieza": "mano",
+        "pos": "abajo",
+        "tamano": "grande"
+       }
+      ],
+      "label": "LEAVE IT OPEN"
      }
-    ],
-    "label": "LEAVE IT OPEN"
+    }
    },
    "camera": "push_in",
    "transition": "cut",
@@ -253,26 +352,33 @@
   },
   {
    "text": "And somewhere, waiting for the next kid,…",
-   "scene": "composicion",
+   "scene": "medida",
    "params": {
-    "lugar": "desierto",
-    "hora": "dia",
-    "persona": "no",
-    "piezas": [
-     {
-      "pieza": "casa",
-      "pos": "centro",
-      "tamano": "grande",
-      "anim": "acercarse"
-     },
-     {
-      "pieza": "bicicleta",
-      "pos": "izquierda",
-      "tamano": "mediano"
+    "archivo": "pedido-40-01",
+    "plano": 0,
+    "respaldo": {
+     "scene": "composicion",
+     "params": {
+      "lugar": "desierto",
+      "hora": "dia",
+      "persona": "no",
+      "piezas": [
+       {
+        "pieza": "casa",
+        "pos": "centro",
+        "tamano": "grande",
+        "anim": "acercarse"
+       },
+       {
+        "pieza": "bicicleta",
+        "pos": "izquierda",
+        "tamano": "mediano"
+       }
+      ],
+      "efecto": "brillo",
+      "bucle": true
      }
-    ],
-    "efecto": "brillo",
-    "bucle": true
+    }
    },
    "camera": "static",
    "transition": "cut",
@@ -392,7 +498,7 @@
   "funcionaria_aqui": "Yes. 'There's a door in the desert. It's unlocked.' is a flat statement with a built-in twist, and the image (a lone door in the dunes with heat waves) is understood with no sound. We skip any premise question or character card and go straight to sensory action. Numbered clues at the midpoint match our best retention. The ending cuts dry on an exclusive detail and completes the hook as a loop.",
   "decision": "Use the owner's hook 'There's a door in the desert. It's unlocked.' as plane 1 (8 words), with the loop sentence 'That's why there's a door in the desert.' leading into the hook's 'It's unlocked.' Hmm: better to split so loop reads as one sentence: 'And that's why, to this day,' + 'there's a door in the desert. It's unlocked.'"
  },
- "medida_estado": "esperando",
+ "medida_estado": "lista",
  "tanda": "pedido-40",
  "gancho_revisado": true
 }
