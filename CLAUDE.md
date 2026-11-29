@@ -93,6 +93,19 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. (Ya no hay sesión del l
   (reglas permanentes) o en `docs/PENDIENTE.md` (tareas en curso), con commit + push a main. Si quita algo, se borra de aquí.
   Así cualquier chat nuevo lo sabe todo.
 
+# Optimización y calidad (orden del dueño, siempre)
+
+- Contexto: lee solo las partes necesarias de cada archivo; no repitas lo ya dicho; explicaciones cortas.
+  Si el contexto se está llenando, avisa ANTES de compactar. Al resumir, conserva objetivos, decisiones,
+  archivos, errores y tareas pendientes.
+- Antes de modificar algo, analiza qué puede verse afectado. No inventes funciones, librerías ni datos;
+  si dudas, mira el código o la documentación. Soluciones sencillas, robustas y mantenibles.
+  No sacrifiques calidad por ahorrar tokens.
+- Verifica: comprueba cada cambio, ejecuta las pruebas pertinentes, revisa errores y casos límite.
+  No digas que algo funciona sin comprobarlo; si no se puede verificar, dilo claramente.
+- Comunicación clara y directa; explica las decisiones técnicas importantes; pregunta antes de cambios
+  importantes que no se hayan pedido.
+
 # Reglas técnicas
 
 - Secretos: solo en GitHub Secrets. Nunca pidas ni pegues claves o contraseñas.
