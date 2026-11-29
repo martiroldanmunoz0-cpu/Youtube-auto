@@ -138,9 +138,12 @@ Al empezar un chat nuevo, lee `docs/PENDIENTE.md` y sigue con lo que quede.
 
 - Estructuras variadas: no siempre «día 1 / hora 1». Los largos de historia se cuentan como un viaje.
 - Shorts: máx. 60 s, sin mínimo (el dueño quitó los 40 s, 29-nov); empiezan con pregunta o tema claro + gancho fuerte.
-- Gancho (plano 1): máximo 9 palabras. Quien SOLO oye esa frase sabe de qué va el vídeo y quiere seguir.
-  Cuenta lo más impactante o crea una amenaza o una apuesta directa. Nada de fragmentos de diálogo que
-  necesiten contexto, introducciones, fechas ni spoilers.
+- Gancho (plano 1), fórmula de los Shorts más vistos del nicho (29-nov, el dueño veía los nuestros flojos): PREMISA
+  ENTERA + SU PRIMERA CONSECUENCIA RARA en una sola frase de 12-22 palabras, de un tirón («If your skeleton disappeared
+  for 5 seconds, you'd drop like a wet towel.», «The bear was tied to a tree, and the president was brought over to
+  shoot it.»). Nada de teasers cortos («This man survived two atomic bombs.»), preguntas sueltas con pausa, fichas del
+  personaje, «Imagine…», fechas ni spoilers. Planos 2-3 siguen sin frenar («But…», «So…», «Meaning…») con la siguiente
+  consecuencia o el giro de lo que creías; nunca repiten la premisa ni dicen «Here's the truth». Detalle: `REGLAS_GANCHO`.
 - Bucle obligatorio: la última frase acaba a medias y el plano 1 la completa, como UNA sola frase natural.
   Va en un plano final con `"bucle": true` y la misma imagen del plano 1. `pipeline/build.py` lo revisa antes de montar
   (`revisar_gancho_y_bucle` en `pipeline/scripts.py`), pero el guion ya tiene que llegar bien hecho.

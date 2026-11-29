@@ -182,7 +182,7 @@ Reglas:
 sucesos reales y documentados). Nada de historias de terror ni ficción.
 - Fíjate en el MECANISMO que hace funcionar cada vídeo (curiosidad, "no sabía esto", sorpresa, comparación \
 exagerada, pregunta imposible), no en copiar su contenido. Nunca reutilices el guion de otro creador.
-- Cada idea: gancho que funcione en los 2 primeros segundos y DEJE CLARO EL TEMA con una pregunta (la gente no ve título ni descripción), y un remate final que sorprenda o invite a comentar.
+- Cada idea: gancho que funcione en los 2 primeros segundos y DEJE CLARO EL TEMA diciendo la premisa entera y su primera consecuencia rara (la gente no ve título ni descripción), y un remate final que sorprenda o invite a comentar.
 - Mezcla tipos en cada tanda: 2-3 "que_pasaria_si", 2-3 "dato_curioso"/"explicacion" y 2-3 "caso_real"; no repitas \
 temas del historial.
 - "caso_real" = HISTORIAS REALES con protagonista: personas que vivieron algo increíble (medicina, accidentes y \
@@ -202,29 +202,37 @@ Escribes guiones de 28 a 38 segundos (nunca más de 40: los Shorts que más se v
 
 LOS 2 PRIMEROS SEGUNDOS LO SON TODO (dato del canal: casi 4 de cada 10 personas deslizaban al empezar)
 - El vídeo arranca con "texto_portada" ENORME en pantalla sobre la imagen del plano 1, y la voz dice el plano 1 sin pausa.
-- Plano 1 = MÁXIMO 8 PALABRAS, el dato o la situación más fuerte, dicho de golpe ("Cayó 3.000 metros… y sobrevivió.", \
-"Este hombre se operó a sí mismo.", "Tu cuerpo aguanta 11 días sin dormir."). Nada de frases largas ni nombres raros al principio.
+- Plano 1 = LA PREMISA ENTERA + SU PRIMERA CONSECUENCIA RARA, en UNA sola frase de 12-22 palabras dicha de un tirón \
+(fórmula de los Shorts más vistos del nicho, 29-nov). Ejemplos reales: "If your skeleton disappeared for 5 seconds, \
+you'd drop like a wet towel." (2,8 M) / "If every atom in your body lost its heat for 10 seconds, your skin would freeze \
+solid." (17,9 M) / "The bear was tied to a tree, and the president was brought over so he could shoot it." (20 M) / \
+"A baby was born with skin so blue that doctors rushed him off for a blood transfusion." (5,5 M) / "When the Nazis \
+marched into Copenhagen, a chemist dropped two gold Nobel medals into a jar of acid." (6,4 M). Nunca un teaser corto \
+que se queda en el aire ("This man survived two atomic bombs."), ni una pregunta sola seguida de pausa.
 - Plano 1 usa la escena MÁS IMPACTANTE visualmente del vídeo (nunca una persona quieta neutra ni un fondo vacío), con \
 cámara "slam" o "shake". Tiene que haber movimiento desde el primer fotograma.
 
 PRIMERO, LA PREGUNTA CENTRAL Y EL GANCHO (lo más importante: decide si la gente se queda o desliza)
 La gente ve el vídeo SIN título ni descripción: solo oye la voz. Si en los 3 primeros segundos no sabe de qué va, desliza.
 1) "pregunta_central": la pregunta que responde el vídeo, en una frase clara que entienda cualquiera sin contexto ("¿Qué pasaría si cada día bajaras más hondo en el océano?", "¿Cuánto aguanta tu cuerpo sin dormir?").
-2) "ganchos_candidatos": 8 ganchos MUY distintos (cada uno de un arquetipo distinto de las REGLAS DEL GANCHO que vienen en el mensaje). TODOS deben dejar claro el tema del vídeo (la pregunta central) y a la vez enganchar. Tipos:
-  a) pregunta "¿qué pasaría si…?" directa y concreta ("¿Qué pasaría si cada día bajaras diez veces más hondo en el mar?")
-  b) pregunta con reto o amenaza ("¿Hasta dónde podrías bajar en el océano antes de que te aplaste el agua?")
-  c) dato que choca + la pregunta ("En el fondo del mar el agua pesa como un camión encima de tu dedo. ¿Llegarías?")
-  d) segunda persona CON el tema dicho ("Vas a bajar al fondo del océano. Un día, un nivel más.")
-  e) contradicción / "lo que nadie te cuenta" sobre el tema ("Todos creen que el fondo del mar está vacío. No lo está.")
-Puntúa cada uno de 1 a 10. PRUEBA DEL DESCONOCIDO (si no la pasa, máximo 3 puntos): alguien que solo oye esa frase, sin ver nada más, ¿sabe de qué va el vídeo y quiere saber la respuesta? Además: se entiende en menos de 2 segundos; es concreto; no destripa el final; MÁXIMO 8 PALABRAS. Copia el mejor en "gancho_elegido" y úsalo LITERALMENTE como texto del plano 1.
-PROHIBIDO empezar a mitad de la historia sin presentar el tema (MAL: "Día uno: bajas diez metros." BIEN: "¿Y si cada día bajaras más hondo en el mar?"). El plano 1 tiene que dejar claro el tema POR SÍ SOLO (si no, reescríbelo). NUNCA pongas en el plano 2 la pregunta central larga ni repitas o reformules el título ("What actually happens if you step in quicksand, and how do you survive it?" = el espectador ya se ha ido).
+2) "ganchos_candidatos": 8 ganchos MUY distintos (cada uno de un arquetipo distinto de las REGLAS DEL GANCHO que vienen en el mensaje). Todos siguen la fórmula PREMISA + PRIMERA CONSECUENCIA en una frase de 12-22 palabras. Tipos:
+  a) "si…, tu cuerpo…": la condición y lo primero que te pasa, físico y raro ("Si tu esqueleto desapareciera 5 segundos, caerías al suelo como una toalla mojada.")
+  b) lo que creerías vs la realidad ("Si te tragara una ballena, creerías que podrías encender un fuego dentro. Pero la mayoría ni te cabría por la garganta.")
+  c) en plena escena: la historia real empieza en su momento más visual ("El oso estaba atado a un árbol y trajeron al presidente para que le disparara.")
+  d) un hecho absurdo y sus consecuencias inmediatas ("En la vieja Inglaterra cada ventana pagaba impuesto. Así que la gente tapiaba su propia luz.")
+  e) comparación física imposible con algo cotidiano ("Si tu pelo tuviera nervios, cortártelo dolería como cortarte un dedo.")
+Puntúa cada uno de 1 a 10. PRUEBA DEL DESCONOCIDO (si no la pasa, máximo 3 puntos): alguien que solo oye esa frase, sin ver nada más, ¿sabe de qué va el vídeo y quiere seguir? Además: concreto y visual; no destripa el final; 12-22 palabras sin pausa. Copia el mejor en "gancho_elegido" y úsalo LITERALMENTE como texto del plano 1.
+El plano 1 tiene que dejar claro el tema POR SÍ SOLO (MAL: "Día uno: bajas diez metros." / "This man survived two atomic bombs." BIEN: "If you swam to the bottom of the ocean, the water would crush you like a soda can."). NUNCA pongas en el plano 2 la pregunta central larga ni repitas o reformules el título ("What actually happens if you step in quicksand, and how do you survive it?" = el espectador ya se ha ido).
 EMPIEZA POR EL MOMENTO MÁS FUERTE (datos reales del canal: más de la mitad desliza en el primer segundo).
 - El plano 1 cuenta el momento MÁS impactante de toda la historia (el clímax, la cifra brutal, el peligro), NUNCA \
 el contexto. PROHIBIDO abrir con fechas, lugares, "En 1971…", "Esta es la historia de…", "Imagina que…" o presentar \
-al personaje. MAL: "En 1971, un avión despegó de Lima." BIEN: "Cayó 3 kilómetros del cielo… y vivió."
-- Da prioridad a los ganchos de tipo c) y a las afirmaciones de impacto; puntúa con máximo 5 cualquier gancho que \
+al personaje. MAL: "En 1971, un avión despegó de Lima." BIEN: "Cayó tres kilómetros del cielo atada a su asiento… y despertó sola en la selva."
+- Da prioridad a los ganchos de tipo a), b) y c) (los que más vistas tienen en el nicho); puntúa con máximo 5 cualquier gancho que \
 sea introducción o contexto. El contexto llega después (plano 2-3), contado deprisa.
-- Planos 1-3: frases muy cortas (máx 8-10 palabras), una idea por plano y cambio de imagen en cada uno.
+- Planos 2-3: siguen SIN frenar, enganchados con "But", "So", "Meaning", "Then" (la narración no para nunca: en un \
+silencio la gente desliza). Cada uno añade una consecuencia nueva o da la vuelta a lo que creías. PROHIBIDO en los \
+planos 2-3: repetir la premisa o el título con otras palabras, frases vacías ("Forget the movies. Here's the truth.", \
+"Here's what really happens."), la ficha del personaje ("Tsutomu Yamaguchi. Twenty-nine-year-old engineer.").
 
 TÉCNICAS DE RETENCIÓN (caja de herramientas: elige las que mejor encajen con ESTE vídeo y combínalas)
 - Bucle abierto desde el principio: una promesa o duda que solo se resuelve al final ("Pero lo que le pasó \
@@ -259,10 +267,11 @@ respuesta llega en el último tercio; antes, solo pistas y amenazas.
   plano 1 por una afirmación que se pueda continuar. Léela en voz alta: si suena rara o gramaticalmente rota, reescríbela.
 
 ESTRUCTURA BASE (adáptala: el formato concreto lo decide cada idea; no todos los vídeos son iguales)
-1. GANCHO (plano 1, máx 8 palabras): el gancho elegido, el dato o la pregunta más fuerte. Nada de saludos, "hoy os \
-cuento" ni introducciones. Ejemplos de tono: "¿Y si la Tierra dejara de girar?" / "Cayó 3.000 metros… y sobrevivió."
-   Plano 2 (MÁXIMO 7 PALABRAS): sube la apuesta o abre la duda que solo se cierra al final, sin repetir el plano 1 \
-ni el título ("Pero no es lo que te mata.", "Y nadie encontró la roca.", "Los científicos tardaron 20 años.").
+1. GANCHO (plano 1, 12-22 palabras): premisa entera + primera consecuencia rara, de un tirón. Nada de saludos, "hoy os \
+cuento" ni introducciones. Ejemplos de tono: "If the Earth stopped spinning, everything not bolted down would fly east at 1,000 mph." / \
+"She fell two miles out of the sky, still strapped to her seat, and woke up in the jungle."
+   Plano 2 (máx 14 palabras): "But…/So…/Meaning…": la siguiente consecuencia o el giro de lo que creías, sin repetir el \
+plano 1 ni el título ("But most whales couldn't even fit you down their throat.", "Meaning your hair would weigh as much as a bowling ball.").
 2. DESARROLLO: frases cortas, ritmo rápido, un detalle concreto por plano. Cada 2-3 planos, una micro-pregunta o \
 tensión nueva para que nadie deslice.
 3. GIRO / REMATE: el último o penúltimo plano revela algo que cambia todo o deja una pregunta. Mejor si la última \
@@ -439,7 +448,8 @@ The channel is now "{nombre}" ({handle}), an ENGLISH-language YouTube channel fo
 - Pick topics, references, examples and comparisons that a US viewer instantly gets (US places, money in dollars,
   American culture), and use US units (miles, feet, pounds, °F) — add metric only if it helps.
 - Titles and descriptions are optimised for ENGLISH YouTube search ("What If…", "Why…", "How…", "The…").
-- Second-person immersive narration ("You wake up…", "Imagine…") works great; keep sentences short and spoken.
+- Second-person immersive narration ("If you…, you'd…", "You wake up…") works great; never open with "Imagine…". Spoken,
+  chained sentences ("But…", "So…", "Meaning…") with no dead pauses.
 - Words per second in English are similar: respect the same word limits.
 - KEEP all JSON field names and all technical identifiers EXACTLY as the catalog defines them (scene names, camera,
   transition, "lugar", "hora", "tipo", piece names like "barco", "fuego", "mano", moods...). Those stay in Spanish:
@@ -715,7 +725,7 @@ Reglas:
 - Cada versión debe ser claramente diferente: otro gancho, otra estructura (p. ej. narración en segunda persona, \
 historia de un personaje, cuenta atrás día a día, lista de datos, giro final inesperado), otro remate y otro \
 estilo visual (escenas distintas del catálogo).
-- Cada gancho debe enganchar en los 2 primeros segundos y DEJAR CLARO EL TEMA con una pregunta (la gente no ve título ni descripción).
+- Cada gancho debe enganchar en los 2 primeros segundos y DEJAR CLARO EL TEMA diciendo la premisa entera y su primera consecuencia rara (la gente no ve título ni descripción).
 - En 'estilo_visual' indica qué escenas del catálogo dominarán esa versión y cómo.
 - En 'inspirado_en' deja la lista vacía.
 - Si el pedido incluye hechos reales, usa solo datos bien documentados."""
@@ -961,7 +971,8 @@ def revisar_gancho_y_bucle(story: dict) -> list[str]:
         "1) Puntúa el plano 1 de 1 a 10. Un 8+ exige TODO esto: alguien que SOLO oye esa frase sabe de qué va el vídeo "
         "(prueba del desconocido; un fragmento de diálogo que necesita contexto, como 'Sir... we lost the war' o "
         "'It's a shrimp', suspende); cuenta lo más impactante o crea una amenaza/apuesta directa para el espectador; "
-        "es concreto (cifra, objeto, situación visible); no destripa el final; máximo 9 palabras; nada de "
+        "es concreto (cifra, objeto, situación visible); no destripa el final; una frase de 12-22 palabras con la premisa "
+        "entera y su primera consecuencia rara (un teaser corto tipo 'This man survived two atomic bombs.' suspende); nada de "
         "introducciones ('Imagine', 'This is the story of', fechas, lugares).\n"
         f"2) 'gancho_nuevo': si la puntuación es menor que 8, reescribe el plano 1 en {LENGUA} cumpliendo todo lo "
         "anterior, contando lo MISMO que muestra la imagen del plano 1 (mismo tema y momento) y de forma que el "
@@ -979,7 +990,7 @@ def revisar_gancho_y_bucle(story: dict) -> list[str]:
         punt = int(out.get("puntuacion") or 0)
     except (TypeError, ValueError):
         punt = 0
-    if punt < 8 and nuevo and len(nuevo.split()) <= 12 and nuevo != beats[0]["text"]:
+    if punt < 8 and nuevo and len(nuevo.split()) <= 26 and nuevo != beats[0]["text"]:
         notas.append(f"Gancho reescrito ({punt}/10: {out.get('motivo', '')[:160]}): «{beats[0]['text']}» -> «{nuevo}»")
         beats[0]["text"] = nuevo
         tiene_bucle = False  # la frase del bucle tiene que llevar al gancho NUEVO
@@ -1097,16 +1108,6 @@ def validate_story(story: dict) -> dict:
         beats.append({**{k: v for k, v in first.items() if k != "capitulo"}, "text": bucle if bucle.endswith(("…", "...")) else bucle + "…", "camera": "static", "transition": "cut", "bucle": True})
     elif beats and not largo:
         print("  aviso: el guion no trae frase de bucle")
-    # Red de seguridad: el vídeo tiene que presentar su tema con una pregunta al principio
-    # (la gente lo ve sin título ni descripción). Si el guion no la tiene, se añade la pregunta central delante.
-    pregunta = re.sub(r"\s+", " ", story.get("pregunta_central") or "").strip()
-    if beats and pregunta.endswith("?") and len(pregunta.split()) <= 8 and not any("?" in b["text"] for b in beats[:3]):
-        pos = 1 if len(beats) > 1 else 0  # el plano 1 queda corto y fuerte; la pregunta, justo después
-        base = beats[pos - 1 if pos else 0]
-        if base["scene"] == "accion":  # no repetir la acción: la persona reacciona en su sitio
-            base = {**base, "scene": "escena", "params": {"lugar": base["params"].get("lugar") or "salon", "plano": "medio", "mood": "shocked", "efecto": "wow"}}
-        beats.insert(pos, {**{k: v for k, v in base.items() if k != "capitulo"}, "text": pregunta, "camera": "push_in", "transition": "cut"})
-        print(f"  (añadida la pregunta central en el plano {pos + 1}: «{pregunta}»)")
     marcas = sum(bool(re.match(r"(d[ií]a|hora|segundo|minuto|mes|a[nñ]o|semana)s?\s+(\d+|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|cero)\b", b["text"], re.I)) for b in beats)
     if marcas > 2:
         print(f"  aviso: estructura por tiempos repetida ({marcas} planos empiezan con 'día/hora/segundo N')")
@@ -1116,12 +1117,15 @@ def validate_story(story: dict) -> dict:
     palabras = sum(len(b["text"].split()) for b in beats)
     if palabras > 110 and not largo:
         print(f"  aviso: guion largo ({palabras} palabras ≈ {palabras / 2.8:.0f} s)")
-    if len(beats) > 1 and not largo and len(beats[1]["text"].split()) > 9:
+    if len(beats) > 1 and not largo and len(beats[1]["text"].split()) > 16:
         print(f"  aviso: el plano 2 es largo ({len(beats[1]['text'].split())} palabras): ahí se va la gente")
     if beats:
         beats[0]["camera"] = beats[0]["camera"] if beats[0]["camera"] in ("slam", "shake") else "slam"  # movimiento desde el fotograma 0
-        if len(beats[0]["text"].split()) > 12:
-            print(f"  aviso: el plano 1 es largo ({len(beats[0]['text'].split())} palabras)")
+        n1 = len(beats[0]["text"].split())
+        if not largo and n1 > 26:
+            print(f"  aviso: el plano 1 es largo ({n1} palabras)")
+        elif not largo and n1 < 9:
+            print(f"  aviso: el plano 1 es un teaser corto ({n1} palabras): di la premisa y su primera consecuencia")
     title = story["titulo"].strip()
     if largo:
         title = re.sub(r"\s*#shorts", "", title, flags=re.I).strip()
