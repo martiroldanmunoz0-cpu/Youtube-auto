@@ -85,9 +85,7 @@ def check(mp4: Path, timeline: dict, script_text: str, end_card: float = 2.4) ->
     else:
         if fmt_dur < 15:
             problems.append(f"Demasiado corto para un Short ({fmt_dur:.0f}s)")
-        if 15 <= fmt_dur < 38:
-            problems.append(f"Dura {fmt_dur:.0f}s: menos de los 40 s que quieres")
-        elif 63 < fmt_dur <= 180:
+        if 63 < fmt_dur <= 180:
             problems.append(f"Dura {fmt_dur:.0f}s: más de 1 minuto")
         if fmt_dur > 180:
             problems.append(f"Demasiado largo para un Short ({fmt_dur:.0f}s, máximo 180)")

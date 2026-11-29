@@ -9,7 +9,7 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. (Ya no hay sesión del l
 2. Con su sí, lanza `pedido.yml` con `inputs[pedido]=…`, `inputs[cantidad]=1`, `inputs[a_medida]=true`
    (historias reales: `historia.yml`). Solo escribe el guion (~5 min).
 3. `git pull`; `python pipeline/medida.py pendientes` → ids. Lee `data/guiones/<id>.json`.
-4. Repasa el guion: gancho (reglas abajo), bucle final, 40-60 s, frases claras, campo `ambiente` en cada plano.
+4. Repasa el guion: gancho (reglas abajo), bucle final, máx. 60 s (sin mínimo de duración, 29-nov), frases claras, campo `ambiente` en cada plano.
 5. Dibuja TODOS los planos en `renderer/scenes/medida/<id>.mjs` (vertical 1080×1920): escena propia por plano,
    personajes dentro del decorado interactuando, movimiento de principio a fin, la frase se ve literalmente.
    DETALLADOS como los largos (orden del dueño, 29-nov): ~2 escenas por frase (unas 25-30 por Short), cada una distinta,
@@ -153,7 +153,7 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. (Ya no hay sesión del l
 # Guiones
 
 - Estructuras variadas: no siempre «día 1 / hora 1».
-- Shorts: 40-60 s, empiezan con pregunta o tema claro + gancho fuerte, y acaban enlazando con el inicio (bucle).
+- Shorts: máx. 60 s, sin mínimo (el dueño quitó los 40 s, 29-nov); empiezan con pregunta o tema claro + gancho fuerte, y acaban enlazando con el inicio (bucle).
 - Diálogo y gancho muy buenos; objetivo 90 % de retención. Haz lo que le gusta al público (mira `retencion.yml`).
 - No abuses de onomatopeyas (pim, pum, zas).
 
