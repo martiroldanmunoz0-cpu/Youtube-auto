@@ -134,7 +134,7 @@ def analizar_claude(inf: dict, cfg: dict) -> dict:
         ' "temas": {"mas": ["temas/ángulos a repetir"], "menos": ["temas/ángulos a evitar o enfocar distinto"]}}'
     )
     model = (cfg.get("generacion") or {}).get("modelo_analisis", "claude-opus-5-5")
-    r = anthropic.Anthropic().messages.create(model=model, max_tokens=5000, messages=[{"role": "user", "content": prompt}],
+    r = anthropic.Anthropic().messages.create(model=model, max_tokens=16000, messages=[{"role": "user", "content": prompt}],
                                               output_config={"effort": "low"})
     gasto.anthropic(r.model, r.usage, que=f"revisión {inf['tipo']}")
     texto = "".join(b.text for b in r.content if b.type == "text").strip()
