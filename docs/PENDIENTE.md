@@ -10,3 +10,4 @@ Actualizado: 29-nov-2026.
 6. Mod `aviso-chat` (.claude/skills/aviso-chat): línea bajo el chat con el % de contexto. Comprobar que se carga en un chat nuevo.
 7. 29-nov: Shorts por encargo en curso (aprobados): «What If Earth Lost Its Oxygen for 5 Seconds?» y «What If the Internet Shut Down Forever?» y el ficticio «The Kid Who Found a Door in the Desert». Flujo A completo (gancho con REGLAS_GANCHO, ~25-30 escenas, rehacer.yml, publicar solo).
 8. 29-nov: 2 largos por encargo: «What If Your CRUSH Could Feel Everything You Do?!» y «What If You Had Infinite IQ?». El dueño quiere VER LA MINIATURA antes de publicar: hacer la portada y enseñársela ANTES de montar con largo.yml; no montar hasta su ok.
+   - Miniatura del largo CRUSH: como la referencia que mandó (2 personajes muy juntos, sonrojados, coqueteo, corazón, estilo anime brillante) pero propia y algo «picante» (tensión romántica, nada explícito). Personajes adultos jóvenes.
