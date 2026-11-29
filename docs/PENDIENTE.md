@@ -8,6 +8,6 @@ Actualizado: 29-nov-2026.
 4. ✅ Handle corregido a @thecuriolabfac en PRIVACIDAD.md, TERMINOS.md y README.md.
 5. Nueva regla (en CLAUDE.md): borrar = quitarlo también del canal de YouTube.
 6. Mod `aviso-chat` (.claude/skills/aviso-chat): línea bajo el chat con el % de contexto. Comprobar que se carga en un chat nuevo.
-7. 29-nov: Shorts por encargo en curso (aprobados): «What If Earth Lost Its Oxygen for 5 Seconds?» y «What If the Internet Shut Down Forever?» y el ficticio «The Kid Who Found a Door in the Desert». HECHOS: pedido-38 programado 30/11, pedido-40 sube mañana (límite YouTube), pedido-39 montando → publicar su revisión si no hay fallo grave.
+7. 29-nov: Shorts por encargo HECHOS y aprobados: pedido-38 (oxígeno) programado 30/11; pedido-39 (internet) y pedido-40 (puerta del desierto) en cola, se suben solos el 30/11 (límite de subidas de YouTube).
 8. 29-nov: 2 largos por encargo, miniaturas APROBADAS por el dueño. largo-41-01 (CRUSH, 171 planos) y largo-42-01 (IQ, 164 planos) dibujados y montándose con largo.yml. Al salir su issue de revisión: publicar cerrando con la casilla marcada (si hay fallo grave: descartar, corregir y volver a montar).
    - Miniatura del largo CRUSH: como la referencia que mandó (2 personajes muy juntos, sonrojados, coqueteo, corazón, estilo anime brillante) pero propia y algo «picante» (tensión romántica, nada explícito). Personajes adultos jóvenes.
