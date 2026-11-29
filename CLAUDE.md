@@ -106,17 +106,13 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. (Ya no hay sesión del l
 - Comunicación clara y directa; explica las decisiones técnicas importantes; pregunta antes de cambios
   importantes que no se hayan pedido.
 
-# Skills externos (añadidos por el dueño, 29-nov, código abierto MIT, en `.claude/skills/`)
+# Skills externos (elegidos por el dueño, 29-nov, MIT, de Jakeschincariol/youtube-agent-skill, en `.claude/skills/`)
 
-- `yt-*` (Jakeschincariol/youtube-agent-skill): `yt-script` (21 fórmulas de gancho + `hookscore.py`), `yt-package`
-  (título+miniatura, `title.py`), `yt-retention`, `yt-seo`, `yt-shorts`, `yt-viral`, `yt-chapters`, `yt-comment`,
-  `yt-plan`, `yt-audit`, `yt-edit`.
-- `studio-script` (Melvynx/video-agent-skills): ganchos puntuados, re-gancho y «humanize» de guiones.
-- Úsalos como APOYO al escribir guiones, ganchos, títulos y portadas (p. ej. pasa el gancho por `hookscore.py` y el
-  título por `title.py`). Nuestras reglas de este CLAUDE.md mandan siempre: estilo papel, bucle, voz aprobada,
-  sin clonar voces ni ElevenLabs, sin publicar por otras vías. Su `voice.md` = lo que dice este archivo.
-- No instalados: el resto de video-agent-skills (Instagram/Treg, ElevenLabs, Codex, vídeos con cara) y
-  wilwaldon/Claude-Code-Video-Toolkit (solo es una lista de enlaces, sin licencia).
+- `yt-script`: SOLO como segunda opinión del gancho (`python3 .claude/skills/yt-script/hookscore.py --hook "..."`).
+  Son reglas genéricas: manda lo que dicen nuestros datos (lecciones, frenos) y las reglas de gancho de este archivo.
+- `yt-package`: revisa título + texto de miniatura juntos antes de publicar (`title.py --title "..." --thumb "..."`).
+- `yt-seo`: descripción y etiquetas pensadas en lo que la gente busca (ayuda al freno de búsquedas).
+- Nuestras reglas mandan siempre. Su `voice.md` = lo que dice este archivo. El dueño quitó el resto (no añadir más sin preguntar).
 
 # Reglas técnicas
 
