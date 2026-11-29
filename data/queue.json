@@ -450,5 +450,34 @@
     "youtube_id": "N466KYwvyYo",
     "lista_ok": true,
     "portada_ok": true
+  },
+  {
+    "id": "pedido-37-01",
+    "title": "G-Force: What 9 Gs Does to Your Body #shorts",
+    "description": "Fighter jet or roller coaster? 👇\n\nG-force: what 9 Gs does to your body in a fighter jet, and how pilots survive.\nThe F-16 has an Auto-GCAS system that takes over when a pilot blacks out.\n#gforce #fighterjet #humanbody #whatif #shorts\n\n▶️ More «Human Body»: https://www.youtube.com/playlist?list=PLDdE1HFoB5ZA",
+    "tags": [
+      "g-force",
+      "9g",
+      "what 9 gs does to your body",
+      "fighter jet",
+      "g-loc",
+      "pilot blackout",
+      "anti-g suit",
+      "auto-gcas",
+      "human body",
+      "what if",
+      "f-16",
+      "roller coaster"
+    ],
+    "video": "pedido-37-01.mp4",
+    "portada": "pedido-37-01_portada.jpg",
+    "lista": "Human Body",
+    "tag": "pedido-37",
+    "issue": 154,
+    "estado": "programado",
+    "publish_at": "2026-11-30T17:00:00Z",
+    "youtube_id": "a5JBtDonJDs",
+    "lista_ok": true,
+    "portada_ok": false
   }
 ]
