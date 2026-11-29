@@ -143,3 +143,15 @@ Ideas de estilo (no copia): luz de cine, primeros planos por encima del hombro, 
 - **Retención**: `retencion.yml` (cada día) lee de YouTube Analytics en qué frase se va la gente de cada largo y Short
   publicado; si hay datos nuevos, Claude actualiza las mejoras (separadas para largos y Shorts) en `lecciones.json`, que
   `scripts.py` mete en cada guion nuevo de ese tipo. No rehace vídeos.
+
+## Trabajar gastando menos contexto (29-11-2026)
+
+- Funciones de dibujo y decorados: `docs/API_DIBUJO.md` (nombre, firma y comentario de cada export de `renderer/lib/`).
+  Se regenera con `python tools/indice_api.py` al cambiar las libs (`--comprobar` avisa si está desfasado).
+- Largos nuevos en trozos: `renderer/scenes/medida/<id>/00_comun.mjs`, `01_cap1.mjs`…, `99_portada.mjs`.
+  `python pipeline/capitulos.py unir <id>` los pega en `<id>.mjs` (lo hacen solos aplicar_medida, build.py,
+  hoja_ancho, hoja_medida y portada_medida). El resultado es idéntico a un archivo único. No edites el `<id>.mjs`
+  generado: si tiene cambios a mano, unir se para. `partir <id>` trocea un largo antiguo (sin tocar el original).
+- Hojas ligeras: `node tools/hoja_ancho.mjs <id> <out.png> --pagina=16 --momentos=1`; la de 3 momentos solo para los
+  planos dudosos (`... 5 <desde> <hasta>`).
+- Estado de workflows, fallos, issues y cola: `python tools/estado.py` (`run <id>`, `log <id>`, `issue <n>`).

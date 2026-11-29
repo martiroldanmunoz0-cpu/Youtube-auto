@@ -8,7 +8,14 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "pipeline"))
+import capitulos  # noqa: E402
+
 vid = sys.argv[1]
+try:  # largo repartido en trozos (renderer/scenes/medida/<id>/): primero se pegan en <id>.mjs
+    capitulos.unir(vid)
+except ValueError as e:
+    sys.exit(str(e))
 f = ROOT / "data" / "guiones" / f"{vid}.json"
 st = json.loads(f.read_text(encoding="utf-8"))
 js = (ROOT / "renderer" / "scenes" / "medida" / f"{vid}.mjs").read_text(encoding="utf-8")

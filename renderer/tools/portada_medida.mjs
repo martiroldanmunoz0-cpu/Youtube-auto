@@ -4,11 +4,13 @@ import { createCanvas, GlobalFonts } from '@napi-rs/canvas';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { unirCapitulos } from './capitulos.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url)), root = path.join(here, '..', '..');
 const fd = path.join(root, 'assets', 'fonts');
 for (const f of fs.readdirSync(fd).filter((f) => f.endsWith('.ttf'))) GlobalFonts.registerFromPath(path.join(fd, f), /anton/i.test(f) ? 'Anton' : 'Poppins');
 GlobalFonts.registerFromPath(path.join(root, 'assets', 'branding', 'fonts', 'Anton-Regular.ttf'), 'Anton');
 const [id, out] = process.argv.slice(2);
+unirCapitulos(id);
 const { KIT } = await import(path.join(here, '..', 'scenes', 'medida.mjs'));
 const mod = await import(path.join(here, '..', 'scenes', 'medida', `${id}.mjs`));
 if (typeof mod.portada !== 'function') { console.error('Sin portada en', id); process.exit(2); }

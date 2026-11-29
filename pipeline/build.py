@@ -23,6 +23,7 @@ from soundtrack import make_soundtrack
 import sonido
 from voice import synth
 import qa
+import capitulos
 
 GAP = 0.12      # silencio entre planos (s): las frases van seguidas
 LEAD_IN = 0.0   # sin silencio inicial: la voz arranca en el fotograma 0
@@ -201,6 +202,10 @@ def build_story(story: dict, out_dir: Path, cfg: dict, reuse_voice: bool = True)
     write_json(ROOT / "data" / "tiempos" / f"{sid}.json",
                [{"start": round(b["start"], 2), "end": round(b["end"], 2), "text": b.get("text", "")} for b in beats])
     mp4 = out_dir / f"{sid}.mp4"
+    # Escenas repartidas en trozos por capítulo (renderer/scenes/medida/<id>/): se pegan en <id>.mjs antes de dibujar
+    for arch in sorted({str((b.get("params") or {}).get("archivo") or "") for b in story["beats"] if b.get("scene") == "medida"} | {sid}):
+        if arch:
+            capitulos.unir(arch)
     r = subprocess.run(["node", str(RENDERER / "render.mjs"), str(tl_path), str(mp4), "--audio", str(audio)], capture_output=True, text=True)
     print(r.stdout[-2000:], end="")
     if r.returncode != 0:
@@ -213,7 +218,7 @@ def build_story(story: dict, out_dir: Path, cfg: dict, reuse_voice: bool = True)
     rc = subprocess.run(["node", str(RENDERER / "render.mjs"), str(tl_path), str(portada), "--cover"], capture_output=True, text=True)
     medida_mod = RENDERER / "scenes" / "medida" / f"{sid}.mjs"
     portada_propia = False
-    if medida_mod.exists() and re.search(r"export\s+function\s+portada\b", medida_mod.read_text()):
+    if medida_mod.exists() and re.search(r"export\s+(?:function\s+portada\b|\{[^}]*\bportada\b)", medida_mod.read_text()):
         # Portada dibujada por Claude con nuestros personajes (export portada() del archivo a medida): siempre manda
         rp = subprocess.run(["node", str(RENDERER / "tools" / "portada_medida.mjs"), sid, str(portada)], capture_output=True, text=True, cwd=RENDERER)
         portada_propia = rp.returncode == 0 and portada.exists()
