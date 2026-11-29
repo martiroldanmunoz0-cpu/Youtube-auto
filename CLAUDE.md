@@ -90,9 +90,10 @@ Al empezar un chat nuevo, lee `docs/PENDIENTE.md` y sigue con lo que quede.
   subidos NO cuentan (se pueden volver a proponer).
 - Si pide ver la miniatura antes de subir, no publiques hasta que dé el ok.
 - Sé atento: revisa gancho, bucle y detalles antes de montar; no esperes a que el dueño lo note.
-- MEMORIA: toda orden, preferencia o regla nueva del dueño (o que quite una antigua) se guarda EN EL MOMENTO en este CLAUDE.md
-  (reglas permanentes) o en `docs/PENDIENTE.md` (tareas en curso), con commit + push a main. Si quita algo, se borra de aquí.
-  Así cualquier chat nuevo lo sabe todo.
+- MEMORIA (el dueño lo repite, 29-nov): TODAS sus instrucciones, preferencias y reglas (o las que quite) se guardan EN EL MOMENTO
+  en este CLAUDE.md, sin esperar a que lo pida, con commit + push a main. `docs/PENDIENTE.md` solo para tareas a medio hacer.
+  Si quita algo, se borra de aquí. Así cualquier chat nuevo lo sabe todo.
+- Los largos están muy bien así; los cambios de ganchos de Shorts no los tocan (29-nov).
 
 # Optimización y calidad (orden del dueño, siempre)
 
