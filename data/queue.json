@@ -528,13 +528,16 @@
     "lista": "Incredible True Stories",
     "tag": "pedido-40",
     "issue": 161,
-    "estado": "pendiente",
-    "publish_at": "2026-12-01T17:00:00Z"
+    "estado": "programado",
+    "publish_at": "2026-12-01T17:00:00Z",
+    "youtube_id": "nzCVQEXxS6o",
+    "lista_ok": true,
+    "portada_ok": true
   },
   {
     "id": "pedido-39-01",
     "title": "Internet Shutdown: What Happens to You #shorts",
-    "description": "Cash or barter? Pick one. 👇\n\nWhat happens if the internet shut down forever? An internet shutdown hour by hour: cards fail, ATMs die, planes stop and shelves empty.\nIn 2021, Facebook engineers got locked out of their own building because their badges ran on the same network.\nSurvive It series. Cash or barter? Pick one.\n#shorts #internetshutdown #whatif #surviveit #curiosity",
+    "description": "Cash or barter? Pick one. 👇\n\nWhat happens if the internet shut down forever? An internet shutdown hour by hour: cards fail, ATMs die, planes stop and shelves empty.\nIn 2021, Facebook engineers got locked out of their own building because their badges ran on the same network.\nSurvive It series. Cash or barter? Pick one.\n#shorts #internetshutdown #whatif #surviveit #curiosity\n\n▶️ More «What If...?»: https://www.youtube.com/playlist?list=PLDcwZJpfCQbc",
     "tags": [
       "internet shutdown",
       "what if the internet shut down",
@@ -552,7 +555,38 @@
     "lista": "What If...?",
     "tag": "pedido-39",
     "issue": 164,
-    "estado": "pendiente",
-    "publish_at": "2026-12-02T00:00:00Z"
+    "estado": "programado",
+    "publish_at": "2026-12-02T00:00:00Z",
+    "youtube_id": "cVJoicr07A0",
+    "lista_ok": true,
+    "portada_ok": true
+  },
+  {
+    "id": "largo-41-01",
+    "title": "What If Your CRUSH Could Feel Everything You Do?!",
+    "description": "Would you share every feeling with your crush? YES or NO? 👇\n\nWhat if your crush could feel everything you feel? A second-person story about a shared-feeling link, from a Lego to a highway swerve.\nBonus fact: about 1 in 60 people may have mirror-touch synesthesia, where watching touch makes them feel it.\n#bodywhatifs #whatif #humanbody #crush #thecurioLab\n\n▶️ More «Human Body»: https://www.youtube.com/playlist?list=PLDdE1HFoB5ZA",
+    "tags": [
+      "what if your crush felt your pain",
+      "shared feelings",
+      "mirror-touch synesthesia",
+      "body what-ifs",
+      "what if human body",
+      "feel what someone else feels",
+      "the curio lab",
+      "crush story",
+      "what happens if",
+      "human body facts",
+      "second person story"
+    ],
+    "video": "largo-41-01.mp4",
+    "portada": "largo-41-01_portada.jpg",
+    "lista": "Human Body",
+    "tag": "largo-43",
+    "issue": 166,
+    "estado": "programado",
+    "publish_at": "2026-11-30T20:30:00Z",
+    "youtube_id": "vf8_xaT0PBM",
+    "lista_ok": true,
+    "portada_ok": true
   }
 ]
