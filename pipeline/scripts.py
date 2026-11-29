@@ -210,7 +210,7 @@ cámara "slam" o "shake". Tiene que haber movimiento desde el primer fotograma.
 PRIMERO, LA PREGUNTA CENTRAL Y EL GANCHO (lo más importante: decide si la gente se queda o desliza)
 La gente ve el vídeo SIN título ni descripción: solo oye la voz. Si en los 3 primeros segundos no sabe de qué va, desliza.
 1) "pregunta_central": la pregunta que responde el vídeo, en una frase clara que entienda cualquiera sin contexto ("¿Qué pasaría si cada día bajaras más hondo en el océano?", "¿Cuánto aguanta tu cuerpo sin dormir?").
-2) "ganchos_candidatos": 5 ganchos MUY distintos. TODOS deben dejar claro el tema del vídeo (la pregunta central) y a la vez enganchar. Tipos:
+2) "ganchos_candidatos": 8 ganchos MUY distintos (cada uno de un arquetipo distinto de las REGLAS DEL GANCHO que vienen en el mensaje). TODOS deben dejar claro el tema del vídeo (la pregunta central) y a la vez enganchar. Tipos:
   a) pregunta "¿qué pasaría si…?" directa y concreta ("¿Qué pasaría si cada día bajaras diez veces más hondo en el mar?")
   b) pregunta con reto o amenaza ("¿Hasta dónde podrías bajar en el océano antes de que te aplaste el agua?")
   c) dato que choca + la pregunta ("En el fondo del mar el agua pesa como un camión encima de tu dedo. ¿Llegarías?")
@@ -733,6 +733,15 @@ def ideas_for_request(request: str, n: int, history: list[dict], cfg: dict) -> d
     return make_params(SYSTEM_PEDIDO, None, user, ANALYSIS_SCHEMA, models(cfg)[0])
 
 
+def _reglas_gancho() -> str:
+    try:
+        from ganchos import REGLAS_GANCHO  # noqa: PLC0415
+
+        return REGLAS_GANCHO + "\n"
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def story_params(idea: dict, analysis: dict, cfg: dict) -> dict:
     catalog = catalog_for("historias")
     style = (cfg["generacion"].get("estilo_preferido") or "").strip()
@@ -749,6 +758,7 @@ def story_params(idea: dict, analysis: dict, cfg: dict) -> dict:
         + (f"Pedido original del dueño del canal (respétalo): \"{pedido()}\"\n\n" if pedido() else "")
         + (f"Estilo que prefiere el dueño del canal:\n{style}\n\n" if style else "")
         + retention_block()
+        + ("" if largo else _reglas_gancho())
         + f"Idea a desarrollar:\n{json.dumps(idea, ensure_ascii=False)}\n\n"
         + parecidos_block(idea)
         + ("ANÁLISIS DEL GANCHO (rellena 'analisis_gancho' ANTES que los candidatos): en 'parecidos' apunta los vídeos de arriba "
@@ -921,7 +931,29 @@ def revisar_gancho_y_bucle(story: dict) -> list[str]:
               "required": ["puntuacion", "motivo", "gancho_nuevo", "frase_bucle"],
               "properties": {"puntuacion": {"type": "integer"}, "motivo": {"type": "string"},
                              "gancho_nuevo": {"type": "string"}, "frase_bucle": {"type": "string"}}}
-    out = _cheap_json(
+    # 1) Torneo con el modelo bueno y las reglas de pipeline/ganchos.py (8 candidatos de arquetipos distintos).
+    try:
+        import ganchos  # noqa: PLC0415
+
+        t = ganchos.torneo(story)
+    except Exception as e:  # noqa: BLE001
+        print(f"  aviso: torneo de ganchos falló ({str(e)[:120]})")
+        t = None
+    if t:
+        nuevo_t, p_nuevo, p_actual = ganchos.ganador(t, beats[0]["text"])
+        out = {"puntuacion": p_nuevo if nuevo_t != beats[0]["text"] else p_actual,
+               "motivo": (t.get("actual") or {}).get("fallos", ""),
+               "gancho_nuevo": nuevo_t if nuevo_t != beats[0]["text"] else "",
+               "frase_bucle": t.get("frase_bucle", "")}
+        if out["gancho_nuevo"]:
+            out["puntuacion"] = min(p_actual, 7)  # fuerza el cambio abajo
+            if t.get("texto_pantalla") and re.sub(r"\s+", " ", t.get("elegido") or "").strip() == nuevo_t:
+                story["cover_text"] = t["texto_pantalla"].strip()  # voz y texto en pantalla cuentan lo mismo
+            out["motivo"] = f"torneo {p_actual}->{p_nuevo}/10; {out['motivo']}"
+    else:
+        out = None
+    # 2) Si no hay torneo, el revisor barato de siempre.
+    out = out or _cheap_json(
         f"Eres el revisor más exigente de ganchos de YouTube Shorts. Más de la mitad de la gente desliza en el PRIMER "
         f"segundo y ve el vídeo SIN título: solo oye la primera frase y ve la imagen.\n"
         f"Título: {story.get('title', '')}\nTexto grande en pantalla al empezar: {story.get('cover_text', '')}\n"

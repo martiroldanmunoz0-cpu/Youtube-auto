@@ -9,7 +9,7 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. (Ya no hay sesión del l
 2. Con su sí, lanza `pedido.yml` con `inputs[pedido]=…`, `inputs[cantidad]=1`, `inputs[a_medida]=true`
    (historias reales: `historia.yml`). Solo escribe el guion (~5 min).
 3. `git pull`; `python pipeline/medida.py pendientes` → ids. Lee `data/guiones/<id>.json`.
-4. Repasa el guion: gancho (reglas abajo), bucle final, máx. 60 s (sin mínimo de duración, 29-nov), frases claras, campo `ambiente` en cada plano.
+4. Repasa el guion: gancho (reglas abajo + `REGLAS_GANCHO` de `pipeline/ganchos.py`: 8 candidatos de arquetipos distintos, elige el mejor ANTES de dibujar el plano 1), bucle final, máx. 60 s (sin mínimo de duración, 29-nov), frases claras, campo `ambiente` en cada plano.
 5. Dibuja TODOS los planos en `renderer/scenes/medida/<id>.mjs` (vertical 1080×1920): escena propia por plano,
    personajes dentro del decorado interactuando, movimiento de principio a fin, la frase se ve literalmente.
    DETALLADOS como los largos (orden del dueño, 29-nov): ~2 escenas por frase (unas 25-30 por Short), cada una distinta,
@@ -113,6 +113,7 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. (Ya no hay sesión del l
 
 # Skills externos (elegidos por el dueño, 29-nov, MIT, de Jakeschincariol/youtube-agent-skill, en `.claude/skills/`)
 
+- Ganchos: el torneo de `pipeline/ganchos.py` (reglas de vyralcontent/content-skills y rediumvex/viral-hooks-skill, MIT, adaptadas) los elige con el modelo bueno al montar; a mano, `python pipeline/ganchos.py data/guiones/<id>.json [--aplicar]` (necesita ANTHROPIC_API_KEY) o aplica sus reglas tú (29-nov).
 - `yt-script`: SOLO como segunda opinión del gancho (`python3 .claude/skills/yt-script/hookscore.py --hook "..."`).
   Son reglas genéricas: manda lo que dicen nuestros datos (lecciones, frenos) y las reglas de gancho de este archivo.
 - `yt-package`: revisa título + texto de miniatura juntos antes de publicar (`title.py --title "..." --thumb "..."`).
