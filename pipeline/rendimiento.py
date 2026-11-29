@@ -134,8 +134,15 @@ def analizar_claude(inf: dict, cfg: dict) -> dict:
         ' "temas": {"mas": ["temas/ángulos a repetir"], "menos": ["temas/ángulos a evitar o enfocar distinto"]}}'
     )
     model = (cfg.get("generacion") or {}).get("modelo_analisis", "claude-opus-5-5")
+    S, L = {"type": "string"}, {"type": "array", "items": {"type": "string"}}
+
+    def O(**p):  # noqa: N802
+        return {"type": "object", "additionalProperties": False, "required": list(p), "properties": p}
+    schema = O(frenos={"type": "array", "items": O(freno=S, prueba=S, solucion=S, aplicar_en=S)}, resumen=S, patrones_exito=L,
+               flojos={"type": "array", "items": O(id=S, titulo=S, que_falla=S, mejora=S)}, trafico=S, suscriptores=S,
+               acciones=L, para_guiones=O(largos=S, shorts=S), temas=O(mas=L, menos=L))
     r = anthropic.Anthropic().messages.create(model=model, max_tokens=16000, messages=[{"role": "user", "content": prompt}],
-                                              output_config={"effort": "low"})
+                                              output_config={"effort": "low", "format": {"type": "json_schema", "schema": schema}})
     gasto.anthropic(r.model, r.usage, que=f"revisión {inf['tipo']}")
     texto = "".join(b.text for b in r.content if b.type == "text").strip()
     m = re.search(r"\{.*\}", texto, re.S)
