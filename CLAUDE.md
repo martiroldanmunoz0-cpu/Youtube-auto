@@ -88,6 +88,7 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. (Ya no hay sesión del l
 - Escenas: hechas a medida en papel, con personajes que interactúan con el entorno.
 - Sonido: sin efectos de risa y con sonido de ambiente en cada plano (campo `ambiente`).
 - Los ganchos los eliges tú solo. Los vídeos largos de historia se cuentan como un viaje.
+- El dueño quiere también historias FICTICIAS contadas como relato (no solo «¿y si…?» ni historias reales) en el canal (29-nov). Inclúyelas al proponer ideas.
 - Antes de proponer ideas nuevas, comprueba que NO ESTÁN SUBIDAS al canal (ni algo parecido): vídeos públicos del canal
   (vidIQ `vidiq_channel_videos` @thecuriolabfac, short y long) + los programados de `data/queue.json`. Los guiones hechos
   pero no subidos NO cuentan (se pueden volver a proponer).
