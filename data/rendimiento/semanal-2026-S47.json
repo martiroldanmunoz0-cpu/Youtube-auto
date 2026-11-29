@@ -1,187 +1,37 @@
 {
   "tipo": "semanal",
   "periodo": "2026-S47",
-  "desde": "2026-11-19",
-  "hasta": "2026-11-25",
+  "desde": "2026-11-21",
+  "hasta": "2026-11-27",
   "canal": {
-    "views": 3938,
-    "estimatedMinutesWatched": 2148,
-    "subscribersGained": 6,
+    "views": 7522,
+    "estimatedMinutesWatched": 3390,
+    "subscribersGained": 7,
     "subscribersLost": 0,
-    "likes": 83,
+    "likes": 125,
     "comments": 1,
     "shares": 1,
-    "subs_netos": 6,
-    "subs_por_1000": 1.52,
-    "interaccion_pct": 2.16
+    "subs_netos": 7,
+    "subs_por_1000": 0.93,
+    "interaccion_pct": 1.69
   },
   "canal_anterior": {},
   "fuentes_canal": {
-    "feed Shorts": 3793,
-    "búsqueda": 107,
-    "sugeridos": 42,
-    "otras páginas YT": 16,
-    "página del canal": 11,
+    "feed Shorts": 7065,
+    "búsqueda": 364,
+    "sugeridos": 43,
+    "otras páginas YT": 43,
+    "página del canal": 18,
     "directo/otros": 2,
-    "externo": 1
+    "externo": 2
   },
   "ingresos": "no disponible (<HttpError 401 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-1)",
   "videos": [
     {
-      "views": 764,
-      "estimatedMinutesWatched": 356,
-      "averageViewDuration": 45,
-      "averageViewPercentage": 77.93,
-      "subscribersGained": 4,
-      "subscribersLost": 0,
-      "likes": 20,
-      "comments": 1,
-      "shares": 1,
-      "subs_netos": 4,
-      "subs_por_1000": 5.24,
-      "interaccion_pct": 2.88,
-      "youtube_id": "GggCgUVPdwU",
-      "id": "pedido-25-01-r1",
-      "titulo": "What Happens If You Stop Sleeping? The 11-Day Record #shorts",
-      "duracion": 58,
-      "tipo": "short",
-      "publicado": "2026-11-24T17:00:00Z",
-      "lista": "Human Body",
-      "retencion": {
-        "vs_parecidos": 0.663,
-        "gancho": {
-          "seg": 14.5,
-          "queda": 0.841
-        },
-        "peores_frases": [
-          {
-            "plano": 1,
-            "texto": "What happens to your body without sleep?",
-            "seg": 2.8,
-            "pierde": 0.228
-          },
-          {
-            "plano": 2,
-            "texto": "Randy Gardner, seventeen, wanted a science fair project.",
-            "seg": 5.6,
-            "pierde": 0.2
-          },
-          {
-            "plano": 0,
-            "texto": "This teenager stayed awake for 11 days.",
-            "seg": 0.0,
-            "pierde": 0.122
-          },
-          {
-            "plano": 3,
-            "texto": "Hour twenty-four: you react like a drunk driver.",
-            "seg": 8.8,
-            "pierde": 0.09
-          },
-          {
-            "plano": 17,
-            "texto": "The boy who refused to sleep... couldn't.",
-            "seg": 49.0,
-            "pierde": 0.039
-          }
-        ]
-      },
-      "nota": 58,
-      "vs_mediana": {
-        "averageViewPercentage": 0.85,
-        "views": 0.79,
-        "subs_por_1000": 4.08,
-        "interaccion_pct": 1.34
-      },
-      "grupo": "top",
-      "fuentes": {
-        "feed Shorts": 748,
-        "búsqueda": 14,
-        "página del canal": 1,
-        "externo": 1,
-        "directo/otros": 0
-      }
-    },
-    {
-      "views": 777,
-      "estimatedMinutesWatched": 275,
-      "averageViewDuration": 38,
-      "averageViewPercentage": 71.9,
-      "subscribersGained": 2,
-      "subscribersLost": 0,
-      "likes": 16,
-      "comments": 0,
-      "shares": 0,
-      "subs_netos": 2,
-      "subs_por_1000": 2.57,
-      "interaccion_pct": 2.06,
-      "youtube_id": "h9V0jVWpuNY",
-      "id": "pedido-26-01-r1",
-      "titulo": "What If You Dug Straight Down? Where You'd Really Come Out #shorts",
-      "duracion": 53,
-      "tipo": "short",
-      "publicado": "2026-11-23T20:30:00Z",
-      "lista": "What If...?",
-      "retencion": {
-        "vs_parecidos": 0.529,
-        "gancho": {
-          "seg": 13.25,
-          "queda": 0.916
-        },
-        "peores_frases": [
-          {
-            "plano": 0,
-            "texto": "What if you dug straight down from Kansas?",
-            "seg": 0.0,
-            "pierde": 0.165
-          },
-          {
-            "plano": 15,
-            "texto": "So the next time you pick up a shovel and wonder,…",
-            "seg": 45.9,
-            "pierde": 0.095
-          },
-          {
-            "plano": 4,
-            "texto": "Two and a half miles down, rock hits 130 degrees.",
-            "seg": 10.5,
-            "pierde": 0.087
-          },
-          {
-            "plano": 1,
-            "texto": "Everyone says you'd pop out in China.",
-            "seg": 3.0,
-            "pierde": 0.081
-          },
-          {
-            "plano": 2,
-            "texto": "Six feet down, you're already exhausted.",
-            "seg": 5.6,
-            "pierde": 0.068
-          }
-        ]
-      },
-      "nota": 53,
-      "vs_mediana": {
-        "averageViewPercentage": 0.78,
-        "views": 0.8,
-        "subs_por_1000": 2.0,
-        "interaccion_pct": 0.96
-      },
-      "grupo": "medio",
-      "fuentes": {
-        "feed Shorts": 761,
-        "búsqueda": 12,
-        "página del canal": 1,
-        "otras páginas YT": 1,
-        "directo/otros": 0
-      }
-    },
-    {
-      "views": 1158,
-      "estimatedMinutesWatched": 594,
-      "averageViewDuration": 58,
-      "averageViewPercentage": 112.05000000000001,
+      "views": 1422,
+      "estimatedMinutesWatched": 860,
+      "averageViewDuration": 69,
+      "averageViewPercentage": 133.98,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 26,
@@ -189,7 +39,7 @@
       "shares": 0,
       "subs_netos": 0,
       "subs_por_1000": 0.0,
-      "interaccion_pct": 2.25,
+      "interaccion_pct": 1.83,
       "youtube_id": "uA1KcNUGmps",
       "id": "pedido-23-01-r1",
       "titulo": "What If You Fell Into the Grand Canyon? Movies vs Reality #shorts",
@@ -198,65 +48,65 @@
       "publicado": "2026-11-23T20:30:00Z",
       "lista": "What If...?",
       "retencion": {
-        "vs_parecidos": 0.681,
+        "vs_parecidos": 0.678,
         "gancho": {
           "seg": 13.0,
-          "queda": 1.332
+          "queda": 1.561
         },
         "peores_frases": [
           {
             "plano": 0,
             "texto": "What if you fell into the Grand Canyon?",
             "seg": 0.0,
-            "pierde": 0.241
+            "pierde": 0.227
           },
           {
             "plano": 9,
             "texto": "Movie: a helicopter scoops you up for free.",
             "seg": 23.3,
-            "pierde": 0.1
-          },
-          {
-            "plano": 1,
-            "texto": "Forget the movies. Here's the truth.",
-            "seg": 2.7,
-            "pierde": 0.091
+            "pierde": 0.108
           },
           {
             "plano": 13,
             "texto": "The canyon isn't one sheer wall. It's a giant staircase of ledges.",
             "seg": 34.5,
-            "pierde": 0.083
+            "pierde": 0.091
           },
           {
-            "plano": 12,
-            "texto": "Now, here's what almost nobody knows.",
-            "seg": 32.4,
-            "pierde": 0.054
+            "plano": 1,
+            "texto": "Forget the movies. Here's the truth.",
+            "seg": 2.7,
+            "pierde": 0.084
+          },
+          {
+            "plano": 2,
+            "texto": "Your foot slips.",
+            "seg": 4.7,
+            "pierde": 0.055
           }
         ]
       },
-      "nota": 47,
+      "nota": 67,
       "vs_mediana": {
-        "averageViewPercentage": 1.22,
-        "views": 1.2,
-        "subs_por_1000": 0.0,
-        "interaccion_pct": 1.04
+        "averageViewPercentage": 1.89,
+        "views": 1.14,
+        "subs_por_1000": null,
+        "interaccion_pct": 1.0
       },
-      "grupo": "medio",
+      "grupo": "top",
       "fuentes": {
-        "feed Shorts": 1101,
-        "búsqueda": 38,
-        "otras páginas YT": 7,
-        "página del canal": 3,
+        "feed Shorts": 1356,
+        "búsqueda": 52,
+        "otras páginas YT": 8,
+        "página del canal": 4,
         "directo/otros": 0
       }
     },
     {
-      "views": 1239,
-      "estimatedMinutesWatched": 923,
+      "views": 1244,
+      "estimatedMinutesWatched": 925,
       "averageViewDuration": 72,
-      "averageViewPercentage": 105.37,
+      "averageViewPercentage": 105.04,
       "subscribersGained": 0,
       "subscribersLost": 0,
       "likes": 21,
@@ -273,223 +123,584 @@
       "publicado": "2026-11-24T01:30:00Z",
       "lista": "Incredible True Stories",
       "retencion": {
-        "vs_parecidos": 0.47,
+        "vs_parecidos": 0.472,
         "gancho": {
           "seg": 17.25,
-          "queda": 0.574
+          "queda": 0.586
         },
         "peores_frases": [
           {
             "plano": 1,
             "texto": "How did one man survive both atomic bombs, and what do few people know about his story?",
             "seg": 2.5,
-            "pierde": 0.324
+            "pierde": 0.326
           },
           {
             "plano": 2,
             "texto": "Tsutomu Yamaguchi. Twenty-nine-year-old engineer. One business trip to Hiroshima.",
             "seg": 9.6,
-            "pierde": 0.159
+            "pierde": 0.155
           },
           {
             "plano": 0,
             "texto": "This man survived two atomic bombs.",
             "seg": 0.0,
-            "pierde": 0.136
+            "pierde": 0.138
           },
           {
             "plano": 3,
             "texto": "August sixth, 1945. You're walking to work with a briefcase.",
             "seg": 13.4,
-            "pierde": 0.057
+            "pierde": 0.055
           },
           {
             "plano": 13,
             "texto": "Around one hundred sixty people likely lived through both.",
             "seg": 50.5,
-            "pierde": 0.045
+            "pierde": 0.044
+          }
+        ]
+      },
+      "nota": 58,
+      "vs_mediana": {
+        "averageViewPercentage": 1.48,
+        "views": 1.0,
+        "subs_por_1000": null,
+        "interaccion_pct": 0.92
+      },
+      "grupo": "medio",
+      "fuentes": {
+        "feed Shorts": 1189,
+        "búsqueda": 45,
+        "otras páginas YT": 7,
+        "página del canal": 2,
+        "directo/otros": 1
+      }
+    },
+    {
+      "views": 1308,
+      "estimatedMinutesWatched": 522,
+      "averageViewDuration": 38,
+      "averageViewPercentage": 66.03,
+      "subscribersGained": 4,
+      "subscribersLost": 0,
+      "likes": 25,
+      "comments": 1,
+      "shares": 1,
+      "subs_netos": 4,
+      "subs_por_1000": 3.06,
+      "interaccion_pct": 2.06,
+      "youtube_id": "GggCgUVPdwU",
+      "id": "pedido-25-01-r1",
+      "titulo": "What Happens If You Stop Sleeping? The 11-Day Record #shorts",
+      "duracion": 58,
+      "tipo": "short",
+      "publicado": "2026-11-24T17:00:00Z",
+      "lista": "Human Body",
+      "retencion": {
+        "vs_parecidos": 0.655,
+        "gancho": {
+          "seg": 14.5,
+          "queda": 0.723
+        },
+        "peores_frases": [
+          {
+            "plano": 1,
+            "texto": "What happens to your body without sleep?",
+            "seg": 2.8,
+            "pierde": 0.211
+          },
+          {
+            "plano": 2,
+            "texto": "Randy Gardner, seventeen, wanted a science fair project.",
+            "seg": 5.6,
+            "pierde": 0.191
+          },
+          {
+            "plano": 0,
+            "texto": "This teenager stayed awake for 11 days.",
+            "seg": 0.0,
+            "pierde": 0.117
+          },
+          {
+            "plano": 3,
+            "texto": "Hour twenty-four: you react like a drunk driver.",
+            "seg": 8.8,
+            "pierde": 0.095
+          },
+          {
+            "plano": 4,
+            "texto": "Your vision blurs, and everything goes dark.",
+            "seg": 12.0,
+            "pierde": 0.032
+          }
+        ]
+      },
+      "nota": 51,
+      "vs_mediana": {
+        "averageViewPercentage": 0.93,
+        "views": 1.05,
+        "subs_por_1000": null,
+        "interaccion_pct": 1.13
+      },
+      "grupo": "medio",
+      "fuentes": {
+        "feed Shorts": 1269,
+        "búsqueda": 27,
+        "página del canal": 4,
+        "otras páginas YT": 3,
+        "externo": 1,
+        "directo/otros": 0
+      }
+    },
+    {
+      "views": 1,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 62,
+      "averageViewPercentage": 11.69,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "subs_netos": 0,
+      "subs_por_1000": 0.0,
+      "interaccion_pct": 0.0,
+      "youtube_id": "PVv4gw50eLU",
+      "id": "largo-27-01",
+      "titulo": "What If You Had to Spend $1 Billion in 30 Days?",
+      "duracion": 536,
+      "tipo": "largo",
+      "publicado": "2026-11-25T21:00:00Z",
+      "lista": "What If...?",
+      "retencion": {},
+      "nota": 50,
+      "vs_mediana": {
+        "averageViewPercentage": 1.0,
+        "views": 1.0,
+        "subs_por_1000": null,
+        "interaccion_pct": null
+      },
+      "grupo": "medio",
+      "fuentes": {
+        "sugeridos": 1
+      }
+    },
+    {
+      "views": 883,
+      "estimatedMinutesWatched": 310,
+      "averageViewDuration": 38,
+      "averageViewPercentage": 72.04,
+      "subscribersGained": 2,
+      "subscribersLost": 0,
+      "likes": 18,
+      "comments": 0,
+      "shares": 0,
+      "subs_netos": 2,
+      "subs_por_1000": 2.27,
+      "interaccion_pct": 2.04,
+      "youtube_id": "h9V0jVWpuNY",
+      "id": "pedido-26-01-r1",
+      "titulo": "What If You Dug Straight Down? Where You'd Really Come Out #shorts",
+      "duracion": 53,
+      "tipo": "short",
+      "publicado": "2026-11-23T20:30:00Z",
+      "lista": "What If...?",
+      "retencion": {
+        "vs_parecidos": 0.521,
+        "gancho": {
+          "seg": 13.25,
+          "queda": 0.916
+        },
+        "peores_frases": [
+          {
+            "plano": 0,
+            "texto": "What if you dug straight down from Kansas?",
+            "seg": 0.0,
+            "pierde": 0.177
+          },
+          {
+            "plano": 15,
+            "texto": "So the next time you pick up a shovel and wonder,…",
+            "seg": 45.9,
+            "pierde": 0.091
+          },
+          {
+            "plano": 4,
+            "texto": "Two and a half miles down, rock hits 130 degrees.",
+            "seg": 10.5,
+            "pierde": 0.084
+          },
+          {
+            "plano": 1,
+            "texto": "Everyone says you'd pop out in China.",
+            "seg": 3.0,
+            "pierde": 0.079
+          },
+          {
+            "plano": 5,
+            "texto": "In 1970, Soviet engineers started drilling Kola.",
+            "seg": 14.3,
+            "pierde": 0.067
+          }
+        ]
+      },
+      "nota": 48,
+      "vs_mediana": {
+        "averageViewPercentage": 1.01,
+        "views": 0.71,
+        "subs_por_1000": null,
+        "interaccion_pct": 1.11
+      },
+      "grupo": "medio",
+      "fuentes": {
+        "feed Shorts": 862,
+        "búsqueda": 14,
+        "página del canal": 3,
+        "otras páginas YT": 1,
+        "directo/otros": 0
+      }
+    },
+    {
+      "views": 1287,
+      "estimatedMinutesWatched": 369,
+      "averageViewDuration": 33,
+      "averageViewPercentage": 63.9,
+      "subscribersGained": 1,
+      "subscribersLost": 0,
+      "likes": 14,
+      "comments": 0,
+      "shares": 0,
+      "subs_netos": 1,
+      "subs_por_1000": 0.78,
+      "interaccion_pct": 1.09,
+      "youtube_id": "-nfEN6PTy8o",
+      "id": "pedido-27-01",
+      "titulo": "What Actually Happens If You Step in Quicksand? #shorts",
+      "duracion": 52,
+      "tipo": "short",
+      "publicado": "2026-11-26T00:00:00Z",
+      "lista": "Myths vs Facts",
+      "retencion": {
+        "vs_parecidos": 0.55,
+        "gancho": {
+          "seg": 13.0,
+          "queda": 0.828
+        },
+        "peores_frases": [
+          {
+            "plano": 1,
+            "texto": "What actually happens if you step in quicksand, and how do you survive it?",
+            "seg": 3.2,
+            "pierde": 0.156
+          },
+          {
+            "plano": 0,
+            "texto": "Movies lied about quicksand. It can't swallow you.",
+            "seg": 0.0,
+            "pierde": 0.148
+          },
+          {
+            "plano": 2,
+            "texto": "But it can still kill you.",
+            "seg": 6.9,
+            "pierde": 0.09
+          },
+          {
+            "plano": 5,
+            "texto": "In real life, quicksand is twice as dense as you.",
+            "seg": 12.9,
+            "pierde": 0.082
+          },
+          {
+            "plano": 11,
+            "texto": "That's what kills people. Not the sand. The water.",
+            "seg": 31.9,
+            "pierde": 0.074
+          }
+        ]
+      },
+      "nota": 45,
+      "vs_mediana": {
+        "averageViewPercentage": 0.9,
+        "views": 1.03,
+        "subs_por_1000": null,
+        "interaccion_pct": 0.6
+      },
+      "grupo": "medio",
+      "fuentes": {
+        "feed Shorts": 1211,
+        "búsqueda": 56,
+        "otras páginas YT": 8,
+        "directo/otros": 0
+      }
+    },
+    {
+      "views": 231,
+      "estimatedMinutesWatched": 82,
+      "averageViewDuration": 39,
+      "averageViewPercentage": 71.05,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "subs_netos": 0,
+      "subs_por_1000": 0.0,
+      "interaccion_pct": 2.6,
+      "youtube_id": "cqDG-YcTPjA",
+      "id": "pedido-29-01",
+      "titulo": "The Tunguska Explosion: What Blew Up Over Siberia? #shorts",
+      "duracion": 56,
+      "tipo": "short",
+      "publicado": "2026-11-26T17:00:00Z",
+      "lista": "Weird Science",
+      "retencion": {
+        "vs_parecidos": 0.717,
+        "gancho": {
+          "seg": 14.0,
+          "queda": 0.767
+        },
+        "peores_frases": [
+          {
+            "plano": 1,
+            "texto": "What exploded over Siberia in 1908 with no crater and no meteorite?",
+            "seg": 2.6,
+            "pierde": 0.35
+          },
+          {
+            "plano": 0,
+            "texto": "Nobody found what blew up over Siberia.",
+            "seg": 0.0,
+            "pierde": 0.125
+          },
+          {
+            "plano": 3,
+            "texto": "June 1908. You're Semyon, sitting on a porch.",
+            "seg": 9.2,
+            "pierde": 0.125
+          },
+          {
+            "plano": 2,
+            "texto": "A thousand Hiroshimas of power.",
+            "seg": 7.1,
+            "pierde": 0.108
+          },
+          {
+            "plano": 6,
+            "texto": "Eighty million trees, flattened like matchsticks.",
+            "seg": 17.8,
+            "pierde": 0.042
           }
         ]
       },
       "nota": 44,
       "vs_mediana": {
-        "averageViewPercentage": 1.15,
-        "views": 1.28,
-        "subs_por_1000": 0.0,
-        "interaccion_pct": 0.78
+        "averageViewPercentage": 1.0,
+        "views": 0.19,
+        "subs_por_1000": null,
+        "interaccion_pct": 1.42
+      },
+      "grupo": "medio",
+      "fuentes": {
+        "feed Shorts": 218,
+        "búsqueda": 7,
+        "otras páginas YT": 6,
+        "directo/otros": 0
+      }
+    },
+    {
+      "views": 1146,
+      "estimatedMinutesWatched": 321,
+      "averageViewDuration": 30,
+      "averageViewPercentage": 57.18,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "likes": 15,
+      "comments": 0,
+      "shares": 0,
+      "subs_netos": 0,
+      "subs_por_1000": 0.0,
+      "interaccion_pct": 1.31,
+      "youtube_id": "txUQ6PUNiqc",
+      "id": "pedido-28-01",
+      "titulo": "The Bloop: The Ocean Sound Nobody Could Explain #shorts",
+      "duracion": 53,
+      "tipo": "short",
+      "publicado": "2026-11-25T22:15:00Z",
+      "lista": "Weird Science",
+      "retencion": {
+        "vs_parecidos": 0.439,
+        "gancho": {
+          "seg": 13.25,
+          "queda": 0.612
+        },
+        "peores_frases": [
+          {
+            "plano": 2,
+            "texto": "1997. You're a NOAA analyst, listening for Soviet submarines.",
+            "seg": 6.2,
+            "pierde": 0.26
+          },
+          {
+            "plano": 0,
+            "texto": "The ocean made a sound no animal could.",
+            "seg": 0.0,
+            "pierde": 0.205
+          },
+          {
+            "plano": 1,
+            "texto": "What made the mysterious Bloop sound in the ocean in 1997?",
+            "seg": 2.5,
+            "pierde": 0.2
+          },
+          {
+            "plano": 16,
+            "texto": "And that's how, when ice that big breaks apart, in 1997…",
+            "seg": 48.3,
+            "pierde": 0.06
+          },
+          {
+            "plano": 3,
+            "texto": "One night, a deep roar hits your headphones.",
+            "seg": 10.7,
+            "pierde": 0.058
+          }
+        ]
+      },
+      "nota": 43,
+      "vs_mediana": {
+        "averageViewPercentage": 0.8,
+        "views": 0.92,
+        "subs_por_1000": null,
+        "interaccion_pct": 0.72
       },
       "grupo": "flojo",
       "fuentes": {
-        "feed Shorts": 1183,
-        "búsqueda": 43,
-        "otras páginas YT": 7,
-        "directo/otros": 1,
-        "página del canal": 1
+        "feed Shorts": 960,
+        "búsqueda": 163,
+        "otras páginas YT": 9,
+        "externo": 1,
+        "directo/otros": 0
       }
     }
   ],
   "competencia": {
-    "posicion": "Confirmo el diagnóstico con varias correcciones de cifras. The Curio Lab tiene 8 suscriptores y una mediana de 880 vistas por vídeo. Los Shorts sostienen el canal (1.205 de mediana) y los largos están en 0,5. La mediana de los parecidos es 88.877 vistas (rango 21.224–275.491, no 88.865 ni 275.485), unas 100 veces más. La única señal positiva son los dos Shorts más recientes, 'Quicksand' a 2,9x y 'The Bloop' a 2,6x de su ritmo normal (no 3,0x y 2,7x). Los dos llevan solo 1,6 días publicados y el canal tiene muy poco historial, así que es una pista, no una tendencia. Los datos son incoherentes (9 vídeos totales frente a 11 analizados). Los dos vídeos con 0 vistas pueden estar recién subidos o no ser públicos, así que hay que revisarlos antes de darlos por fallidos.",
+    "posicion": "Confirmo el diagnóstico de fondo, pero corrijo casi todas las cifras. The Curio Lab tiene 12 suscriptores (no 8), una mediana de 598 vistas (no 880) y 69% de Shorts (no 82%). Los Shorts sostienen el canal con 1.204 de mediana, y los dos largos están en 0 vistas. La mediana de los parecidos es 72.635 vistas (rango 23.520–277.070), unas 121 veces más. Las señales positivas son ahora más fuertes: 'Sun' va a 15,4x y 'Water' a 11,9x de su ritmo normal, aunque solo llevan 0,6–0,7 días y la cifra puede bajar mucho. 'Quicksand' (2,8x) y 'The Bloop' (2,6x) llevan unos 3,4 días. Los datos siguen siendo incoherentes (13 vídeos totales frente a 16 analizados), y conviene comprobar que los largos con 0 vistas son públicos antes de darlos por fallidos.",
     "diferencias": [
       {
         "metrica": "Vistas medianas por vídeo",
-        "nosotros": "880 (Shorts 1.205; largos 0,5)",
-        "ellos": "88.877 (rango 21.224–275.491)",
-        "que_hacer": "Concentrar toda la producción en Shorts, donde ya hay tracción. Pausar los largos hasta que la mediana de los Shorts pase de 5.000 vistas."
+        "nosotros": "598 (Shorts 1.204; largos 0)",
+        "ellos": "72.635 (rango 23.520–277.070)",
+        "que_hacer": "Concentrar la producción en Shorts. Pausar los largos hasta que la mediana de los Shorts supere 5.000 vistas."
       },
       {
         "metrica": "% de Shorts",
-        "nosotros": "82%",
-        "ellos": "100% (4 de 5 parecidos entre el 97 y el 100%; solo ConChaser está en 0%)",
+        "nosotros": "69%",
+        "ellos": "100% (4 de 5 entre el 97 y el 100%; ConChaser 0%)",
         "que_hacer": "Publicar solo Shorts durante 4–6 semanas."
       },
       {
         "metrica": "Subidas por semana",
-        "nosotros": "11,0 (cifra inflada por la ráfaga de lanzamiento)",
-        "ellos": "7,5 (rango 1,9–21)",
-        "que_hacer": "Mantener 6–8 Shorts por semana de forma estable. La constancia importa más que el volumen."
+        "nosotros": "16,0 (inflada por la ráfaga inicial)",
+        "ellos": "7,8 (rango 1,9–21)",
+        "que_hacer": "Estabilizar en 6–8 Shorts por semana con un calendario fijo."
       },
       {
         "metrica": "Duración mediana de los Shorts",
-        "nosotros": "53 s",
+        "nosotros": "52 s",
         "ellos": "71,5 s (los que se salen van de 17 a 116 s)",
-        "que_hacer": "Probar dos versiones: Shorts de escalada de 70–90 s frente a Shorts de dato único de 20–30 s. Evitar la franja intermedia de 50 s, que no aprovecha ninguno de los dos formatos."
+        "que_hacer": "Comparar Shorts de escalada de 70–90 s con Shorts de dato único de 20–30 s."
       },
       {
         "metrica": "Duración de los largos",
-        "nosotros": "517 s",
-        "ellos": "702 s (los largos de ConChaser que se salen duran 831–1.106 s)",
-        "que_hacer": "Cuando se retomen los largos, hacerlos de 12–15 min con una sola premisa desarrollada en lugar de listas."
+        "nosotros": "498 s",
+        "ellos": "689 s (los largos de ConChaser que se salen duran 846–1.106 s)",
+        "que_hacer": "Cuando se retomen, hacerlos de 12–15 min con una sola premisa."
       },
       {
         "metrica": "% de títulos 'What if'",
-        "nosotros": "27%",
-        "ellos": "38% (93–100% en ConChaser y OutwardAnimates)",
-        "que_hacer": "Crear una serie con una plantilla fija de título y un único elemento variable."
+        "nosotros": "50% (no 27%)",
+        "ellos": "38% (100% en OutwardAnimates, 70% en ConChaser)",
+        "que_hacer": "Ya estamos por encima. Convertirlo en una serie con plantilla fija, porque los dos Shorts a 11,9–15,4x son 'What if'."
       },
       {
         "metrica": "% de títulos en forma de pregunta",
-        "nosotros": "55%",
-        "ellos": "77%",
-        "que_hacer": "Subir a más del 75%. El Short en auge de arenas movedizas ya es una pregunta."
+        "nosotros": "69% (no 55%)",
+        "ellos": "70%",
+        "que_hacer": "Ya estamos a la par. Mantener el gancho en forma de pregunta."
       },
       {
         "metrica": "Longitud media del título",
-        "nosotros": "57 caracteres",
-        "ellos": "53 caracteres",
-        "que_hacer": "Usar 40–55 caracteres con un solo gancho. 'Last Person on Earth: 5 Movie Myths…' mezcla dos ideas en un mismo título."
+        "nosotros": "54 caracteres",
+        "ellos": "55 caracteres",
+        "que_hacer": "A la par. Mantener un solo gancho por título: 'Last Person on Earth: 5 Movie Myths…' mezcla dos ideas."
+      },
+      {
+        "metrica": "% de títulos con número",
+        "nosotros": "38%",
+        "ellos": "10%",
+        "que_hacer": "Usar el número solo si es la escala absurda en sí. Los dos largos flojos llevan número."
       },
       {
         "metrica": "Vistas por suscriptor",
-        "nosotros": "110",
-        "ellos": "1,7",
-        "que_hacer": "No es una fortaleza: solo refleja que hay 8 suscriptores. Medir los suscriptores ganados por cada 1.000 vistas."
+        "nosotros": "49,8",
+        "ellos": "1,67",
+        "que_hacer": "No es una fortaleza: solo refleja que hay 12 suscriptores. Medir los suscriptores ganados por cada 1.000 vistas."
       },
       {
         "metrica": "% de likes",
-        "nosotros": "1,66%",
-        "ellos": "2,25%",
-        "que_hacer": "Cerrar cada Short con un remate visual o un giro final, en lugar de cortar justo después del dato."
+        "nosotros": "1,65%",
+        "ellos": "2,24%",
+        "que_hacer": "Cerrar cada Short con un remate visual en lugar de cortar justo después del dato."
       },
       {
         "metrica": "% de comentarios",
-        "nosotros": "0,013%",
-        "ellos": "0,033%",
-        "que_hacer": "Terminar con una elección binaria para el espectador y fijar un comentario con esa misma pregunta."
+        "nosotros": "0,02%",
+        "ellos": "0,034%",
+        "que_hacer": "Terminar con una elección binaria y fijar un comentario con esa misma pregunta."
       }
     ],
     "patrones_virales": [
-      "Serie con una plantilla fija y una sola variable que cambia. Lo muestran House In Crisis (23–43x), ConChaser (10–36x) y OutwardAnimates (4–14x).",
-      "Escala absurda aplicada a algo reconocible: tamaño, velocidad o multiplicación llevados al extremo (OutwardAnimates, hasta 13,8x y 19,6x de ritmo).",
-      "Premisa en segunda persona, donde la situación le ocurre al espectador ('What If You…'). Aparece en los tres largos de ConChaser que se salen y en los Shorts de House In Crisis.",
-      "Intuición rota o explicación de un mecanismo ('menos de lo que crees', 'por qué es imposible', 'por qué ocurre'). Lo usan Beyond the Observable Universe (16,7–19,3x), Silenthys (10–13x) y Mo and Coocoo (3–3,5x).",
-      "Un único gancho por título. Emojis, '!?' y hashtags van detrás del gancho y nunca lo sustituyen.",
-      "La duración no decide el resultado (17–116 s). Lo que separa a los vídeos que se salen de los flojos dentro de un mismo canal es el ángulo: las variantes demasiado técnicas o de nicho fallan."
+      "Serie con una plantilla fija y una sola variable que cambia. Lo muestran House In Crisis (24–43x de su mediana), ConChaser (10,5–24,2x) y OutwardAnimates (4,3–16,6x).",
+      "Escala absurda aplicada a algo reconocible (tamaño, velocidad o multiplicación llevados al extremo). OutwardAnimates llega a 16,6x de su mediana y a 14,0x de su ritmo normal.",
+      "Premisa en segunda persona ('What If You…'), donde la situación le ocurre al espectador. Aparece en los tres largos de ConChaser que se salen y en los cuatro Shorts en auge de House In Crisis (18,7–58,5x).",
+      "Intuición rota o explicación de un mecanismo ('menos de lo que crees', 'por qué es imposible'). Lo usan Beyond the Observable Universe (16,3–18,3x), Silenthys (7,8–13,8x) y Mo and Coocoo (3,5x).",
+      "Un único gancho al principio del título. Emojis, '!?' y hashtags van detrás del gancho y nunca lo sustituyen.",
+      "La duración no decide el resultado: los vídeos que se salen duran entre 17 y 116 s. Dentro de un mismo canal, lo que separa a los vídeos que se salen de los flojos es el ángulo, y las variantes técnicas o de nicho fallan."
     ],
     "pruebas": [
-      "Serie de 6 Shorts en segunda persona con la plantilla 'What if your [objeto cotidiano] could [capacidad]?' (por ejemplo, 'What if your shadow could walk away?'). Medir la mediana frente a 1.205 vistas y los suscriptores por cada 1.000 vistas. Funciona si la mediana supera 3.000.",
-      "Serie de 6 Shorts del tipo 'What actually happens if you…' o 'Why…', con el mismo formato del Short de arenas movedizas (por ejemplo, 'What Actually Happens If You Sneeze in Space?'). Funciona si 3 de los 6 superan 2x el ritmo normal del canal en 48 h.",
-      "Prueba de duración: 4 Shorts de escalada de 75–90 s frente a 4 Shorts de dato único de 20–25 s. Comparar el porcentaje de visualización y las vistas a 7 días.",
-      "Cierre con una elección binaria y comentario fijado en todos los Shorts durante 2 semanas. Funciona si los comentarios superan el 0,03% y los likes el 2%."
+      "Serie de 6 Shorts 'What if your [objeto cotidiano] could [capacidad]?' (por ejemplo, 'What if your shadow could walk away?'). Funciona si la mediana supera 3.000 vistas frente a las 1.204 actuales. Medir también los suscriptores por cada 1.000 vistas.",
+      "Serie de 6 Shorts 'What actually happens if you…/Why…' (por ejemplo, 'What Actually Happens If You Sneeze in Space?'). Funciona si 3 de los 6 superan 2x el ritmo normal del canal a las 48 h.",
+      "Prueba de duración: 4 Shorts de escalada de 75–90 s frente a 4 de dato único de 20–25 s. Comparar el porcentaje de visualización y las vistas a 7 días.",
+      "Cierre con elección binaria y comentario fijado durante 2 semanas. Funciona si los comentarios superan el 0,03% y los likes el 2%."
     ],
     "formatos_emergentes": [
       {
-        "formato": "Escalada progresiva: una premisa 'What if' que se agrava paso a paso (más grande, más rápido, multiplicado) a lo largo de 70–115 s.",
-        "evidencia": "OutwardAnimates tiene 4 Shorts en auge (4,8–19,6x) y House In Crisis 4 Shorts de construcción de criaturas (15–51x).",
-        "como_aplicarlo": "El muñeco sufre una premisa que crece en cada plano. Ejemplo propio: 'What if your hiccups got 10x louder every hour?', mostrando cristales que se rompen y vecinos que huyen.",
+        "formato": "Premisa hipotética visual que escala o se construye paso a paso a lo largo de 70–115 s.",
+        "evidencia": "OutwardAnimates tiene 4 Shorts en auge (3,5–14,0x) y House In Crisis 4 (18,7–58,5x). Nuestros 'What if' van a 11,9–15,4x, aunque con menos de 1 día publicados.",
+        "como_aplicarlo": "El muñeco sufre una premisa que crece en cada plano. Ejemplo: 'What if your hiccups got louder every hour?', con cristales que se rompen y vecinos que huyen.",
         "aplicar": true
       },
       {
-        "formato": "Explicación de un mecanismo con 'Why/How': una pregunta concreta respondida en menos de 60–90 s con un giro inesperado.",
-        "evidencia": "Silenthys (3,3–7,7x), Mo and Coocoo (2,8x) y nuestro propio Short de arenas movedizas (2,9x).",
-        "como_aplicarlo": "El muñeco hace de narrador y experimenta la causa en sí mismo. Ejemplo: 'Why do your fingers wrinkle in the bath?'",
+        "formato": "Explicación de un mecanismo con 'Why/How': una pregunta concreta respondida en 40–90 s con un giro inesperado.",
+        "evidencia": "Silenthys (4,1–19,4x), Mo and Coocoo (2,6–4,4x) y nuestro Short de arenas movedizas (2,8x).",
+        "como_aplicarlo": "El muñeco experimenta la causa en sí mismo. Ejemplo: 'Why do your fingers wrinkle in the bath?'",
         "aplicar": true
       },
       {
         "formato": "Recopilaciones de 1 a 4 horas.",
-        "evidencia": "Solo aparecen en referentes (Unexplained Mysteries a 3,8–4,2x y Uncharted Mysteries a 6,1–10,7x), que tienen miles de vídeos de archivo.",
-        "como_aplicarlo": "No aplicable con 9–11 vídeos. Reconsiderarlo cuando haya más de 100 Shorts para montar un recopilatorio.",
+        "evidencia": "Solo aparecen en referentes: Unexplained Mysteries (3,5–3,6x) y Uncharted Mysteries (6,8–16,9x).",
+        "como_aplicarlo": "No aplicable con 13–16 vídeos. Reconsiderarlo cuando haya más de 100 Shorts.",
         "aplicar": false
       }
     ],
     "para_guiones": {
-      "largos": "En pausa hasta que la mediana de los Shorts supere 5.000 vistas. Al volver: 12–15 min, una sola premisa en segunda persona desarrollada como escalada progresiva, no listas, y un título de un solo gancho de menos de 55 caracteres.",
-      "shorts": "Gancho como pregunta en el primer segundo. Alternar dos formatos: escalada 'What if your…' de 75–90 s y 'Why/What actually happens' de 30–50 s con un giro. El muñeco vive la premisa en primera persona y cada Short cierra con un remate visual y una elección binaria. Títulos de 40–55 caracteres."
+      "largos": "En pausa hasta que la mediana de los Shorts supere 5.000 vistas. Al volver: 12–15 min con una sola premisa en segunda persona desarrollada como escalada progresiva, no como lista. Título de un solo gancho, de menos de 55 caracteres y sin número salvo que el número sea la escala.",
+      "shorts": "Gancho en forma de pregunta en el primer segundo. Alternar dos formatos: escalada 'What if your…' de 75–90 s y 'Why/What actually happens' de 40–60 s con un giro. El muñeco vive la premisa y cada Short cierra con un remate visual y una elección binaria. Títulos de 40–55 caracteres."
     }
   },
   "analisis": {
-    "resumen": "No hay periodo anterior con el que comparar porque canal_anterior viene vacío. Esta es la primera semana medible y además coincide con la revisión 2026-S47, en la que se basaron las conclusiones previas. Los 4 Shorts sumaron 3.938 vistas, 2.148 minutos vistos y 6 suscriptores netos (1,52 por cada 1.000 vistas), con un 2,16% de interacción pero solo 1 comentario y 1 compartido. El alcance y la conversión fueron por caminos distintos. Los dos Shorts con más vistas y más de un 100% visto (Yamaguchi, 1.239 vistas y 105%; Grand Canyon, 1.158 vistas y 112%) no ganaron ningún suscriptor. Los dos con menos vistas (sueño, 764; excavar, 777) aportaron los 6. Con 4 vídeos todo esto son pistas, no conclusiones: se confirman las conclusiones previas con algunos matices.",
-    "patrones_exito": [
-      "Los dos Shorts con más vistas (Yamaguchi y Grand Canyon) usan una entidad buscable y reconocible en el título y superan el 100% visto. Eso indica bucle y revisionado: el Grand Canyon retiene el 133% en el segundo 13. También son los que más vistas sacan de búsqueda (43 y 38, frente a 14 y 12).",
-      "La conversión llega con temas del cuerpo humano o el espectador en segunda persona. 'What Happens If You Stop Sleeping?' logra 5,24 suscriptores por cada 1.000 vistas, 4,08 veces la mediana, y un 2,88% de interacción, la mejor del periodo. Es una curiosidad útil y personal, no un espectáculo ajeno.",
-      "Las frases secas con un remate corto retienen casi el 100%. En cambio, en los cuatro vídeos la mayor fuga está en los segundos 0 a 3: una pregunta genérica en el arranque o la premisa repetida en forma de pregunta hacen perder entre el 17% y el 32%.",
-      "Todos duran entre 52 y 69 s. Con 4 vídeos no hay datos suficientes para saber si la duración influye; las diferencias se explican mejor por el gancho y el tema."
-    ],
-    "flojos": [
-      {
-        "id": "pedido-24-01-r1",
-        "titulo": "The Man Who Survived Two Atomic Bombs: Tsutomu Yamaguchi #shorts",
-        "que_falla": "Tiene la peor retención frente a vídeos parecidos (0,47) y el peor gancho: solo queda el 57,4% en el segundo 17. La pregunta del segundo 2,5 ('How did one man survive both atomic bombs...?') pierde el 32,4% justo después de haberlo afirmado. La ficha de datos 'Tsutomu Yamaguchi. Twenty-nine-year-old engineer...' pierde otro 15,9%. Quien supera ese arranque se queda y repite (105% visto), pero hay 0 suscriptores en 1.239 vistas y un 1,69% de interacción. Es una historia ajena sin continuidad hacia el canal.",
-        "mejora": "En las próximas historias reales, pasar del dato inicial directamente a la acción en segunda persona, con el nombre integrado ('August 6th, 1945. Tsutomu Yamaguchi is walking to work...'), sin preguntas ni fichas. Cerrar con el dato oficial y exclusivo ('Japan officially recognized only one') en lugar de 'likely 160'. Agruparlas en una serie reconocible con su lista para que el alcance se convierta en suscriptores."
-      },
-      {
-        "id": "pedido-23-01-r1",
-        "titulo": "What If You Fell Into the Grand Canyon? Movies vs Reality #shorts",
-        "que_falla": "Engancha mucho (112% visto, 1.158 vistas, 38 desde búsqueda), pero consigue 0 suscriptores. El arranque 'What if you fell into the Grand Canyon?' pierde el 24,1%. 'Forget the movies. Here's the truth.' pierde el 9,1% y la frase de película suelta en el segundo 23,3 pierde el 10%.",
-        "mejora": "Mantener Movies vs Reality como serie fija, con el mito y su refutación en el mismo plano. Abrir con la consecuencia ('You fall into the Grand Canyon. You'd probably survive.') y quitar las transiciones vacías. Para convertir, dejar claro que es una serie con varios episodios (rótulo de serie y lista) y cerrar con una elección binaria."
-      },
-      {
-        "id": "pedido-26-01-r1",
-        "titulo": "What If You Dug Straight Down? Where You'd Really Come Out #shorts",
-        "que_falla": "Es el porcentaje visto más bajo del periodo (71,9%, 0,78 veces la mediana) y su retención frente a parecidos es de 0,529. Pierde el 16,5% en el segundo 0 con 'What if you dug straight down from Kansas?' y el 9,5% con el cierre moralizante 'So the next time you pick up a shovel...', que rompe el bucle. Aun así convierte bien: 2 suscriptores, 2,57 por cada 1.000 vistas.",
-        "mejora": "En los 'What if' geológicos, abrir con la consecuencia física ('Dig straight down from Kansas and you won't hit China — you'll drown.'). Escalar con cifras de calor y profundidad en frases secas y terminar con el último dato, sin moraleja."
-      }
-    ],
-    "trafico": "El feed de Shorts aporta 3.793 de las 3.938 vistas (96%), así que el resultado depende de la retención en los primeros 3 segundos. La búsqueda aporta 107 (2,7%) y se concentra en los títulos con una entidad buscable: Yamaguchi 43 y Grand Canyon 38, frente a 14 y 12 en los otros dos. Los sugeridos (42) y la página del canal (11) son casi nada, lo que indica que todavía no hay sesiones entre vídeos. Qué hacer: 1) atacar la fuga de los segundos 0 a 3 para que el feed reparta más; 2) poner siempre en el título una entidad concreta y buscable (lugar, persona, récord); 3) ordenar los vídeos en listas o series y fijar un comentario que enlace al siguiente episodio, para generar sugeridos y visitas a la página del canal.",
-    "suscriptores": "Los 6 suscriptores netos llegan de dos vídeos en segunda persona sobre el cuerpo del espectador o su entorno: sueño (4, 5,24 por cada 1.000 vistas) y excavar (2, 2,57 por cada 1.000). Los dos de más alcance y más visionado (Yamaguchi y Grand Canyon, 2.397 vistas entre ambos) dan 0. Hipótesis, con solo 6 suscriptores en total: se suscribe quien siente que el canal le explica cosas sobre sí mismo y espera más del mismo tipo, mientras que el espectáculo puntual se consume y no fideliza. Hacen falta más vídeos para confirmarlo.",
-    "acciones": [
-      "Reescribir el arranque de todos los próximos Shorts: en el segundo 0, la consecuencia o el giro como afirmación y, en el segundo 2, un dato nuevo. Nunca repetir la premisa como pregunta. Es la mayor fuga medida (17-32%). El título sí puede ser una pregunta, que es lo habitual en el nicho (77%).",
-      "Producir una serie fija de cuerpo humano en segunda persona ('What Happens If You Stop [X]?': comer, beber, pasar frío, parpadear), con lista propia. Es el único ángulo con buena conversión (5,24 por cada 1.000 vistas).",
-      "Convertir Movies vs Reality en una serie con plantilla de título fija y una entidad buscable ('[Lugar o situación]: Movies vs Reality'), con el mito y su refutación en el mismo plano, para aprovechar el 112% visto y la búsqueda.",
-      "Cerrar cada Short con el último dato oficial o exclusivo y una elección binaria, y fijar un comentario con esa pregunta y un enlace al siguiente episodio. Ahora mismo hay 1 comentario en 3.938 vistas y apenas sugeridos.",
-      "Mantener 6-8 Shorts por semana y, dentro de ellos, probar 2 escaladas de 75-90 s frente a 2 Shorts de 50-60 s del mismo tema. Comparar el porcentaje visto y los suscriptores por cada 1.000 vistas antes de cambiar la duración por defecto."
-    ],
-    "para_guiones": {
-      "largos": "En pausa hasta que algún Short supere las 10.000 vistas o la mediana de los Shorts pase de 5.000. No hay datos propios.\nAl volver: 12-15 min con una sola premisa de cuerpo humano en segunda persona, desarrollada como escalada y no como lista.\nEn los primeros 15 s, un giro concreto afirmado. Nada de preguntas que repitan el título.\nPersonajes en acción, sin fichas ni transiciones del tipo 'here's the truth'.\nUna escalada cada 2-3 min, y cada bloque cerrado con una frase seca y un remate.\nEs una hipótesis trasladada desde 4 Shorts, pendiente de validar.",
-      "shorts": "0 s: la consecuencia o el giro afirmado ('You stop sleeping. By day 3, you hallucinate.'). La pregunta se queda solo en el título.\n2-5 s: el primer dato nuevo. Sin repetir la premisa y sin ficha; el nombre va dentro de la acción.\nDe 3 a 5 escaladas en segunda persona con frases secas y un remate corto, sin transiciones que solo anuncien lo que viene.\nEn Movies vs Reality, el mito y su refutación van en el mismo plano.\nCierre: un dato oficial o exclusivo y una elección binaria corta, sin moraleja ni 'likely'.\nDuración por defecto de 50-70 s, con una prueba de 75-90 s. Título de 40-55 caracteres con entidad buscable y formato de serie."
-    },
-    "temas": {
-      "mas": [
-        "Cuerpo humano en segunda persona (sueño, hambre, frío, deshidratación) como serie fija: 5,24 suscriptores por cada 1.000 vistas y 2,88% de interacción, el único ángulo que convierte con claridad.",
-        "Movies vs Reality sobre lugares o situaciones extremas reconocibles: 112% visto y 38 vistas desde búsqueda. Falta encontrar cómo convertirlo en suscriptores.",
-        "Historias reales con una rareza única y un nombre buscable (1.239 vistas, 105% visto, 43 desde búsqueda), contadas en acción y agrupadas en una serie."
-      ],
-      "menos": [
-        "Abrir con 'What if...?' o con cualquier pregunta hablada en el segundo 0: pierde el 16,5% en el vídeo de excavar y el 24,1% en el del Grand Canyon.",
-        "Biografías con pregunta y ficha de datos al inicio: -32,4% y -15,9%, y solo queda el 57% en el segundo 17.",
-        "Cierres reflexivos del tipo 'the next time you...': -9,5% y rompen el bucle.",
-        "Temas de mucho alcance pero sueltos, sin serie ni conexión con el espectador: 0 suscriptores en 2.397 vistas."
-      ]
-    }
+    "resumen": "```json\n{\n  \"frenos\": [\n    {\n      \"freno\": \"Fuga en los 2-3 s: la segunda frase repite la premisa como pregunta\",\n      \"prueba\": \"Es la frase que más audiencia pierde en 5 de los 7 Shorts. Tunguska pierde el 35% en el s 2,6 (\\\"What exploded over Siberia...?\\\"). Yamaguchi pierde el 32,6% en el s 2,5. Sueño pierde el 21,1% en el s 2,8. Bloop pierde el 20% en el s 2,5. Quicksand pierde el 15,6% en el s 3,2. Por eso todos quedan por debajo de sus parecidos (0,44-0,72). Al llegar al gancho (s 13-17) solo queda el 58,6% en Yamaguchi y el 61,2% en Bloop.\",\n      \"solucion\": \"Prohibir cualquier reformulación en los primeros 5 s. Estructura: s 0, consecuencia o giro afirmado (\\\"This teenager stayed awake for 11 days.\\\" pierde solo el 11,7%, la cifra más baja entre los ganchos de 0 s). Del s 2 al 3, el primer hecho nuevo con imagen. La pregunta se queda solo en el título. Revisar cada guion buscando una segunda frase con '?' y quitarla.\",\n      \"aplicar_en\": \"guion\"\n    },\n    {\n      \"freno\": \"Arranque de la historia con ficha (año, nombre, edad, profesión)\",\n      \"prueba\": \"\\\"1997. You're a NOAA analyst...\\\" pierde el 26% en el s 6,2. \\\"Randy Gardner, seventeen...\\\" pierde el 19,1% en el s 5,6. \\\"Tsutomu Yamaguchi. Twenty-nine-year-old engineer...\\\" pierde el 15,5% en el s 9,6. \\\"June 1908. You're Semyon...\\\" pierde el 12,5%. En cambio, la acción sensorial pierde mucho menos: \\\"One night, a deep roar hits your headphones.\\\" (-5,8%) y \\\"You're walking to work with a briefcase.\\\" (-5,5%).\",\n      \"solucion\": \"Entrar en la historia por un estímulo físico en segunda persona (sonido, golpe, calor). El nombre y el año van incrustados más tarde dentro de una acción, nunca como presentación.\",\n      \"aplicar_en\": \"guion\"\n    },\n    {\n      \"freno\": \"La retención no se convierte en suscriptores y casi todo el tráfico depende del feed\",\n      \"prueba\": \"Los dos Shorts con más visualización, Grand Canyon (134%) y Yamaguchi (105%), suman 2.666 vistas y 0 suscriptores. El canal gana 0,93 suscriptores por cada 1.000 vistas. El feed Shorts aporta el 94% de las vistas (7.065 de 7.522) y los sugeridos solo 43.\",\n      \"solucion\": \"Agrupar cada Short en una serie fija con su nombre en el título y en un rótulo final (\\\"Human Body: Day X\\\" / \\\"Movies vs Reality\\\"), para que el espectador vea una razón para suscribirse. Priorizar el ángulo de cuerpo humano en segunda persona, que es el único que convierte. Terminar con una elección binaria y fijar un comentario con esa misma pregunta.\",\n      \"aplicar_en\": \"titulo\"\n    }\n  ],\n  \"resumen\": \"No hay métricas del periodo anterior (canal_anterior vacío), así que la comparación se hace con las conclusiones previas. El canal sumó 7.522 vistas, 7 suscriptores netos (0,93 por cada 1.000 vistas) y un 1,69% de interacción, por debajo del 2,24% de likes de la competencia. Los Shorts rinden de forma regular: entre 883 y 1.422 vistas, salvo Tunguska con 231, que es el más reciente y lleva menos días publicado. Se confirman los diagnósticos anteriores: la mayor fuga está en la pregunta repetida y en la ficha, y el cuerpo humano es lo único que convierte. Mientras tanto, se publicó un largo a pesar de la pausa acordada y solo tiene 1 vista.\",\n  \"patrones_exito\": [\n    \"Los que más se ven por completo duran entre 52 y 69 s y superan el 100% de visualización: Grand Canyon con 133,98% y Yamaguchi con 105,04%. Que pasen del 100% indica que se vuelven a ver en bucle, y eso se consigue cortando en seco tras el último dato.\",\n    \"Usan premisas o situaciones extremas reconocibles con un nombre o entidad buscable en el título (Grand Canyon, Tsutomu Yamaguchi). Grand Canyon y Yamaguchi reciben 52 y 45 vistas desde búsqueda.\",\n    \"Funcionan las frases secas con remate (\\\"Second bomb. Same distance. Same man. Somehow, he survives again.\\\" pierde el 0%) y los cierres con un dato oficial (\\\"Japan officially recognized only one: Yamaguchi.\\\" pierde el 0%).\",\n    \"El ángulo de cuerpo humano en segunda persona (sueño) tiene la mejor conversión: 3,06 suscriptores por cada 1.000 vistas y 2,06% de interacción.\"\n  ],\n  \"flojos\": [\n    {\n      \"id\": \"pedido-28-01\",\n      \"titulo\": \"The Bloop: The Ocean Sound Nobody Could Explain #shorts\",\n      \"que_falla\": \"Es el único del grupo 'flojo': 57,18% visto (0,8 veces la mediana) y 0,439 frente a sus parecidos. Encadena tres fugas seguidas: -20,5% en el s 0, -20% con la pregunta repetida en el s 2,5 y -26% con la ficha de NOAA en el s 6,2. En el s 13 solo queda el 61%. Además, el cierre \\\"And that's how... in 1997…\\\" pierde el 6%. Por otro lado, consigue 163 vistas desde búsqueda, el máximo del canal.\",\n      \"mejora\": \"En los próximos misterios con nombre buscable, mantener la entidad en el título porque atrae búsqueda. Pasar directamente del gancho al estímulo sensorial (\\\"a deep roar hits your headphones\\\"), sin pregunta ni ficha, y cerrar con la explicación en una sola frase, sin recapitular.\"\n    },\n    {\n      \"id\": \"pedido-29-01\",\n      \"titulo\": \"The Tunguska Explosion: What Blew Up Over Siberia? #shorts\",\n      \"que_falla\": \"Tiene 231 vistas (0,19 veces la mediana), aunque es el más reciente y la cifra no es comparable todavía. Sufre la mayor fuga del canal: -35% en el s 2,6 con la pregunta repetida. Le siguen \\\"A thousand Hiroshimas of power.\\\" (-10,8%) y la ficha de Semyon (-12,5%). Por el contrario, las pistas numeradas (\\\"Clue one: no crater.\\\") retienen al 100%.\",\n      \"mejora\": \"En los misterios, empezar directamente por la Pista 1 justo después del gancho. Usar cifras con imagen concreta (\\\"80 million trees flattened\\\") en lugar de comparaciones abstractas.\"\n    },\n    {\n      \"id\": \"largo-27-01\",\n      \"titulo\": \"What If You Had to Spend $1 Billion in 30 Days?\",\n      \"que_falla\": \"Tiene 1 vista y no hay datos de retención. Se publicó a pesar de la pausa acordada. No se puede diagnosticar nada.\",\n      \"mejora\": \"Comprobar que es público. No publicar más largos hasta que la mediana de los Shorts supere 5.000 vistas.\"\n    }\n  ],\n  \"trafico\": \"El feed Shorts concentra el 94% de las vistas (7.065), la búsqueda el 4,8% (364) y los sugeridos solo 43. La búsqueda aparece donde hay una entidad concreta en el título: The Bloop (163, el 14% de sus vistas), Quicksand (56), Grand Canyon (52) y Yamaguchi (45). Para el feed, lo que más importa es arreglar los primeros 3 s. Para la búsqueda, conviene poner al principio del título la entidad o el fenómeno exacto que la gente busca (nombre propio o mito conocido). Con 43 vistas desde sugeridos todavía no hay base para sacar conclusiones sobre esa fuente.\",\n  \"suscriptores\": \"Solo 3 Shorts consiguen suscriptores. Sueño gana 4 (3,06 por cada 1.000 vistas), excavar hacia abajo 2 (2,27) y Quicksand 1 (0,78). Los tres tratan algo que le pasa al cuerpo del espectador o a él mismo en segunda persona, con utilidad o riesgo personal. Las historias ajenas y las curiosidades espectaculares (Grand Canyon, Yamaguchi, Bloop, Tunguska) suman 0 suscriptores en 4.043 vistas, aunque retienen bien. Esto confirma la conclusión anterior, pero la muestra es muy pequeña (7 suscriptores).\",\n  \"acciones\": [\n    \"Revisar todos los guiones y eliminar la segunda frase si reformula la premisa o es una pregunta. Pasar al hecho nuevo antes del s 3.\",\n    \"Lanzar la serie fija 'Human Body' en segunda persona (hambre, frío, deshidratación, sin agua) con 3 Shorts esta semana. Objetivo: más de 2 suscriptores por cada 1.000 vistas.\",\n    \"Sustituir las fichas por una entrada sensorial y usar pistas numeradas a mitad del Short en misterios e historias.\",\n    \"Cerrar con un dato oficial y cortar en seco, añadiendo una elección binaria corta y un comentario fijado. Objetivo: likes por encima del 2% y comentarios por encima del 0,03%.\",\n    \"Poner al principio del título la entidad buscable y el nombre de la serie, y no publicar más largos hasta que la mediana de los Shorts supere 5.000 vistas.\"\n  ],\n  \"para_guiones\": {\n    \"largos\": \"En pausa hasta que la mediana de los Shorts supere 5.000 vistas, porque el único largo tiene 1 vista y ningún dato de retención.\\nAl volver: 12-15 min con una sola premisa de cuerpo humano en segunda persona, desarrollada como escalada.\\nEn los primeros 15 s, un giro afirmado, sin preguntas que repitan el título.\\nPersonajes en acción sensorial, sin fichas ni transiciones del tipo 'here's the truth'.\\nUna escalada cada 2-3 min, y cada bloque cerrado con una frase seca y un remate.\\nEs una hipótesis trasladada desde los Shorts y está sin validar.\",\n    \"shorts\": \"s 0: consecuencia afirmada y corta. La pregunta va solo en el título; las preguntas habladas en el s 0 pierden entre el 17,7% y el 22,7%.\\ns 2-3: el primer hecho nuevo con imagen. Nunca repetir la premisa (pierde entre el 15,6% y el 35%) ni abrir con ficha (pierde entre el 12,5% y el 26%).\\nDe 3 a 5 escaladas con frases secas y un remate; pistas numeradas a mitad; cifras siempre con una imagen concreta.\\nEn Movies vs Reality, el mito y su refutación van en el mismo plano, con una explicación técnica de una sola frase.\\nCierre: un dato oficial o exclusivo y corte en seco para favorecer el bucle (Grand Canyon llega al 134%), más una elección binaria corta, sin 'next time' ni 'likely'.\\nDuración de 50-70 s, y una prueba con 2 Shorts de 75-90 s.\"\n  },\n  \"temas\": {\n    \"mas\": [\n      \"Cuerpo humano en segunda persona como serie fija: sueño con 3,06 suscriptores por cada 1.000 vistas y 2,06% de interacción.\",\n      \"Movies vs Reality en"
   }
 }
