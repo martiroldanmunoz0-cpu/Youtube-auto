@@ -9,5 +9,5 @@ Actualizado: 29-nov-2026.
 5. Nueva regla (en CLAUDE.md): borrar = quitarlo también del canal de YouTube.
 6. Mod `aviso-chat` (.claude/skills/aviso-chat): línea bajo el chat con el % de contexto. Comprobar que se carga en un chat nuevo.
 7. 29-nov: Shorts por encargo HECHOS y aprobados: pedido-38 (oxígeno) programado 30/11; pedido-39 (internet) y pedido-40 (puerta del desierto) en cola, se suben solos el 30/11 (límite de subidas de YouTube).
-8. 29-nov: 2 largos por encargo, miniaturas APROBADAS por el dueño. largo-41-01 (CRUSH, 171 planos) y largo-42-01 (IQ, 164 planos) dibujados y montándose con largo.yml. Al salir su issue de revisión: publicar cerrando con la casilla marcada (si hay fallo grave: descartar, corregir y volver a montar).
+8. ✅ 29-nov: 2 largos por encargo HECHOS y programados (miniaturas aprobadas). largo-41-01 (CRUSH) lun 30/11 15:30 youtu.be/vf8_xaT0PBM; largo-42-01 (IQ) mar 01/12 15:30 youtu.be/BBMcfnN4u3Q. Nada pendiente.
    - Miniatura del largo CRUSH: como la referencia que mandó (2 personajes muy juntos, sonrojados, coqueteo, corazón, estilo anime brillante) pero propia y algo «picante» (tensión romántica, nada explícito). Personajes adultos jóvenes.
