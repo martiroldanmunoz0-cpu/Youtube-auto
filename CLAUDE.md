@@ -12,6 +12,8 @@ Detalle técnico de dibujo: `docs/ESCENAS_A_MEDIDA.md`. (Ya no hay sesión del l
 4. Repasa el guion: gancho (reglas abajo), bucle final, 40-60 s, frases claras, campo `ambiente` en cada plano.
 5. Dibuja TODOS los planos en `renderer/scenes/medida/<id>.mjs` (vertical 1080×1920): escena propia por plano,
    personajes dentro del decorado interactuando, movimiento de principio a fin, la frase se ve literalmente.
+   DETALLADOS como los largos (orden del dueño, 29-nov): ~2 escenas por frase (unas 25-30 por Short), cada una distinta,
+   con mucha interacción con el ambiente (tocar, empujar, agarrarse, el entorno reacciona) y detalles animados de fondo.
 6. `python pipeline/aplicar_medida.py <id> --lista` (marca los planos como medida y `medida_estado: lista`).
 7. Comprueba: `python pipeline/borrador.py data/guiones/<id>.json /tmp/<id>.mp4` + hoja de fotogramas con ffmpeg.
    Nada vacío, quieto ni cortado. Corrige antes de seguir.
