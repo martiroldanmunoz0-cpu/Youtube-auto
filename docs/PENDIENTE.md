@@ -8,4 +8,4 @@ Actualizado: 29-nov-2026.
 4. ✅ Handle corregido a @thecuriolabfac en PRIVACIDAD.md, TERMINOS.md y README.md.
 5. Nueva regla (en CLAUDE.md): borrar = quitarlo también del canal de YouTube.
 6. Mod `aviso-chat` (.claude/skills/aviso-chat): línea bajo el chat con el % de contexto. Comprobar que se carga en un chat nuevo.
-7. 29-nov: Shorts por encargo en curso (aprobados): «What If Earth Lost Its Oxygen for 5 Seconds?» y «What If the Internet Shut Down Forever?». Flujo A completo (gancho con REGLAS_GANCHO, ~25-30 escenas, rehacer.yml, publicar solo).
+7. 29-nov: Shorts por encargo en curso (aprobados): «What If Earth Lost Its Oxygen for 5 Seconds?» y «What If the Internet Shut Down Forever?» y el ficticio «The Kid Who Found a Door in the Desert». Flujo A completo (gancho con REGLAS_GANCHO, ~25-30 escenas, rehacer.yml, publicar solo).
