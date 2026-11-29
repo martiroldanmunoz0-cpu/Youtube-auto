@@ -47,7 +47,7 @@ def timeline_from_story(story: dict) -> dict:
         "seed": story.get("id", "borrador"), "fps": 30, "lang": idioma(), "total": total, "beats": beats, "words": words,
         "cast": story.get("cast") or {}, "looks": story.get("looks", {}), "subtitle_style": story.get("subtitle_style", "page"),
         "endcard": None,
-        "hook": {"text": story.get("cover_text") or story.get("question") or "", "dur": 2.3},
+        "hook": {"text": story.get("cover_text") or story.get("question") or "", "dur": 1.2},
         "comment": comment_window(story, beats),
         **({"formato": "horizontal", "chapters": [{"title": b["capitulo"], "start": b["start"]} for b in beats if b.get("capitulo")]}
            if story.get("formato") == "horizontal" else {}),

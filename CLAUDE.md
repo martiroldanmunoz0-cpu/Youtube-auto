@@ -148,6 +148,7 @@ Al empezar un chat nuevo, lee `docs/PENDIENTE.md` y sigue con lo que quede.
 - Bucle obligatorio: la última frase acaba a medias y el plano 1 la completa, como UNA sola frase natural.
   Va en un plano final con `"bucle": true` y la misma imagen del plano 1. `pipeline/build.py` lo revisa antes de montar
   (`revisar_gancho_y_bucle` en `pipeline/scripts.py`), pero el guion ya tiene que llegar bien hecho.
+- La frase grande del inicio (`timeline.hook`) dura ~1,2 s y nunca pasa del primer plano (29-nov).
 - Diálogo y gancho muy buenos; objetivo 90 % de retención. No abuses de onomatopeyas (pim, pum, zas).
 
 # Animaciones y escenas (lo más importante)

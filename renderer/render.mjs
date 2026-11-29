@@ -223,7 +223,7 @@ export class Renderer {
     else drawSubtitles(ctx, this.pages, t);
     if (t >= endStart) this.drawEndcard(ctx, t - endStart, end);
     // Gancho a pantalla grande en los primeros segundos (sin fundido desde negro: el fotograma 0 ya engancha)
-    if (this.tl.hook?.text && t < (this.tl.hook.dur || 2.3)) this.drawHook(ctx, t, this.tl.hook);
+    if (this.tl.hook?.text && t < (this.tl.hook.dur || 1.2)) this.drawHook(ctx, t, this.tl.hook);
     // Pregunta para comentarios (al final, antes del bucle): invita a comentar
     const cm = this.tl.comment;
     if (cm?.text && t >= cm.start && t < cm.end) this.drawComment(ctx, t - cm.start, cm.end - cm.start, cm.text);
@@ -283,8 +283,8 @@ export class Renderer {
   }
 
   drawHook(ctx, t, hook) {
-    const dur = hook.dur || 2.3;
-    const alpha = t < dur - 0.3 ? 1 : clamp((dur - t) / 0.3);
+    const dur = hook.dur || 1.2;
+    const alpha = t < dur - 0.25 ? 1 : clamp((dur - t) / 0.25);
     const pop = 1 + 0.14 * (1 - ease.out(clamp(t / 0.22)));
     const text = String(hook.text).toUpperCase().trim();
     const words = text.split(/\s+/).filter(Boolean);
@@ -508,7 +508,7 @@ export class WideRenderer extends Renderer {
     const sh = ctx.createLinearGradient(0, WH - 280, 0, WH); sh.addColorStop(0, 'rgba(0,0,0,0)'); sh.addColorStop(1, 'rgba(0,0,0,0.5)'); ctx.fillStyle = sh; ctx.fillRect(0, WH - 280, WW, 280);
     ctx.save(); ctx.translate((WW - W) / 2, WH - 300 - 168); drawSubtitles(ctx, this.pages, t); ctx.restore();
     ctx.save(); ctx.translate((WW - W) / 2, -380);
-    if (this.tl.hook?.text && t < (this.tl.hook.dur || 2.3)) this.drawHook(ctx, t, this.tl.hook);
+    if (this.tl.hook?.text && t < (this.tl.hook.dur || 1.2)) this.drawHook(ctx, t, this.tl.hook);
     const cm = this.tl.comment; if (cm?.text && t >= cm.start && t < cm.end) this.drawComment(ctx, t - cm.start, cm.end - cm.start, cm.text);
     ctx.restore();
     if (this.tl.chapters) this.drawChapter(ctx, t);

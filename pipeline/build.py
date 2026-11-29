@@ -191,7 +191,7 @@ def build_story(story: dict, out_dir: Path, cfg: dict, reuse_voice: bool = True)
         "endcard": ({"duration": round(end_dur, 3), "title": c["tarjeta_final"]["titulo"], "subtitle": c["tarjeta_final"]["subtitulo"], "handle": c["handle"]}
                     if con_tarjeta else None),
         "cover": {"text": story.get("cover_text") or story.get("question") or story["title"].replace(" #shorts", ""), "channel": c.get("nombre", "")},
-        "hook": {"text": story.get("cover_text") or story.get("question") or "", "dur": 2.3},
+        "hook": {"text": story.get("cover_text") or story.get("question") or "", "dur": round(min(1.2, beats[0]["end"]) if beats else 1.2, 3)},  # breve: no tapa los cambios de escena
         "comment": comment_window(story, beats),
         **({"formato": "horizontal", "chapters": [{"title": b["capitulo"], "start": b["start"]} for b in beats if b.get("capitulo")]}
            if story.get("formato") == "horizontal" else {}),
