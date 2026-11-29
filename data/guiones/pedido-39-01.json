@@ -1,0 +1,380 @@
+{
+  "title": "Internet Shutdown: What Happens to You #shorts",
+  "description": "Cash or barter? Pick one. 👇\n\nWhat happens if the internet shut down forever? An internet shutdown hour by hour: cards fail, ATMs die, planes stop and shelves empty.\nIn 2021, Facebook engineers got locked out of their own building because their badges ran on the same network.\nSurvive It series. Cash or barter? Pick one.\n#shorts #internetshutdown #whatif #surviveit #curiosity",
+  "tags": [
+    "internet shutdown",
+    "what if the internet shut down",
+    "internet outage",
+    "what happens if internet dies",
+    "Rogers outage",
+    "Facebook outage 2021",
+    "survive it",
+    "what if",
+    "cashless society",
+    "grocery shelves empty"
+  ],
+  "beats": [
+    {
+      "text": "The internet just died. Forever.",
+      "scene": "phone",
+      "params": {
+        "screen": "bank",
+        "bank": {
+          "balance": "DECLINED",
+          "label": "Card error",
+          "status": "alert"
+        },
+        "efecto": "impacto"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Your coffee gets declined first.",
+      "scene": "escena",
+      "params": {
+        "lugar": "calle",
+        "hora": "dia",
+        "mood": "shocked",
+        "objeto": "dinero",
+        "label": "Coffee shop"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "The card reader spins. Then: ERROR.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "piezas": [
+          {
+            "pieza": "telefono_antiguo",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "temblar"
+          }
+        ],
+        "persona": "no",
+        "label": "ERROR"
+      },
+      "camera": "shake",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Ten people behind you pull out cards. Same error.",
+      "scene": "accion",
+      "params": {
+        "tipo": "dudar",
+        "lugar": "calle",
+        "hora": "dia"
+      },
+      "camera": "push_in",
+      "transition": "whip",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Hour two. The ATM shows a blank screen.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "calle",
+        "hora": "dia",
+        "piezas": [
+          {
+            "pieza": "ordenador",
+            "pos": "derecha",
+            "tamano": "grande",
+            "anim": "entrar_der"
+          }
+        ],
+        "persona": "medio",
+        "mood": "worried",
+        "objeto": "dinero",
+        "label": "Hour 2"
+      },
+      "camera": "pan_right",
+      "transition": "cut",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Hour four. Full bars, but calls won't connect.",
+      "scene": "phone",
+      "params": {
+        "screen": "call",
+        "call": {
+          "caller": "Call Failed",
+          "label": "Hour 4"
+        }
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Hour six. Every flight on Earth is grounded.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "ciudad",
+        "hora": "dia",
+        "piezas": [
+          {
+            "pieza": "senal_trafico",
+            "pos": "arriba",
+            "tamano": "grande"
+          },
+          {
+            "pieza": "avion",
+            "pos": "derecha",
+            "tamano": "mediano",
+            "anim": "temblar"
+          }
+        ],
+        "persona": "no",
+        "label": "Hour 6"
+      },
+      "camera": "pull_out",
+      "transition": "flash",
+      "ambiente": "avion"
+    },
+    {
+      "text": "Sign one: the trucks stop.",
+      "scene": "clock",
+      "params": {
+        "time": "06:00"
+      },
+      "camera": "slam",
+      "transition": "cut",
+      "ambiente": "reloj"
+    },
+    {
+      "text": "Seventy-two percent of America's freight. All routed online.",
+      "scene": "big_text",
+      "params": {
+        "text": "72%",
+        "label": "of U.S. freight",
+        "lugar": "calle",
+        "color": "#ff3b30"
+      },
+      "camera": "push_in",
+      "transition": "cut",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Sign two: pumps take cards only.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "calle",
+        "hora": "atardecer",
+        "piezas": [
+          {
+            "pieza": "coche_rojo",
+            "pos": "centro",
+            "tamano": "grande"
+          }
+        ],
+        "persona": "medio",
+        "mood": "angry",
+        "objeto": "llaves"
+      },
+      "camera": "pan_left",
+      "transition": "whip",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Sign three: the shelves. Milk, bread, water. Gone.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "ciudad",
+        "hora": "noche",
+        "piezas": [
+          {
+            "pieza": "cama",
+            "pos": "fondo",
+            "tamano": "gigante"
+          },
+          {
+            "pieza": "bicicleta",
+            "pos": "izquierda",
+            "tamano": "mediano",
+            "anim": "entrar_izq"
+          }
+        ],
+        "persona": "medio",
+        "mood": "shocked",
+        "label": "Hour 24"
+      },
+      "camera": "slam",
+      "transition": "red",
+      "ambiente": "interior"
+    },
+    {
+      "text": "Facebook's own engineers got locked out in 2021. Their badges used the same network.",
+      "scene": "composicion",
+      "params": {
+        "lugar": "fondo",
+        "piezas": [
+          {
+            "pieza": "semaforo",
+            "pos": "centro",
+            "tamano": "grande",
+            "anim": "latir"
+          },
+          {
+            "pieza": "edificio",
+            "pos": "fondo",
+            "tamano": "grande"
+          }
+        ],
+        "persona": "no"
+      },
+      "camera": "slam",
+      "transition": "flash",
+      "ambiente": "ciudad"
+    },
+    {
+      "text": "Cash or barter? Pick one. Survive It.",
+      "scene": "escena",
+      "params": {
+        "lugar": "salon",
+        "hora": "noche",
+        "mood": "worried",
+        "objeto": "dinero",
+        "label": "SURVIVE IT · Cash or barter?"
+      },
+      "camera": "static",
+      "transition": "cut",
+      "ambiente": "interior"
+    },
+    {
+      "text": "And it all started the day…",
+      "scene": "phone",
+      "params": {
+        "screen": "bank",
+        "bank": {
+          "balance": "DECLINED",
+          "label": "Card error",
+          "status": "alert"
+        },
+        "efecto": "impacto"
+      },
+      "camera": "static",
+      "transition": "cut",
+      "ambiente": "ciudad",
+      "bucle": true
+    }
+  ],
+  "looks": {
+    "protagonista": {
+      "genero": "hombre",
+      "edad": "adulto",
+      "piel": "clara",
+      "pelo": "corto",
+      "color_pelo": "castaño",
+      "barba": "no",
+      "gafas": false,
+      "ropa": "azul"
+    }
+  },
+  "cover_text": "INTERNET DEAD FOREVER",
+  "comment_q": "Cash or barter? Pick one.",
+  "lista": "What If...?",
+  "question": "¿Qué le pasaría a tu vida, hora a hora, si internet se apagara para siempre?",
+  "piezas_pendientes": [
+    "datáfono con pantalla DECLINED",
+    "cajero automático con pantalla en negro",
+    "panel de salidas de aeropuerto con CANCELLED",
+    "surtidor de gasolina con letrero CARD ONLY",
+    "estantería de supermercado vacía",
+    "carrito de supermercado",
+    "lector de tarjetas de acceso en rojo"
+  ],
+  "id": "pedido-39-01",
+  "idea": {
+    "tipo": "pedido",
+    "premisa": "Título: «Internet Shutdown: What Happens to You Hour by Hour». Serie fija «Survive It». Narración en segunda persona, 55-65 s, de unas 140-160 palabras, con un sello horario en pantalla en cada salto. Guion: 0 s «The internet just died. Forever.» / «Your coffee gets declined first.» Hora 0: «The card reader spins. Then: ERROR. Behind you, ten people pull out cards. Same error.» Hora 1: «It's already happened. In 2022, one outage at Rogers killed debit payments across Canada. For a whole day.» Hora 2: «You try the ATM. It can't reach your bank. Blank screen. The line wraps around the block. Cash just became the only money.» Hora 4: «Your phone shows full bars. Calls won't connect. In that same Rogers outage, some people couldn't even reach 911.» Hora 6: «Airports freeze. In 2023, one FAA computer failure halted every departure in America. Today it's every flight on Earth.» Señales numeradas a mitad: «Sign one: the trucks stop.» «Trucks move about 72% of America's freight. Dispatch, fuel orders, routes. All online. All gone.» «Sign two: the gas pumps take cards only.» «Sign three: the shelves.» Hora 24: «Stores restock almost daily. No orders, no trucks. Milk's gone. Bread's gone. Bottled water, gone.» Hora 72: «Your map won't load. GPS still knows where you are. It just can't tell you where the food is.» Cierre: «Even the internet's own engineers got locked out. In 2021, when Facebook went dark, staff couldn't get into the building. Their badges ran on the same network.» Corte en seco, sin «next time» ni recapitulación. Plano final con el rótulo «SURVIVE IT» y la elección: «Cash or barter? Pick one.» Frase de bucle superpuesta: «And it all started with your coffee…», que empalma con «The internet just died.» Comentario fijado: «Internet's gone forever. Cash or barter? Pick one 👇».",
+    "gancho": "The internet just died. Forever. Your coffee gets declined first.",
+    "giro_final": "Ni siquiera los ingenieros de internet se libran: en la caída de Facebook de octubre de 2021, el personal no podía entrar al edificio porque sus tarjetas de acceso funcionaban sobre la misma red caída. Corte en seco, elección binaria «Cash or barter?» y bucle hacia el café rechazado del inicio.",
+    "estilo_visual": "Dominan «escena» (estilo luminoso) y «phone». Segundo 0: «escena» en una cafetería de mañana, con la persona sujetando una tarjeta, enlazada con «phone» en primer plano que muestra el datáfono con «DECLINED» en rojo. Hora 1: «newspaper» en estilo noticia web en tablet («Rogers outage: Interac down nationwide»). Hora 2: «composicion» con un cajero automático con la pantalla en negro, una cola larga de personas y la persona con la tarjeta en la mano, seguida de la acción «dudar». Hora 4: «phone» con la pantalla «Call Failed» y cobertura completa, y después «character» con expresión tensa. Hora 6: «composicion» en un aeropuerto con aviones parados en pista y un panel de salidas con todo en «CANCELLED», más «newspaper» con la portada «FAA halts all U.S. departures». Señales numeradas: cada una abre con «clock» marcando la hora en oscuridad como sello. Señal uno: «big_text» «72%» sobre una autopista con camiones parados y la persona reaccionando debajo. Señal dos: «composicion» con un surtidor de gasolina y el letrero «CARD ONLY». Señal tres: «escena» en un supermercado con los estantes vacíos y la persona con un carrito vacío. Hora 72: «city_street» de noche con semáforos apagados y tráfico atascado, más «phone» con un mapa que no carga y un punto azul solitario. Cierre: «composicion» con la puerta de un edificio de oficinas, un lector de tarjetas en rojo y ingenieros fuera, y luego un plano final de «escena» con la persona contando billetes y el rótulo «SURVIVE IT · Cash or barter?». Transiciones rápidas de corte en cada sello horario y subtítulos palabra a palabra.",
+    "por_que_funcionara": "Cumple el pedido al pie de la letra: segunda persona, hora a hora y los mismos elementos (tarjetas, cajeros, estantes, aviones, móviles, semáforos y logística). Aplica todas las correcciones de retención: gancho afirmado corto sin pregunta repetida, primer hecho sensorial en los segundos 2-5, ninguna ficha de presentación y ninguna frase de transición vacía. Las escaladas usan frases secas con remate corto y las señales numeradas a mitad retienen como las pistas que ya funcionaron. Cada cifra va pegada a una imagen concreta (72% sobre camiones parados). Todos los hechos están documentados (Rogers 2022, FAA NOTAM enero de 2023, camiones con un 72% del flete según la ATA, tarjetas de acceso de Facebook en 2021), lo que da credibilidad y el efecto «esto ya pasó». El cierre con dato exclusivo, corte en seco, elección binaria, comentario fijado y nombre de serie ataca la baja conversión a suscriptores. El título de 49 caracteres empieza por una entidad buscable («Internet Shutdown») para captar búsqueda, y el empalme final con el café favorece el bucle y el porcentaje visto.",
+    "inspirado_en": [],
+    "piezas_nuevas": [
+      "datáfono con pantalla DECLINED",
+      "cajero automático con pantalla en negro",
+      "panel de salidas de aeropuerto con CANCELLED",
+      "camión de mercancías",
+      "surtidor de gasolina con letrero CARD ONLY",
+      "estantería de supermercado vacía",
+      "carrito de supermercado",
+      "semáforo apagado",
+      "lector de tarjetas de acceso en rojo",
+      "fajo de billetes"
+    ]
+  },
+  "ganchos": [
+    {
+      "texto": "The internet just died. Forever.",
+      "tipo": "afirmación con giro",
+      "puntuacion": 9,
+      "motivo": "Corta, deja claro el tema, consecuencia inmediata y se puede continuar en bucle."
+    },
+    {
+      "texto": "Your card just got declined. Everywhere. Forever.",
+      "tipo": "amenaza a ti",
+      "puntuacion": 8,
+      "motivo": "Detalle físico concreto en segunda persona, aunque tarda un poco más en dar el tema."
+    },
+    {
+      "texto": "Cash is the only money left.",
+      "tipo": "dato que choca",
+      "puntuacion": 7,
+      "motivo": "Consecuencia clara pero no dice la causa."
+    },
+    {
+      "texto": "Most people think the internet is just apps.",
+      "tipo": "contradicción",
+      "puntuacion": 5,
+      "motivo": "Arriesgada y menos concreta."
+    },
+    {
+      "texto": "You swipe your card. ERROR.",
+      "tipo": "en plena acción",
+      "puntuacion": 8,
+      "motivo": "Empieza en acción, pero el tema tarda un plano más."
+    },
+    {
+      "texto": "You have six hours before planes stop.",
+      "tipo": "cuenta atrás",
+      "puntuacion": 6,
+      "motivo": "Apuesta con tiempo, pero es confusa sin contexto."
+    },
+    {
+      "texto": "Your bank lives inside the internet.",
+      "tipo": "investigador",
+      "puntuacion": 6,
+      "motivo": "Idea oculta en algo conocido, pero poco urgente."
+    },
+    {
+      "texto": "Your supermarket is three days from empty.",
+      "tipo": "comparación absurda",
+      "puntuacion": 7,
+      "motivo": "Imagen concreta, pero el tema queda menos claro."
+    }
+  ],
+  "analisis_gancho": {
+    "parecidos": [
+      "House In Crisis: What If You Built A Bull That Walks On Two Legs!?",
+      "OutwardAnimates: What if the biggest bunker buster got 10x bigger every drop?",
+      "Beyond the Observable Universe: Earth Has Less Water Than You Think",
+      "Nuestro Grand Canyon (133,98% visto)",
+      "Nuestro Sleep 11 días (66%)"
+    ],
+    "que_gancho_usan": "Los más fuertes enseñan una premisa que escala o una imagen impactante sin ficha, y pasan directo al primer hecho. Nuestro Grand Canyon retiene gracias a un corte seco al final. Los ganchos que reformulan la premisa o abren con ficha (Bloop, Tunguska, Yamaguchi) pierden entre el 16% y el 35%.",
+    "funcionaria_aqui": "Sí. Una afirmación seca con giro («The internet just died. Forever.») deja claro el tema sin pregunta y la imagen del datáfono rechazado muestra el conflicto desde el primer fotograma. Después va el hecho sensorial en segunda persona (el café rechazado), sin reformular la premisa. Las señales numeradas retienen a mitad del vídeo y el dato de Facebook sirve de cierre exclusivo.",
+    "decision": "Plano 1: «The internet just died. Forever.», con el texto en pantalla «NO MORE CARDS». Plano 2 salta al café rechazado. Cierre con dato exclusivo de Facebook, elección binaria y bucle."
+  },
+  "medida_estado": "esperando",
+  "tanda": "pedido-39"
+}
