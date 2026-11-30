@@ -1,0 +1,16 @@
+{
+ "fecha": "2026-11-30T06:30:31.054523+00:00",
+ "tanda": "local",
+ "total_usd": {
+  "anthropic": 0.065096,
+  "openai": 0
+ },
+ "llamadas": [
+  {
+   "servicio": "anthropic",
+   "modelo": "claude-opus-5-5",
+   "usd": 0.065096,
+   "que": "mejoras por retención"
+  }
+ ]
+}
