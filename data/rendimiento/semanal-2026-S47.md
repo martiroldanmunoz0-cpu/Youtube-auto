@@ -1,131 +1,139 @@
-# Revisión semanal 2026-S47 (2026-11-21 → 2026-11-27)
+# Revisión semanal 2026-S47 (2026-11-22 → 2026-11-28)
 
 ## Canal
 | Métrica | Valor | vs. periodo anterior |
 |---|---|---|
-| Vistas | 7.522 | — |
-| Minutos vistos | 3.390 | — |
+| Vistas | 7.650 | — |
+| Minutos vistos | 3.434 | — |
 | Suscriptores netos | 7 | — |
-| Likes | 125 | — |
+| Likes | 130 | — |
 | Comentarios | 1 | — |
 | Compartidos | 1 | — |
-| Subs / 1000 vistas | 0.93 | antes — |
-| Interacción | 1.69% | antes —% |
+| Subs / 1000 vistas | 0.92 | antes — |
+| Interacción | 1.73% | antes —% |
 | Ingresos estimados | no disponible (<HttpError 401 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-1) | |
 | Impresiones / CTR | solo en YouTube Studio → Analytics → Alcance (la API no los da) | |
 
-**Fuentes de tráfico:** feed Shorts 7.065, búsqueda 364, sugeridos 43, otras páginas YT 43, página del canal 18, directo/otros 2, externo 2
+**Fuentes de tráfico:** feed Shorts 7.278, búsqueda 390, otras páginas YT 48, sugeridos 43, página del canal 21, directo/otros 2, externo 2
 
 ## 🚧 Qué nos impide llegar a más gente
-1. **Fuga en los segundos 2-10: tras el gancho se repite la premisa como pregunta o se abre con una ficha de presentación** — Las preguntas repetidas en el segundo 2,5-3,2 pierden: Tunguska 35%, Yamaguchi 32,6%, sueño 21,1%, Bloop 20% y arenas movedizas 15,6%. Las fichas pierden: Bloop 'You're a NOAA analyst' 26% (6,2 s), 'Randy Gardner, seventeen' 19,1% (5,6 s) y 'Tsutomu Yamaguchi. Twenty-nine-year-old engineer' 15,5% (9,6 s). Los 7 Shorts quedan por debajo de sus parecidos (0,44-0,72). En el segundo 13-17 solo queda el 59% en Yamaguchi y el 61% en Bloop.
-   - Solución: La pregunta se queda solo en el título. Segundo 0: un giro afirmado y corto. Segundo 2-5: el primer hecho nuevo, contado como acción sensorial ('One night, a deep roar hits your headphones.' pierde solo el 6%). El nombre va dentro de la acción, nunca como ficha.
-2. **No convierte en suscriptores: 7 suscriptores netos en 7.522 vistas (0,93 por cada 1.000)** — Grand Canyon, el mejor en retención (134%), consigue 0 suscriptores en 1.422 vistas. Yamaguchi consigue 0 en 1.244 y Bloop 0 en 1.146. Solo convierten el del sueño (3,06 por cada 1.000) y el de excavar (2,27 por cada 1.000). Hay 1 comentario y 1 compartido en toda la semana.
-   - Solución: Montar una serie fija de cuerpo humano en segunda persona y cerrar con un dato exclusivo más una elección binaria corta, con un comentario fijado que repita esa misma pregunta. Mencionar el nombre de la serie en el plano final.
-3. **Dependencia casi total del feed de Shorts, con poca búsqueda y casi ningún sugerido** — El feed de Shorts aporta 7.065 de 7.522 vistas (94%). La búsqueda aporta 364 (4,8%) y los sugeridos solo 43. El largo tiene 1 vista. Bloop es la excepción: 163 vistas desde búsqueda, el 14% de las suyas.
-   - Solución: Títulos de 40-55 caracteres con una entidad buscable delante (Bloop, Tunguska, Kola, Randy Gardner) y el formato de serie detrás. Mantener los largos en pausa.
+1. **Fuga en los segundos 2-10: después del gancho se repite la premisa como pregunta o se abre con una ficha de presentación** — La pregunta repetida hacia el segundo 2,5-3,2 pierde un 33,3% en Tunguska, un 32,6% en Yamaguchi, un 21,2% en sueño, un 19,5% en Bloop y un 16,2% en arenas movedizas. Las fichas pierden un 26,9% en Bloop ('1997. You're a NOAA analyst', 6,2 s), un 19,1% en 'Randy Gardner, seventeen' (5,6 s), un 15,5% en 'Tsutomu Yamaguchi. Twenty-nine-year-old engineer' (9,6 s) y un 15,3% en 'June 1908. You're Semyon' (9,2 s). Los 7 Shorts quedan por debajo de sus parecidos (de 0,47 a 0,69). En el gancho (13-17 s) solo sigue el 58,6% en Yamaguchi y el 61,7% en Bloop.
+   - Solución: La pregunta va solo en el título. En el segundo 0, un giro afirmado y corto. Entre los segundos 2 y 5, el primer hecho nuevo contado como acción sensorial ('One night, a deep roar hits your headphones.' pierde solo un 5,8%). El nombre va dentro de la acción, nunca como ficha.
+2. **No convierte en suscriptores: 7 netos en 7.650 vistas (0,92 por cada 1.000), con 1 comentario y 1 compartido en toda la semana** — Grand Canyon es el mejor en retención (134% visto) y consigue 0 suscriptores en 1.420 vistas. Yamaguchi consigue 0 en 1.245 y Bloop 0 en 1.214. Solo convierten sueño (3,07 por cada 1.000; 4 de los 7 suscriptores) y excavar (2,27 por cada 1.000). La competencia tiene un 2,28% de likes y un 0,035% de comentarios; nosotros, un 1,73% de interacción en total.
+   - Solución: Montar series fijas con plantilla (cuerpo humano en segunda persona y What If extremo), citando el nombre de la serie en el plano final. Cerrar con un dato exclusivo, un remate visual del muñeco y una elección binaria, y fijar un comentario con esa misma pregunta.
+3. **Dependencia casi total del feed de Shorts: búsqueda escasa y casi ningún sugerido** — El feed de Shorts aporta 7.278 de 7.650 vistas (95%). La búsqueda aporta 390 (5,1%) y los sugeridos 43. El largo tiene 1 vista. Bloop es la excepción: 172 de sus vistas (14%) vienen de búsqueda. Todos los Shorts se mueven entre 881 y 1.420 vistas, salvo Tunguska con 291: parece el suelo de prueba del feed.
+   - Solución: Títulos de 40-55 caracteres con la entidad buscable al principio (Bloop, Kola, Randy Gardner, Grand Canyon) y el formato de serie detrás, con el hashtag al final. Mantener los largos en pausa.
 
 ## Resumen
-Es la primera semana con datos comparables y no hay métricas del periodo anterior. Se lograron 7.522 vistas, 3.390 minutos vistos y 7 suscriptores. Los Shorts rinden de forma estable (entre 883 y 1.422 vistas, salvo Tunguska con 231) y el largo publicado no arrancó (1 vista). Se confirma lo concluido antes: las fugas están en la segunda frase y en las fichas de presentación, y la retención del 134% del Grand Canyon demuestra que el corte en seco favorece el bucle. Con 7 Shorts, las conclusiones siguen siendo orientativas.
+No hay datos de un periodo anterior ('canal_anterior' viene vacío), así que no se puede comparar. Las cifras confirman la revisión pasada con pequeños ajustes: 7.650 vistas, 7 suscriptores netos y el 95% del tráfico desde el feed de Shorts. Seis Shorts siguen atrapados en la franja de 881-1.420 vistas, lejos de la mediana de los canales parecidos (63.756), y Tunguska se queda en 291. Grand Canyon destaca en retención (134%, 1,98x la mediana), pero no convierte. El único largo tiene 1 vista, sin datos útiles.
 
 ## Vídeos (nota 0-100 frente a los de su tipo)
 | | Vídeo | Tipo | Vistas | % visto | Media | Subs/1000 | Interacción | Fuente principal |
 |---|---|---|---|---|---|---|---|---|
-| 🟢 67 | What If You Fell Into the Grand Canyon? Movies vs Reality #s | short | 1.422 | 134% | 69s | 0.0 | 1.83% | feed Shorts |
-| ⚪ 58 | The Man Who Survived Two Atomic Bombs: Tsutomu Yamaguchi #sh | short | 1.244 | 105% | 72s | 0.0 | 1.69% | feed Shorts |
-| ⚪ 51 | What Happens If You Stop Sleeping? The 11-Day Record #shorts | short | 1.308 | 66% | 38s | 3.06 | 2.06% | feed Shorts |
+| 🟢 69 | What If You Fell Into the Grand Canyon? Movies vs Reality #s | short | 1.420 | 134% | 69s | 0.0 | 1.83% | feed Shorts |
+| ⚪ 59 | The Man Who Survived Two Atomic Bombs: Tsutomu Yamaguchi #sh | short | 1.245 | 105% | 72s | 0.0 | 1.77% | feed Shorts |
+| ⚪ 51 | What Happens If You Stop Sleeping? The 11-Day Record #shorts | short | 1.304 | 66% | 38s | 3.07 | 2.07% | feed Shorts |
 | ⚪ 50 | What If You Had to Spend $1 Billion in 30 Days? | largo | 1 | 12% | 62s | 0.0 | 0.0% | sugeridos |
-| ⚪ 48 | What If You Dug Straight Down? Where You'd Really Come Out # | short | 883 | 72% | 38s | 2.27 | 2.04% | feed Shorts |
-| ⚪ 45 | What Actually Happens If You Step in Quicksand? #shorts | short | 1.287 | 64% | 33s | 0.78 | 1.09% | feed Shorts |
-| ⚪ 44 | The Tunguska Explosion: What Blew Up Over Siberia? #shorts | short | 231 | 71% | 39s | 0.0 | 2.6% | feed Shorts |
-| 🔴 43 | The Bloop: The Ocean Sound Nobody Could Explain #shorts | short | 1.146 | 57% | 30s | 0.0 | 1.31% | feed Shorts |
+| ⚪ 49 | What If You Dug Straight Down? Where You'd Really Come Out # | short | 881 | 72% | 38s | 2.27 | 2.04% | feed Shorts |
+| ⚪ 46 | What Actually Happens If You Step in Quicksand? #shorts | short | 1.294 | 64% | 33s | 0.77 | 1.24% | feed Shorts |
+| ⚪ 45 | The Tunguska Explosion: What Blew Up Over Siberia? #shorts | short | 291 | 68% | 37s | 0.0 | 2.75% | feed Shorts |
+| 🔴 44 | The Bloop: The Ocean Sound Nobody Could Explain #shorts | short | 1.214 | 58% | 30s | 0.0 | 1.24% | feed Shorts |
 
 ## Patrones de éxito
-- Premisa en segunda persona sobre una situación extrema reconocible (Grand Canyon: 1.422 vistas y 134% visto).
-- Cierre con un dato concreto y corte en seco, que favorece el bucle (Grand Canyon 134%; 'Japan officially recognized only one' pierde el 0%).
-- Frases secas seguidas de un remate corto ('Same distance. Same man.'), que retienen al 100%.
-- Cuerpo humano y experiencia física aplicada al espectador: son los únicos Shorts que convierten (sueño 3,06 y excavar 2,27 suscriptores por cada 1.000).
-- Duración de 52-69 s: los dos más vistos están por encima de la mediana en porcentaje visto (1,89x y 1,48x).
+- Premisa en segunda persona con consecuencia física y desmontaje de un mito: Grand Canyon (134% visto, 1.420 vistas) y excavar (gancho con un 91,6% que sigue, 2,27 suscriptores por cada 1.000).
+- Cuerpo humano con un récord concreto: sueño logra 3,07 suscriptores por cada 1.000 y un 2,07% de interacción, lo mejor del canal.
+- Las frases secas con giro retienen al 100%: 'Second bomb. Same distance. Same man. Somehow, he survives again.'
+- Una entidad buscable atrae búsqueda: Bloop (172 vistas) y arenas movedizas (65).
+- Duración de 52-58 s en los que mejor van; Yamaguchi, con 69 s, tiene el peor gancho (58,6% que sigue).
+- La lista What If...? reúne los dos mejores en retención y conversión.
 
 ## Vídeos flojos: qué falla (no se rehacen)
 **The Bloop: The Ocean Sound Nobody Could Explain #shorts**
-- Qué falla: 57% visto (0,8x la mediana) y 0,44 frente a sus parecidos. Encadena tres fugas al inicio: el gancho pierde el 20,5%, la pregunta repetida el 20% y la ficha 'NOAA analyst' el 26%. Cierra con una recapitulación (-6%) y consigue 0 suscriptores.
-- Para los próximos: En los misterios sonoros o científicos, entrar directamente por el sonido ('A roar louder than any whale hits your headphones'), sin pregunta repetida ni ficha. Usar pistas numeradas y cerrar con la revelación en seco. Conservar la entidad buscable en el título, porque aportó 163 vistas desde búsqueda.
+- Qué falla: Llega al 57,7% visto (0,85x la mediana) y solo sigue el 61,7% en el gancho. Encadena tres fugas: la apertura pierde un 20,4%, la pregunta repetida un 19,5% y la ficha 'You're a NOAA analyst' un 26,9%. Tiene 0 suscriptores en 1.214 vistas y cierra con una recapitulación (-6%).
+- Para los próximos: En los misterios con entidad buscable, mantener el nombre al principio del título. Abrir con el sonido como acción sensorial, sin pregunta ni ficha, usar pistas numeradas y cortar en seco tras la revelación con una elección binaria.
 
 **The Tunguska Explosion: What Blew Up Over Siberia? #shorts**
-- Qué falla: Solo 231 vistas (0,19x la mediana). La pregunta repetida pierde el 35% en el segundo 2,6, y tanto la cifra abstracta 'A thousand Hiroshimas' como la ficha 'You're Semyon' pierden más del 10%.
-- Para los próximos: Mantener las pistas numeradas, que funcionan, pero abrir con la imagen ('80 million trees fell in one second') y no con una pregunta. Publicar pocos días después de otro Short de la misma serie para aprovechar el impulso.
+- Qué falla: Solo 291 vistas (0,23x la mediana). La pregunta repetida en el segundo 2,6 pierde un 33,3%, la ficha 'June 1908. You're Semyon' un 15,3% y la cifra abstracta 'A thousand Hiroshimas' un 9%.
+- Para los próximos: En los misterios históricos, entrar por el efecto visible ('Trees flattened for 50 miles, no crater') y traducir las cifras a imágenes concretas.
+
+**The Man Who Survived Two Atomic Bombs: Tsutomu Yamaguchi #shorts**
+- Qué falla: Solo sigue el 58,6% en el gancho, con 0,47x frente a sus parecidos. La pregunta en el segundo 2,5 pierde un 32,6% y la ficha un 15,5%. Tiene 0 suscriptores en 1.245 vistas, aunque el cierre 'Japan officially recognized only one' pierde un 0%.
+- Para los próximos: En las biografías de récord, contar la historia en segunda persona desde la acción ('You're walking to work...') y mantener el cierre de dato exclusivo.
 
 **What If You Had to Spend $1 Billion in 30 Days?**
-- Qué falla: 1 vista, sin retención. No hay datos para juzgar el guion. Además, el título lleva número sin que este sea la escala absurda en sí.
-- Para los próximos: Comprobar que el vídeo es público. Mantener los largos en pausa hasta que la mediana de los Shorts supere 5.000 vistas.
+- Qué falla: 1 vista y ninguna retención: no permite sacar conclusiones. Conviene comprobar que es público.
+- Para los próximos: Largos en pausa hasta que la mediana de los Shorts supere 5.000 vistas.
 
 ## Tráfico
-El 94% de las vistas llega por el feed de Shorts, así que el gancho de 0-3 s decide el alcance. La búsqueda (364 vistas) se concentra en los títulos con una entidad única: Bloop 163, quicksand 56, Grand Canyon 52. Los sugeridos son prácticamente nulos (43). Hay que poner una entidad buscable al inicio del título y agrupar los vídeos en listas de serie para alimentar la página del canal y los sugeridos.
+El feed de Shorts aporta 7.278 de 7.650 vistas (95%), la búsqueda 390 (5,1%) y los sugeridos 43. El reparto del feed es plano (todos los Shorts salvo Tunguska tienen entre 881 y 1.420 vistas): no hay ningún vídeo que despegue. La búsqueda solo funciona cuando hay una entidad conocida: Bloop (172) y arenas movedizas (65). Hay que poner la entidad al principio del título para ganar búsqueda de cola larga y apostar por series fijas, que en la competencia son las que rompen el suelo del feed. La primera señal real sería que un Short supere las 3.000 vistas.
 
 ## Suscriptores
-De los 7 suscriptores, 6 vienen de Shorts en segunda persona sobre el cuerpo o la Tierra con consecuencia física: sueño (4 suscriptores, 3,06 por cada 1.000) y excavar (2 suscriptores, 2,27 por cada 1.000). Retener no garantiza convertir: Grand Canyon (134% visto) y Yamaguchi consiguen 0. Convierte lo que el espectador siente que podría pasarle a él y que promete una serie.
+Convierten los Shorts en los que la amenaza va contra el propio cuerpo del espectador: sueño (4 suscriptores, 3,07 por cada 1.000) y excavar (2, 2,27 por cada 1.000). Arenas movedizas suma 1. Grand Canyon, Yamaguchi y Bloop suman 0 en 3.879 vistas: la retención alta no basta si el final no invita a ver más. Hay pocos datos (7 suscriptores en total), así que es una tendencia, no una conclusión. Una serie con nombre y una elección binaria al final deberían dar motivos para suscribirse.
 
 ## Acciones para el próximo periodo
-1. Eliminar en todos los guiones la pregunta repetida y la ficha de presentación de los segundos 2-10.
-2. Lanzar una serie fija de cuerpo humano en segunda persona (sin agua, sin comida, frío extremo), con 3 Shorts por semana.
-3. Cerrar cada Short con un dato exclusivo, corte en seco y una elección binaria, más un comentario fijado con esa misma pregunta.
-4. Títulos con la entidad buscable delante, de 40-55 caracteres.
-5. Mantener los largos en pausa y comprobar que el de $1 Billion está publicado.
+1. Quitar de todos los guiones la pregunta repetida y la ficha entre los segundos 2 y 10, y entrar con una acción sensorial.
+2. Lanzar la serie fija 'Your Body Without...' (sueño, agua, aire, comida...) en segunda persona, con su nombre en el plano final.
+3. Cerrar con un dato exclusivo, un remate visual del muñeco y una elección binaria, con comentario fijado. Objetivo: más de un 0,03% de comentarios y más de un 2% de likes.
+4. Títulos de 40-55 caracteres con la entidad buscable al principio y el hashtag al final.
+5. Probar la serie de escalada 'What if your [objeto] grew 10x every hour?' (6 Shorts). Funciona si su mediana supera las 3.000 vistas a 7 días.
 
 ## Temas
-- Más: Cuerpo humano en segunda persona como serie fija: sueño con 3,06 suscriptores por cada 1.000 y 2,06% de interacción., What if extremos con consecuencia física (Grand Canyon 134% visto; excavar 2,27 suscriptores por cada 1.000)., Misterios con una entidad buscable (Bloop: 163 vistas desde búsqueda), contados con pistas numeradas.
-- Menos / enfocar distinto: Biografías que abren con pregunta y ficha (Yamaguchi: -32,6% y 0 suscriptores en 1.244 vistas)., Misterios históricos abiertos con pregunta y cifras abstractas (Tunguska: 231 vistas)., Cierres reflexivos o recapitulaciones ('So the next time...': -9%).
+- Más: Cuerpo humano en segunda persona como serie fija: sueño logra 3,07 suscriptores por cada 1.000 y un 2,07% de interacción., What If extremos con consecuencia física: Grand Canyon (134% visto) y excavar (2,27 suscriptores por cada 1.000)., Misterios con una entidad buscable contados con pistas numeradas: Bloop atrae 172 vistas desde búsqueda., Escalada de magnitud con plantilla fija, que es el patrón viral en la competencia.
+- Menos / enfocar distinto: Biografías que abren con pregunta y ficha: Yamaguchi pierde un 32,6% y consigue 0 suscriptores en 1.245 vistas., Misterios históricos con cifras abstractas: Tunguska se queda en 291 vistas., Cierres reflexivos o recapitulaciones: 'So the next time...' pierde un 9%.
 
-## Comparación con otros canales (2026-11-29)
+## Comparación con otros canales (2026-11-30)
 
 | Canal | Tipo | Subs | Subidas/sem | % Shorts | Vistas med. Shorts | Vistas med. largos | Vistas/sub | Likes |
 |---|---|---|---|---|---|---|---|---|
-| The Curio Lab | **nosotros** | 12 | 16.0 | 69% | 1.204 | 0 | 49.83 | 1.65% |
-| OutwardAnimates | parecido | 75.400 | 21.0 | 97% | 24.255 | 3.274 | 0.31 | 2.43% |
-| House In Crisis | parecido | 15.400 | 6.3 | 100% | 121.519 | 0 | 7.89 | 1.9% |
-| ConChaser | parecido | 36.200 | 7.8 | 0% | 0 | 72.635 | 2.01 | 0.57% |
-| Silenthys | parecido | 34.500 | 15.0 | 100% | 57.592 | 0 | 1.67 | 2.56% |
-| Mo and Coocoo | parecido | 175.000 | 1.9 | 100% | 277.070 | 0 | 1.58 | 2.24% |
-| Unexplained Mysteries | referente | 2.010.000 | 5.4 | 0% | 0 | 23.850 | 0.01 | 1.82% |
-| Beyond the Observable Universe | referente | 2.100.000 | 2.9 | 100% | 789.288 | 0 | 0.38 | 0.6% |
-| Uncharted Mysteries | referente | 312.000 | 1.6 | 0% | 0 | 182.681 | 0.59 | 0.86% |
+| The Curio Lab | **nosotros** | 16 | 22.0 | 68% | 1.128 | 0 | 9.97 | 1.67% |
+| OutwardAnimates | parecido | 76.300 | 19.1 | 97% | 27.240 | 3.631 | 0.35 | 2.46% |
+| House In Crisis | parecido | 15.500 | 6.3 | 100% | 121.826 | 0 | 7.86 | 1.89% |
+| ConChaser | parecido | 36.700 | 7.8 | 0% | 0 | 63.756 | 1.74 | 0.61% |
+| Silenthys | parecido | 34.800 | 15.0 | 100% | 56.684 | 0 | 1.63 | 2.54% |
+| Mo and Coocoo | parecido | 175.000 | 1.9 | 100% | 260.114 | 0 | 1.49 | 2.28% |
+| Unexplained Mysteries | referente | 2.010.000 | 5.4 | 0% | 0 | 23.916 | 0.01 | 1.81% |
+| Beyond the Observable Universe | referente | 2.100.000 | 2.9 | 100% | 640.147 | 0 | 0.3 | 0.58% |
+| Uncharted Mysteries | referente | 312.000 | 1.6 | 0% | 0 | 183.136 | 0.59 | 0.86% |
 
 ## Posición
-El diagnóstico se mantiene: 12 suscriptores, mediana de 598 vistas (Shorts 1.204, largos 0) y 69% de Shorts, frente a una mediana de 72.635 en los parecidos (unas 121 veces más). El canal sigue en fase de arranque. Corrijo varias cifras de la conclusión anterior: el rango de los parecidos es 23.666–277.070 (no 23.646), 'Water' va a 11,6x (no 11,7x), el flojo 'Mariana Trench' tiene 4.794 vistas (no 4.781), 'Sword Art Online' tiene 4.154 (no 4.131) y el techo en auge de Uncharted Mysteries es 17,0x (no 16,9x). 'Sun' (14,8x) y 'Water' (11,6x) solo llevan 0,6–0,7 días publicados y probablemente bajarán; 'Quicksand' (2,8x, 3,3 días) y 'The Bloop' (2,6x, 3,4 días) son señales más fiables, aunque modestas. Los datos siguen siendo incoherentes (13 vídeos totales frente a 16 analizados, 16 subidas por semana), así que conviene comprobar que los dos largos con 0 vistas son públicos y no están programados.
+Corrijo el diagnóstico anterior porque sus cifras ya no coinciden con los datos actuales. Ahora hay 16 suscriptores (no 12), una mediana global de 159,5 vistas (no 598), 1.128 en Shorts (no 1.204), 0 en largos y un 68% de Shorts. Los parecidos tienen una mediana de 63.756 (no 72.635), con un rango de 26.565 a 260.114: unas 400 veces más que nuestra mediana global y unas 56 veces más que nuestros Shorts. El 8,2–8,9x de nuestros 'se_salen' es engañoso, porque los largos con 0 vistas hunden la mediana. Frente a la mediana de los Shorts (1.128), el mejor Short (1.421) solo llega a 1,26x: todos nuestros Shorts están en una franja de 900–1.400 vistas, que parece el suelo de prueba del feed y no un éxito real. Además, los cuatro 'en_auge' (16,3–34,3x) llevan entre 0,6 y 1,7 días publicados, así que todavía no son una señal fiable. Los vídeos que citaba la conclusión anterior (Quicksand, The Bloop, Mariana Trench, Sword Art Online) no aparecen en estos datos y deben descartarse. Los datos siguen siendo incoherentes: 16 vídeos totales frente a 22 analizados y 22 subidas por semana. Hay que comprobar que los dos largos con 0 vistas son públicos y no están programados ni en privado.
 
 ## Diferencias
 | Métrica | Nosotros | Ellos | Qué hacer |
 |---|---|---|---|
-| Vistas medianas por vídeo | 598 (Shorts 1.204; largos 0) | 72.635 (rango 23.666–277.070) | Concentrar la producción en Shorts. Pausar los largos hasta que la mediana de los Shorts supere 5.000 vistas. |
-| % de Shorts | 69% | 100% (4 de 5 entre el 97 y el 100%; ConChaser 0%) | Publicar solo Shorts durante 4–6 semanas. |
-| Subidas por semana | 16,0 (cifra poco fiable con 13–16 vídeos) | 7,8 (rango 1,9–21) | Estabilizar en 6–8 Shorts por semana con un calendario fijo. Mo and Coocoo llega a 277.070 de mediana con 1,9 subidas por semana: pesa más el ángulo que el volumen. |
-| Duración mediana de los Shorts | 52 s | 71,5 s (los Shorts que se salen duran 42–116 s en los parecidos y 17–18 s en Beyond the Observable Universe) | Comparar Shorts de escalada de 70–90 s con Shorts de dato único de 20–30 s. |
-| Duración de los largos | 498 s | 689 s (los largos de ConChaser que se salen duran 846–1.106 s) | Cuando se retomen, hacerlos de 12–15 min con una sola premisa. |
-| % de títulos 'What if' | 50% | 38% (100% en OutwardAnimates, 70% en ConChaser, 0% en Silenthys y Mo and Coocoo) | Convertirlo en una serie con plantilla fija: nuestros dos Shorts más rápidos (11,6–14,8x) son 'What if'. |
-| % de títulos en forma de pregunta | 69% | 70% | Estamos a la par. Mantener el gancho en forma de pregunta. |
-| Longitud media del título | 54 caracteres | 55 caracteres (los 80–96 de Silenthys y Mo and Coocoo están inflados por los hashtags) | Un solo gancho por título. 'Last Person on Earth: 5 Movie Myths…' mezcla dos ideas. |
-| % de títulos con número | 38% | 10% | Usar un número solo si es la escala absurda en sí. Los dos largos flojos llevan número. |
-| Vistas por suscriptor | 49,8 | 1,67 | No es una fortaleza: solo refleja que hay 12 suscriptores. Medir los suscriptores ganados por cada 1.000 vistas. |
-| % de likes | 1,65% | 2,24% | Cerrar cada Short con un remate visual en lugar de cortar justo después del dato. |
-| % de comentarios | 0,02% | 0,034% | Terminar con una elección binaria y fijar un comentario con esa misma pregunta. |
+| Vistas medianas por vídeo | 159,5 (Shorts 1.128; largos 0) | 63.756 (rango 26.565–260.114) | Medir el canal solo con la mediana de los Shorts mientras los largos sigan en 0. El objetivo es salir de la franja de 900–1.400 vistas: un Short que supere 3.000 sería la primera señal real. |
+| % de Shorts | 68% | 100% (4 de 5 canales entre el 97 y el 100%; ConChaser 0%) | Publicar solo Shorts durante 4–6 semanas. No volver a los largos hasta que la mediana de los Shorts supere 5.000 vistas. |
+| Subidas por semana | 22,0 (dato dudoso con 16 vídeos totales) | 7,8 (rango 1,9–19,1) | Bajar a 7–10 Shorts por semana con más cuidado en cada uno. Mo and Coocoo logra 260.114 de mediana con 1,9 subidas por semana: pesa más el ángulo que el volumen. |
+| Duración mediana de los Shorts | 47 s | 72 s (OutwardAnimates 113 s; Beyond the Observable Universe 19,5 s) | Probar dos extremos: escalada de 70–110 s y comparativa de dato único de 15–25 s. Los 47 s actuales quedan en tierra de nadie. |
+| Duración de los largos | 498 s | 689 s (los largos de ConChaser que se salen duran 846–962 s) | Cuando se retomen, hacerlos de 12–16 min con una sola premisa. |
+| % de títulos 'What if' | 45% | 38% (100% en OutwardAnimates, 70% en ConChaser, 0% en Silenthys y Mo and Coocoo) | El 'What if' por sí solo no basta. Lo que funciona en los demás canales es convertirlo en una serie con plantilla fija y una sola variable que cambia. |
+| % de títulos en forma de pregunta | 59% | 70% | Subir al 70–80%: la pregunta es el gancho dominante en 3 de los 5 parecidos. |
+| Longitud media del título | 52 caracteres | 54 caracteres (los 79–96 de Silenthys y Mo and Coocoo están inflados por los hashtags) | Estamos a la par. Mantener un solo gancho por título: 'Last Person on Earth: 5 Movie Myths…' mezcla dos ideas. |
+| % de títulos con número | 36% | 10% | Usar un número solo cuando sea la magnitud extrema en sí, como en '33,000 Feet' o '133 Days'. No usar listas: los dos largos flojos son una lista o una fecha. |
+| Vistas por suscriptor | 9,97 | 1,63 | No es una fortaleza: solo refleja que hay 16 suscriptores. Medir los suscriptores ganados por cada 1.000 vistas. |
+| % de likes | 1,67% | 2,28% | Cerrar cada Short con un remate visual del muñeco en lugar de cortar justo después del dato. |
+| % de comentarios | 0,016% | 0,035% | Terminar con una elección binaria y fijar un comentario con esa misma pregunta. |
 
 ## Qué tienen los vídeos que se salen de la media
-- Serie con plantilla fija y una sola variable que cambia: House In Crisis (24,0–43,3x de su mediana), ConChaser (10,6–24,2x) y OutwardAnimates (4,2–16,5x).
-- Escala absurda aplicada a algo reconocible (tamaño, velocidad o multiplicación llevados al extremo): OutwardAnimates llega a 16,5x de su mediana y a 14,0x de su ritmo normal.
-- Premisa en segunda persona ('What If You…'), donde la situación le ocurre al espectador: aparece en los 3 largos de ConChaser que se salen y en los 4 Shorts en auge de House In Crisis (18,7–58,7x).
-- Intuición rota o explicación de un mecanismo ('menos de lo que crees', 'por qué es imposible'): Beyond the Observable Universe (16,3–18,3x en dos de sus tres Shorts que se salen), Silenthys (7,8–13,8x) y Mo and Coocoo (3,5x).
-- Un único gancho al principio del título. Los emojis, el '!?' y los hashtags van detrás y nunca lo sustituyen.
-- La duración no decide el resultado: los Shorts que se salen duran entre 17 y 116 s, y los largos que se salen entre 846 y 5.753 s. Dentro de un mismo canal, lo que separa a los vídeos que se salen de los flojos es el ángulo; fallan las variantes técnicas o de nicho, como el 'Mariana Trench' de OutwardAnimates (4.794 vistas) o 'Sword Art Online' de Silenthys (4.154).
+- Serie con plantilla fija y una sola variable que cambia. House In Crisis repite la misma estructura de título y Short en sus 3 vídeos que se salen (24,3–43,6x), mientras que sus flojos, que se salen de la serie, se quedan en 10.922–15.667 vistas. ConChaser hace lo mismo con 'What If You Could See…' (6,3–14,7x).
+- Magnitud absurda aplicada a algo reconocible: tamaño, velocidad o multiplicación llevados al extremo. OutwardAnimates llega a 5,2–16,7x de su mediana; su flojo 'What if Earth had two moons?' (3.631) no tiene escala visual que crezca.
+- Comparativa de escala que rompe la intuición ('menos de lo que crees', 'comparado con…') en Shorts de 18 s: Beyond the Observable Universe llega a 20,5–22,5x de su mediana.
+- Explicación de por qué algo es imposible o cómo funciona realmente, con un giro: Silenthys (8,1–14,8x) y Mo and Coocoo (3,1–3,7x).
+- Premisa en segunda persona, donde la situación le ocurre al espectador: aparece en los 3 vídeos que se salen de ConChaser y en los 3 de House In Crisis.
+- El gancho va al principio del título. Los emojis, el '!?' y los hashtags van siempre detrás.
+- La duración no decide el resultado: los Shorts que se salen duran entre 18 y 116 s. Lo que separa a los vídeos que se salen de los flojos dentro de un mismo canal es el ángulo y la pertenencia a la serie.
 
 ## Formatos nuevos que están empezando a funcionar
-- ✅ se aplica — **Premisa hipotética visual que escala o se construye paso a paso a lo largo de 70–115 s.** (OutwardAnimates tiene 4 Shorts en auge (3,5–14,0x) y House In Crisis 4 (18,7–58,7x). Nuestros dos 'What if' van a 11,6–14,8x, aunque con menos de 1 día publicados.). Cómo: El muñeco sufre una premisa que crece en cada plano. Ejemplo: 'What if your hiccups got louder every hour?', con cristales que se rompen y vecinos que huyen.
-- ✅ se aplica — **Explicación de un mecanismo con 'Why/How': una pregunta concreta respondida en 40–90 s con un giro inesperado.** (Silenthys (4,1–19,2x), Mo and Coocoo (2,6–4,3x) y nuestro Short de arenas movedizas (2,8x).). Cómo: El muñeco experimenta la causa en sí mismo. Ejemplo: 'Why do your fingers wrinkle in the bath?'
-- 👀 en observación — **Recopilaciones de 1 a 4 horas.** (Solo aparecen en referentes: Unexplained Mysteries (3,5–3,6x) y Uncharted Mysteries (6,7–17,0x).). Cómo: No es aplicable con 13–16 vídeos. Reconsiderarlo cuando haya más de 100 Shorts y se puedan montar recopilaciones con ellos.
+- ✅ se aplica — **Serie con plantilla fija: el mismo título y la misma estructura, cambiando solo una variable.** (House In Crisis tiene 4 de 4 vídeos en auge de la misma serie (20,3–64,3x), OutwardAnimates 4 con la plantilla de escala (4,1–13,8x), ConChaser 2 de 3 con 'What If You Could See…' (9,2–12,4x) y Silenthys 4 con la fórmula 'física de X' (3,2–10,8x).). Cómo: El muñeco protagoniza una serie fija. Ejemplo: 'What if your [mascota] were the size of a house?', cambiando de mascota en cada episodio con la misma secuencia de planos.
+- ✅ se aplica — **Escalada progresiva: la premisa crece plano a plano hasta un extremo visual.** (En OutwardAnimates, 'bunker buster 10x bigger every drop' (4,1x) y la sierra de 500 m (13,8x); en Beyond the Observable Universe, 'pour water on the Sun' (10,8x).). Cómo: El muñeco sopla una pompa de jabón que dobla su tamaño en cada plano: primero el barrio, luego la ciudad y al final el planeta.
+- ✅ se aplica — **Explicación de un mecanismo con 'Why/How' y un giro inesperado, en 40–80 s.** (Silenthys (3,2–10,8x) y Mo and Coocoo (3,6x).). Cómo: El muñeco vive la causa en sí mismo. Ejemplo: 'Why do your ears pop on a plane?', con la cabeza del muñeco inflándose.
+- 👀 en observación — **Historia real de un récord extremo en tercera persona.** (Solo aparece en nuestro canal ('Raft' 34,3x, 'Fell' 33,4x, con menos de 1 día publicados). No hay pruebas en otros canales.). Cómo: Validarlo antes con la prueba 2.
+- 👀 en observación — **Recopilaciones de 1 a 4 horas.** (Solo aparecen en referentes: Unexplained Mysteries (2,7–3,4x) y Uncharted Mysteries (5,4–17,1x).). Cómo: No es aplicable con 16 vídeos. Reconsiderarlo cuando haya más de 100 Shorts para montar recopilaciones con ellos.
 
 ## Pruebas para las próximas semanas
-1. Serie de 6 Shorts con la plantilla 'What if your [objeto cotidiano] could [capacidad]?' (por ejemplo, 'What if your shadow could walk away?'). Funciona si la mediana supera las 3.000 vistas, frente a las 1.204 actuales. Medir también los suscriptores ganados por cada 1.000 vistas.
-2. Serie de 6 Shorts con la plantilla 'What actually happens if you…/Why…' (por ejemplo, 'What actually happens if you never blink?'). Funciona si 3 de los 6 superan 2x el ritmo normal del canal a las 48 h.
-3. Prueba de duración: 4 Shorts de escalada de 75–90 s frente a 4 Shorts de dato único de 20–25 s. Comparar el porcentaje de visualización y las vistas a 7 días.
+1. Serie de 6 Shorts con una plantilla fija y una sola variable: 'What if your [objeto cotidiano] grew 10x every hour?' (por ejemplo, 'What if your umbrella grew 10x every hour?'). Funciona si la mediana de la serie supera las 3.000 vistas a 7 días (frente a las 1.128 actuales) y si al menos 1 de los 6 supera las 5.000.
+2. Serie de 4 Shorts de magnitud real en tercera persona, contados como un récord extremo (por ejemplo, 'He Held His Breath Under Ice for 6 Minutes'). Sirve para confirmar si las señales de 'Raft' y 'Fell' (33–34x con menos de 1 día) se mantienen. Funciona si a los 7 días superan 2x la mediana de los Shorts (más de 2.256 vistas).
+3. Prueba de duración: 4 Shorts de comparativa de 15–25 s ('How long would it take to walk to the Moon?') frente a 4 Shorts de escalada de 80–110 s. Comparar el porcentaje de visualización y las vistas a 7 días.
 4. Cierre con elección binaria y comentario fijado durante 2 semanas. Funciona si los comentarios superan el 0,03% y los likes el 2%.
 
 _Solo se toman patrones de formato y estilo; nunca temas, títulos ni contenido de otros canales._

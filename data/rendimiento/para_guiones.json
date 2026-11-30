@@ -1,37 +1,38 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "revision": "semanal 2026-S47",
-  "largos": "En pausa hasta que la mediana de los Shorts supere 5.000 vistas. No hay datos propios: el único largo tiene 1 vista.\nAl volver: 12-15 min con una sola premisa en segunda persona, desarrollada como escalada.\nEn los primeros 15 s, un giro afirmado. Sin preguntas que repitan el título, sin fichas y sin transiciones.\nTodo esto es una hipótesis pendiente de validar.",
-  "shorts": "0 s: un giro afirmado y corto. La pregunta se queda solo en el título.\n2-5 s: el primer hecho nuevo en acción sensorial. Sin reformular la premisa y sin ficha.\nDe 3 a 5 escaladas con frases secas y un remate; a mitad de vídeo, pistas numeradas. Evitar cifras abstractas sin imagen.\nEn Movies vs Reality, el mito y su refutación van en el mismo plano.\nCierre: un dato exclusivo y corte en seco, más una elección binaria. Nada de 'next time' ni 'likely'.\nDuración de 50-70 s.",
+  "largos": "En pausa hasta que la mediana de los Shorts supere 5.000 vistas y se confirme que el largo es público (tiene 1 vista).\nAl volver: 12-15 min, una sola premisa en segunda persona y escalada progresiva, no lista.\nEn los primeros 15 s, un giro afirmado: sin pregunta repetida, sin ficha ni transiciones.\nTodo esto es una hipótesis sin datos propios.",
+  "shorts": "0 s: un giro afirmado y corto; la pregunta va solo en el título.\n2-5 s: el primer hecho nuevo como acción sensorial, sin ficha y sin reformular.\n3-5 escaladas con frases secas y remate; pistas numeradas a mitad de vídeo; cifras siempre con imagen concreta.\nMovies vs Reality: el mito y su refutación en el mismo plano.\nCierre: dato exclusivo, remate visual del muñeco y elección binaria. Nada de 'next time' ni 'likely'.\nDuración de 50-60 s, con una prueba aparte de 80-110 s para la escalada.",
   "temas": {
     "mas": [
-      "Cuerpo humano en segunda persona como serie fija: sueño con 3,06 suscriptores por cada 1.000 y 2,06% de interacción.",
-      "What if extremos con consecuencia física (Grand Canyon 134% visto; excavar 2,27 suscriptores por cada 1.000).",
-      "Misterios con una entidad buscable (Bloop: 163 vistas desde búsqueda), contados con pistas numeradas."
+      "Cuerpo humano en segunda persona como serie fija: sueño logra 3,07 suscriptores por cada 1.000 y un 2,07% de interacción.",
+      "What If extremos con consecuencia física: Grand Canyon (134% visto) y excavar (2,27 suscriptores por cada 1.000).",
+      "Misterios con una entidad buscable contados con pistas numeradas: Bloop atrae 172 vistas desde búsqueda.",
+      "Escalada de magnitud con plantilla fija, que es el patrón viral en la competencia."
     ],
     "menos": [
-      "Biografías que abren con pregunta y ficha (Yamaguchi: -32,6% y 0 suscriptores en 1.244 vistas).",
-      "Misterios históricos abiertos con pregunta y cifras abstractas (Tunguska: 231 vistas).",
-      "Cierres reflexivos o recapitulaciones ('So the next time...': -9%)."
+      "Biografías que abren con pregunta y ficha: Yamaguchi pierde un 32,6% y consigue 0 suscriptores en 1.245 vistas.",
+      "Misterios históricos con cifras abstractas: Tunguska se queda en 291 vistas.",
+      "Cierres reflexivos o recapitulaciones: 'So the next time...' pierde un 9%."
     ]
   },
   "frenos": [
     {
-      "freno": "Fuga en los segundos 2-10: tras el gancho se repite la premisa como pregunta o se abre con una ficha de presentación",
-      "prueba": "Las preguntas repetidas en el segundo 2,5-3,2 pierden: Tunguska 35%, Yamaguchi 32,6%, sueño 21,1%, Bloop 20% y arenas movedizas 15,6%. Las fichas pierden: Bloop 'You're a NOAA analyst' 26% (6,2 s), 'Randy Gardner, seventeen' 19,1% (5,6 s) y 'Tsutomu Yamaguchi. Twenty-nine-year-old engineer' 15,5% (9,6 s). Los 7 Shorts quedan por debajo de sus parecidos (0,44-0,72). En el segundo 13-17 solo queda el 59% en Yamaguchi y el 61% en Bloop.",
-      "solucion": "La pregunta se queda solo en el título. Segundo 0: un giro afirmado y corto. Segundo 2-5: el primer hecho nuevo, contado como acción sensorial ('One night, a deep roar hits your headphones.' pierde solo el 6%). El nombre va dentro de la acción, nunca como ficha.",
+      "freno": "Fuga en los segundos 2-10: después del gancho se repite la premisa como pregunta o se abre con una ficha de presentación",
+      "prueba": "La pregunta repetida hacia el segundo 2,5-3,2 pierde un 33,3% en Tunguska, un 32,6% en Yamaguchi, un 21,2% en sueño, un 19,5% en Bloop y un 16,2% en arenas movedizas. Las fichas pierden un 26,9% en Bloop ('1997. You're a NOAA analyst', 6,2 s), un 19,1% en 'Randy Gardner, seventeen' (5,6 s), un 15,5% en 'Tsutomu Yamaguchi. Twenty-nine-year-old engineer' (9,6 s) y un 15,3% en 'June 1908. You're Semyon' (9,2 s). Los 7 Shorts quedan por debajo de sus parecidos (de 0,47 a 0,69). En el gancho (13-17 s) solo sigue el 58,6% en Yamaguchi y el 61,7% en Bloop.",
+      "solucion": "La pregunta va solo en el título. En el segundo 0, un giro afirmado y corto. Entre los segundos 2 y 5, el primer hecho nuevo contado como acción sensorial ('One night, a deep roar hits your headphones.' pierde solo un 5,8%). El nombre va dentro de la acción, nunca como ficha.",
       "aplicar_en": "guion"
     },
     {
-      "freno": "No convierte en suscriptores: 7 suscriptores netos en 7.522 vistas (0,93 por cada 1.000)",
-      "prueba": "Grand Canyon, el mejor en retención (134%), consigue 0 suscriptores en 1.422 vistas. Yamaguchi consigue 0 en 1.244 y Bloop 0 en 1.146. Solo convierten el del sueño (3,06 por cada 1.000) y el de excavar (2,27 por cada 1.000). Hay 1 comentario y 1 compartido en toda la semana.",
-      "solucion": "Montar una serie fija de cuerpo humano en segunda persona y cerrar con un dato exclusivo más una elección binaria corta, con un comentario fijado que repita esa misma pregunta. Mencionar el nombre de la serie en el plano final.",
+      "freno": "No convierte en suscriptores: 7 netos en 7.650 vistas (0,92 por cada 1.000), con 1 comentario y 1 compartido en toda la semana",
+      "prueba": "Grand Canyon es el mejor en retención (134% visto) y consigue 0 suscriptores en 1.420 vistas. Yamaguchi consigue 0 en 1.245 y Bloop 0 en 1.214. Solo convierten sueño (3,07 por cada 1.000; 4 de los 7 suscriptores) y excavar (2,27 por cada 1.000). La competencia tiene un 2,28% de likes y un 0,035% de comentarios; nosotros, un 1,73% de interacción en total.",
+      "solucion": "Montar series fijas con plantilla (cuerpo humano en segunda persona y What If extremo), citando el nombre de la serie en el plano final. Cerrar con un dato exclusivo, un remate visual del muñeco y una elección binaria, y fijar un comentario con esa misma pregunta.",
       "aplicar_en": "guion"
     },
     {
-      "freno": "Dependencia casi total del feed de Shorts, con poca búsqueda y casi ningún sugerido",
-      "prueba": "El feed de Shorts aporta 7.065 de 7.522 vistas (94%). La búsqueda aporta 364 (4,8%) y los sugeridos solo 43. El largo tiene 1 vista. Bloop es la excepción: 163 vistas desde búsqueda, el 14% de las suyas.",
-      "solucion": "Títulos de 40-55 caracteres con una entidad buscable delante (Bloop, Tunguska, Kola, Randy Gardner) y el formato de serie detrás. Mantener los largos en pausa.",
+      "freno": "Dependencia casi total del feed de Shorts: búsqueda escasa y casi ningún sugerido",
+      "prueba": "El feed de Shorts aporta 7.278 de 7.650 vistas (95%). La búsqueda aporta 390 (5,1%) y los sugeridos 43. El largo tiene 1 vista. Bloop es la excepción: 172 de sus vistas (14%) vienen de búsqueda. Todos los Shorts se mueven entre 881 y 1.420 vistas, salvo Tunguska con 291: parece el suelo de prueba del feed.",
+      "solucion": "Títulos de 40-55 caracteres con la entidad buscable al principio (Bloop, Kola, Randy Gardner, Grand Canyon) y el formato de serie detrás, con el hashtag al final. Mantener los largos en pausa.",
       "aplicar_en": "titulo"
     }
   ]
