@@ -2,9 +2,9 @@
   "id": "pedido-25-01-r1",
   "youtube_id": "GggCgUVPdwU",
   "duracion": 58,
-  "vistas": 1304,
+  "vistas": 1301,
   "media_vista_s": 38.0,
-  "pct_visto": 66.11,
+  "pct_visto": 66.06,
   "curva": [
     [
       0.01,
@@ -408,7 +408,7 @@
     ]
   ],
   "vs_parecidos": 0.656,
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "gancho": {
     "seg": 14.5,
     "queda": 0.723
