@@ -1344,5 +1344,47 @@
     "lista_ok": true,
     "portada_ok": true,
     "eliminado": "2026-12-01T20:46:58Z"
+  },
+  {
+    "youtube_id": "3qS9sbcjbwY",
+    "titulo": "Dropping a Crash Test Dummy Into a Black Hole",
+    "se_queda": "lt7SGa0zbS8",
+    "eliminado": "2026-12-20T00:00:07Z",
+    "motivo": "duplicado"
+  },
+  {
+    "youtube_id": "U3WRNgMP_kY",
+    "titulo": "Dropping a Crash Test Dummy Into a Tornado",
+    "se_queda": "QT3FXm3ljis",
+    "eliminado": "2026-12-20T00:00:08Z",
+    "motivo": "duplicado"
+  },
+  {
+    "youtube_id": "WNGESZ7A7n4",
+    "titulo": "What If Dummy Sank to the Bottom of the Ocean?",
+    "se_queda": "wgrHJNHDpEM",
+    "eliminado": "2026-12-20T00:00:09Z",
+    "motivo": "duplicado"
+  },
+  {
+    "youtube_id": "DzekGrxsb-8",
+    "titulo": "Dropping a Crash Test Dummy Into a Volcano",
+    "se_queda": "c-AAEumZnnU",
+    "eliminado": "2026-12-20T00:00:10Z",
+    "motivo": "duplicado"
+  },
+  {
+    "youtube_id": "siQf4HDkluQ",
+    "titulo": "Dropping a Crash Test Dummy From Space",
+    "se_queda": "XW1KZ9DAIiM",
+    "eliminado": "2026-12-20T00:00:12Z",
+    "motivo": "duplicado"
+  },
+  {
+    "youtube_id": "e3qdGodjWNQ",
+    "titulo": "How Every Planet Would Kill You (Except One)",
+    "se_queda": "vo4sYBogJto",
+    "eliminado": "2026-12-20T00:00:13Z",
+    "motivo": "duplicado"
   }
 ]
